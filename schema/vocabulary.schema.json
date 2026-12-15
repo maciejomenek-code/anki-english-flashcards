@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/maciejomenek-code/anki-english-flashcards/blob/main/schema/vocabulary.schema.json",
+  "title": "English–Polish vocabulary entry",
+  "description": "One English expression in one sense and part of speech. Advanced relationship data is intentionally out of scope.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "english", "polish", "definition", "part_of_speech", "ipa"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "english": { "type": "string", "minLength": 1 },
+    "polish": { "type": "string", "minLength": 1 },
+    "definition": { "type": "string", "minLength": 1 },
+    "part_of_speech": { "type": "string", "minLength": 1 },
+    "ipa": { "type": "string", "minLength": 1 },
+    "examples": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "default": []
+    },
+    "mnemonic": { "type": "string", "default": "" },
+    "notes": { "type": "string", "default": "" },
+    "source": { "type": "string", "default": "" }
+  }
+}
