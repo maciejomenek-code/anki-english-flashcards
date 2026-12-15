@@ -1,0 +1,31 @@
+.card {
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  text-align: center;
+  color: #222;
+  background: #fff;
+}
+
+.answer-translation {
+  font-size: 26px;
+  font-weight: 600;
+  margin: 0.6em 0;
+}
+
+.answer-definition {
+  font-size: 18px;
+  margin: 0.8em 0;
+}
+
+.answer-pos,
+.answer-ipa {
+  font-size: 16px;
+  color: #666;
+  margin: 0.4em 0;
+}
+
+.answer-examples,
+.answer-mnemonic {
+  font-size: 16px;
+  margin: 1em 0;
+}
