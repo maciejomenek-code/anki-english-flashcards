@@ -54,10 +54,19 @@ def fields_for(conn: sqlite3.Connection, ntid: int) -> list[str]:
     )]
 
 
-def cards_for(conn: sqlite3.Connection, nid: int) -> list[int]:
-    return [r[0] for r in conn.execute(
-        "SELECT id FROM cards WHERE nid=? ORDER BY ord", (nid,)
-    )]
+def cards_for(conn: sqlite3.Connection, nid: int) -> dict[int, int]:
+    return {r["ord"]: r["id"] for r in conn.execute(
+        "SELECT id,ord FROM cards WHERE nid=?", (nid,)
+    )}
+
+
+def grouped_word_card_ord(index: int) -> int:
+    """Map grouped-note word position to its legacy English→Polish card ordinal."""
+    if index not in (1, 2, 3, 4):
+        raise ValueError("Grouped word index must be between 1 and 4")
+    # Legacy grouped templates: ord 0 is the shared reverse card;
+    # ord 1 is Word 2, ord 2 is Word 1, then Word 3 and Word 4.
+    return {1: 2, 2: 1, 3: 3, 4: 4}[index]
 
 
 def main() -> None:
@@ -120,7 +129,7 @@ def main() -> None:
             if model == "English_1_word":
                 add(note, row.get("English", ""), row.get("Polish", ""),
                     row.get("Use Example", ""), row.get("Mnemonic Help", ""),
-                    row.get("IPA", ""), cards_for(conn, note["id"]))
+                    row.get("IPA", ""), list(cards_for(conn, note["id"]).values()))
             elif model in {"English_2_words", "English_3_words", "English_4_words"}:
                 indexes = [i for i in range(1, 5) if f"Word {i}" in row]
                 old_cards = cards_for(conn, note["id"])
@@ -128,12 +137,12 @@ def main() -> None:
                     # In these legacy templates card 0 is the shared Polish-to-all
                     # card; the remaining cards are English-to-Polish in reverse
                     # word order. Do not assign the shared card to every new note.
-                    card_ord = 2 if index == 1 else 1 if index == 2 else index
-                    own_card = old_cards[card_ord] if card_ord < len(old_cards) else None
+                    card_ord = grouped_word_card_ord(index)
+                    own_card = old_cards.get(card_ord)
                     add(note, row[f"Word {index}"], row.get("Polish", ""),
                         row.get(f"Use Example {index}", ""),
                         own_card_ids=[own_card] if own_card is not None else [],
-                        shared_reverse_card_id=old_cards[0] if old_cards else None)
+                        shared_reverse_card_id=old_cards.get(0))
             # English_difference is intentionally excluded: it is a comparison
             # activity, not a classic English–Polish vocabulary note.
 
