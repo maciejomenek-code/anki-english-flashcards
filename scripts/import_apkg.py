@@ -56,7 +56,7 @@ def fields_for(conn: sqlite3.Connection, ntid: int) -> list[str]:
 
 def cards_for(conn: sqlite3.Connection, nid: int) -> dict[int, int]:
     return {r["ord"]: r["id"] for r in conn.execute(
-        "SELECT id,ord FROM cards WHERE nid=?", (nid,)
+        "SELECT id,ord FROM cards WHERE nid=? ORDER BY ord", (nid,)
     )}
 
 
