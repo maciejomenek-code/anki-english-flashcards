@@ -39,6 +39,18 @@ python3 scripts/validate_vocabulary.py data/vocabulary.json
 
 The validator uses only the Python standard library. It checks required fields, field types, duplicate IDs, duplicate English expressions, and potentially ambiguous Polish prompts. Ambiguous Polish prompts are warnings because several English words can legitimately share a translation; they require editorial review before reverse cards are generated.
 
+## Legacy export audit
+
+The repository's current `English.txt` is an Anki text export with nine note-field columns plus a tags column. It contains multiple legacy note types with different field layouts. The first migration utility therefore creates a lossless audit snapshot rather than guessing which columns represent words, definitions, examples, mnemonic text, or IPA.
+
+Run:
+
+```bash
+python3 scripts/import_legacy_tsv.py English.txt data/migration/legacy-import.json
+```
+
+The snapshot preserves all nine field values, tags, and source row numbers. It is an intermediate artifact, not canonical vocabulary data. Note-type-aware conversion must use the original APKG's model metadata and note records; the text export alone does not identify each note's model.
+
 ## Migration status
 
 The initial commit only establishes the canonical format and validation foundation. The next stage is to migrate the existing APKG into structured records, preserving source content and reporting missing IPA and ambiguous reverse prompts. Deck generation and scheduling-preserving migration will follow only after that audit.
