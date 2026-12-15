@@ -98,7 +98,7 @@ def main() -> None:
                 "polish": polish,
                 "definition": "",
                 "part_of_speech": "",
-                "ipa": "",
+                "ipa": clean(legacy_ipa),
                 "examples": [clean(example)] if clean(example) else [],
                 "mnemonic": clean(mnemonic),
                 "notes": "",
@@ -117,7 +117,7 @@ def main() -> None:
             row = dict(zip(names, values))
             if model == "English_1_word":
                 add(note, row, row.get("English", ""), row.get("Polish", ""),
-                    row.get("Use Example", ""), row.get("Mnemonic Help", ""))
+                    row.get("Use Example", ""), row.get("Mnemonic Help", ""),\n                    row.get("IPA", ""))
             elif model in {"English_2_words", "English_3_words", "English_4_words"}:
                 for index in range(1, 5):
                     word_key = f"Word {index}"
