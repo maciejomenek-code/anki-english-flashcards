@@ -39,6 +39,12 @@ python3 scripts/validate_vocabulary.py data/vocabulary.json
 
 The validator uses only the Python standard library. It checks required fields, field types, duplicate IDs, repeated English expressions, and potentially ambiguous Polish prompts. Ambiguous Polish prompts are warnings because several English words can legitimately share a translation; they require editorial review before reverse cards are generated.
 
+## Anki templates
+
+The first classic note-type field mapping and card templates are in [`anki/note-type.md`](anki/note-type.md) and `anki/templates/`. Both card backs display the English definition, part of speech, and IPA. Fronts contain only the target prompt; examples and mnemonic help are back-only. Template contract tests are in `tests/test_anki_templates.py`.
+
+These are template sources, not yet an APKG migration or build pipeline. Existing notes still need to be migrated and enriched before the templates can be installed into a finished deck.
+
 ## Legacy export audit
 
 The repository's current `English.txt` is an Anki text export with nine note-field columns plus a tags column. It contains multiple legacy note types with different field layouts. The first migration utility therefore creates a lossless audit snapshot rather than guessing which columns represent words, definitions, examples, mnemonic text, or IPA.
