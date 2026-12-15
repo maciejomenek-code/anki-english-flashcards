@@ -88,7 +88,7 @@ def main() -> None:
         entries: list[dict] = []
 
         def add(note: sqlite3.Row, mapping: dict[str, str], word: str,
-                polish: str, example: str = "", mnemonic: str = "") -> None:
+                polish: str, example: str = "", mnemonic: str = "",\n                legacy_ipa: str = "") -> None:
             word, polish = clean(word), clean(polish)
             if not word or not polish:
                 return
