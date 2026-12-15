@@ -1,0 +1,1280 @@
+#separator:tab
+#html:true
+#tags column:10
+Rozbrzmiewać, odbijać się echem	Reverberate								
+Nikczemne	Nictitating								
+Kluczowy, decydujący, zasadniczy	Pivotal								
+Wychudły, mizerny	Gaunt	On his right, the High Mage Kamist Reloe, <b>gaunt</b> to the point of skeletal, his grey hair cut ...	Haggard	My face was <b>haggard</b>, with a shadow of a beard, deep circles under bloodshot eyes, and hair that looked as though it had been riding a speeding motorcycle through a cloud of greasy smoke.	Lanky	He stood, a massive, inhumanly muscular man—so different from the <b>lanky</b>, quiet scholar she had known.	Scrawny	A lad, lean - no, damn near <b>scrawny</b>, crouched down with arms wrapped about his knees, head sunk low.	leech
+Mnóstwo	Myriad								
+Męka, gehenna	Ordeal								
+Słabnąć	Abate								
+Przysuwać się niepostrzeżenie	Sidle								
+Kupa śmieci	Midden								
+Wybredny	Fastidious								
+Zawzięcie operować czymś	Ply	Why use many words when you can just use 'ply' to mean every fucking word?							
+Pogarda, wzgarda	Contempt	The Invigilator’s <b>contempt </b>for the Tiste Edur could well prove suicidal.	Disdain	It was getting easier to <b>disdain </b>these bold gestures, the severity so readily embraced by males of any species.	Scorn	<div>I may mock the honour you possess. I may <b>scorn<br></b>this path you’ve chosen.</div><div>As I <b>scorned </b>this Bonecaster’s, and yes, Edur, for entirely the<br>same reasons.</div><div>Because I cannot follow.</div>			leech
+Umowa między pożyczkodawcą a dłużnikiem	Indenture								
+Cielesny, materialny	Corporeal								
+Przeciwstawny, sprzeczny	Antithetical								
+Uległość	Subservience								
+Cieszący się złą sławą	Disreputable								
+Pobłyskujące	Lambent								
+Poruszenie	Agitation								
+Głowica, głownia (... of a knife)	Pommel								
+Wzajemność (świadczenia usług), obopólność (zależności)	Reciprocity								
+Średni, przeciętny	Middling								
+Dziób statku	Prow								
+Drążek sterowy	Tiller								
+Wystający, odstający	Protruding								
+Pomarszczony	Crinkled								
+Wysuszony	Desiccated								
+Więzadła	Ligaments								
+Rwący potok	Torrent								
+Wir wodny	Maelstrom								
+Kręcić się	Roiling								
+Odraza, wstręt	Loathing		Revulsion		Abhor				
+Chaotyczny	Desultory								
+Bruzda, rowek	Furrow								
+Nieubłagalny, nieuchronny, nieunikniony	Inexorable	The river flowed with purpose, ordered and <b>inexorable</b>;	Implacable	"<span style=""color: rgb(57, 50, 43);"">The invisible, <b>implacable</b> grip pulled him closer to the tent entrance. Hunger and rage radiated from the figure within, as well as a certainty that such desires were moments from deliverance.</span>"	Intransigent	... the Reaper’s own hand, closing about her from all sides. She could not move within its <b>intransigent</b> grip, even had she wanted to.			leech
+Kuśtykać (chodzić w dziwny, krzywy sposób, np. dwie nogi wykrzywione albo po poważnym wypadku)	Hobble								
+Krtań	Larynx								
+Nieznośny, potworny (np. ból)	Excruciating								
+Orszak, świta, asysta	Retinue		Entourage						
+Odwołać	Rescind								
+Wyciąć	Excise								
+Nieprawdziwy, fałszywy, podrobiony	Spurious								
+Przydawać blasku	Aggrandize								
+Konieczność	Exigency								
+Opanowanie, spokój	Equanimity								leech
+Chłodny	Tepid	...crowded shoulder to shoulder in the <b>tepid</b>, murky waters...							
+Szerokość, rozpiętość, zakres	Breadth								
+Znaczenie, ranga	Stature								
+Więdnięcie	Wilting								
+Przepaska na biodra	Loincloth								
+Namawiać, namówić, nakłonić	Coax								
+Odbić się	Carom								
+Jarzmo	Yoke								
+Rozlana krew	Gore								
+Błoto, bagno	Mire								
+Zjadliwy, smaczny	Palatable								
+Mknąć, pędzić	Scud								
+Nawałnica, szkwał (nadmorski wiatr)	Squall								
+Komar, muszka	Midge								
+Ścięgno	Tendon		Sinew	"It [Flesh Forgery] required	great	specialization.	The	Forger	had	to know	each	and	every	<b>sinew</b>, each	vein	and muscle,	in	order	to	accurately	heal."					
+Osłona	Lee								
+Głaz	Boulder								
+Mocny	Heady								
+Naprawiać	Mend								
+Szał	Frenzy								
+Szarpać	Tug								leech
+Obskurny, wstrętny	Sordid								leech
+Zniekształcone	Mangled								
+Pociecha, ulga	Solace								
+Wysiłek fizyczny	Exertion								
+Zręczny	Deft								
+Zapach, woń	Fragrance								
+Nie do przejścia	Impassable								
+Zamaskowanie, utajnienie	Obfuscation								
+Pełen napięcia	Fraught								
+Brak pewności siebie	Diffidence	The man nodded sharply, his <b>diffidence</b> obvious as he avoided the assassin’s eye.							leech
+Przechwałki	Bluster								leech
+Pstrokaty, cętkowaty	Mottled		Speckled		Dapple				
+Grzywa	Mane								
+Zagłębiać się	Delve								
+Rozprzestrzeniać się, rozchodzić się	Fan out								
+Należycie, odpowiednio	Duly								
+Piszczeć, wrzeszczeć	Shriek								
+Wyrzut, zarzut	Reproach								
+Ostry/cierpki	Pungent								
+Uniesienie	Exaltation								leech
+Nieprzejrzysty	Opaque								leech
+Autorytet, siła przebicia	Clout	<div>‘So send for him!’</div><div>‘I’m afraid I don’t possess that sort of <b>clout</b>. Go home, all of you.’</div>							
+Przygnębienie, ponurość	Moroseness								
+Gmerać, babrać się	Fumble								
+Żarłoczny, nienasycony	Voracious								
+Ckliwy, sentymentalny	Maudlin								leech
+Chodzić kiwając się (jak kaczka), dreptać	Waddle								
+Zrozpaczony	Distraught								
+Trzcina	Reed								
+Rozpoznać, dostrzec	Discern								
+Zdrowy, krzepki, czerstwy	Hale								leech
+Poturbować, ranić, kiereszować	Maul								
+Zwięzły, konkretny	Succinct	Currents both seen and unseen – no, Tavore didn’t say all that; she was far more <b>succinct</b>, but it’s taken me a long time to fully understand.	Terse	On it [a parchment] was written a <b>terse </b>message, the contents of which made her scowl.					
+Biegły, sprawny, wprawiony	Proficient	“My cleaning crews are quite <b>proficient</b>—give us a bit more time, and the manor will be so grand that I wouldn’t hesitate to host the Lord Ruler himself.”							
+Niematerialny, nieistotny	Insubstantial								
+Opustoszaly, opuszczony (osoba), rozpaczliwy	Forlorn								
+Podpałka	Tinder								
+beczka prochu, punkt zapalny	tinderbox								
+Włóknisty	Fibrous								
+Głęboki, dogłębny	Profound								
+Niesplamiony, nieskazitelny	Unsullied		Pristine						
+Obedrzeć ze skóry	Flay								
+Zgodzić (się na coś)	Acquiesce		Accede						leech
+Liść paproci lub palmy	Frond								
+Tykwa	Gourd								
+Łupina	Husk								
+Przebiegły, chytry	Vulpine		Sly						
+Podrygiwać, podskakiwać	Prance	Hissing, Shadowthrone picked up the tattered ends of his cloak then <b>pranced </b>onto dry land. ‘Oh, wasn’t that amusing?’ he sang.							
+Źrebak, źrebię	Foal								
+Cedzić słowa	Drawl								
+Nadepnąć	Trod								
+Potomstwo, czyjeś dzieci	Progeny								leech
+Kieł	Canine								
+Hamować, utrudniać	Impede	Throughout the city, buildings erupted into clouds of dust. Stone, tile, bricks and wood sailed outward, and white fire poured forth, shafts of argent light arcing out through walls, as if nothing could exist that could <b>impede </b>them.	Stymie	Imperial ambitions had been <b>stymied</b>, and it was this fact that triggered the age of colonization to distant lands.	Hinder	“And your Survivor? Last I checked, he was somewhat dead as well. Didn’t seem to <b>hinder</b> his revolution much, now did it?”			
+Mierzyć	Gauge								
+Świadczyć o, przejawiać	Evince								
+Poprawka	Amend								
+Upiorny, pełen grozy, niesamowity	Eerie								
+Starać się	Strive								
+Koziołkować	Somersault								
+Wpaść w poślizg	Skid								leech
+Tępy, ograniczony, głupi	Obtuse		Crass						
+Znakomity, wyborny	Exquisite								
+Dowiadywać się, ustalać	Ascertain	Something beyond their experience was evidently confronting them, for so far as they could <b>ascertain</b>, the void below was infinite							
+Skaleczenie, rana szarpana	Laceration								
+Rozmyślanie	Rumination								
+Odstawić dziecko od piersi	Wean								
+Nadprzyrodzony (uzdolniony w niemagiczny sposób)	Preternatural								
+Rogi jelenia, poroże	Antlers								
+Kroczyć	Stride								
+Włóczyć nogami	Shamble								
+Z kości słoniowej	Ivory								
+Duch, zjawa	Apparition								
+Podnieść głowę	To cock one's head								
+Speszony, zmieszany	Abashed								
+Prowadzący (np korytarz)	Debouching								
+Przykucnąć, kucać	Crouch		Squat		Hunker Down	The faery finally <b>hunkered down</b>, picked up the bread, dipped it in the honey, then greedily gobbled it down.			
+Skakać	Spring								
+Pot, pocenie się	Perspiration								
+Upadek, przewrócenie się	Tumble								
+Nieproszony	Unbidden								
+Tryskający	Spouting								
+Wirnik	Impeller								
+Zgrzytał zębami	Grated								
+Odeprzeć atak	Fend off								
+Przyozdobiony	Trimmed								
+Pościg	Pursuit								
+Czas wolny	Leisure								
+Napięty, spięty	Tense								
+Zasłonięty	Obscured								
+Burczenie	Rumble								
+Groźba, zagrożenie	Menace								
+Zaspokoić, zadowalać	Gratify								
+Dostojność, wspaniałość	Grandeur								
+Rzekomo, podobno	Reputedly								
+Rozejm, zawieszenie broni	Truce								
+Wędrować, włóczyć się	Roam								
+Przeplatany	Interlaced		Interspersed	<b>Interspersed</b> throughout the city were a dozen or so monolithic keeps.&nbsp;					
+Kopulasty, sklepiony	Domed								
+Uruchamiać	Actuate								
+Suknia	Gown								
+Pełnomocnik	Plenipotentiary								
+Otwarty/bezpośredni	Candid								
+Potomek	Scion								
+Zdrajca, buntownik	Renegade								
+Żółw lądowy	Tortoise								
+Wzywać kogoś	Beckon								
+Obrzęd	Rite								
+Tłoczyć się	Thronging								
+Hołd	Homage								
+Porowaty, nieszczelny	Porous								
+Zamykać, ograniczać	Confine								
+Pozostawić, przekazać (w spadku)	Bequeath								
+Sęp	Vulture								
+Wędrować (długo)	Trek								
+Ponury, posępny	Glum								
+Kosmyk, wić	Tendril								
+Pergamin	Vellum								
+Warczeć	Snarl								
+Tępy, stępiony	Blunt								
+Sprawność	Prowess								
+Pochówek	Interment								
+Przeciwieństwo wszystkiego, w co się wierzy	Anathema								
+Obojętny, beznamiętny	Stolid	"<span style=""font-style: italic;"">Another hard one, stubborn and <b>stolid</b>. How fare you, Talon?</span>"	Impassive	MeLaan’s face remained <b>impassive</b>, but her tone was stern.					leech
+Aspekt, strona	Facet	The Lady's expression seemed soft, almost tender, a new <b>facet</b> marking how things now balanced.<br>‘Devious man. The answer to every <b>facet</b> of that question is yes. Would you now have me ask in kind?’		/ˈfæsɪt/					
+Pobłażliwość	Indulgence								
+Garbić się	Hunch								
+Biczowanie	Flagellation	At times, Karsa felt as if he was a slave once more, hunched beneath endless <b>flagellation</b>.							
+Ciemnobrązowy	Dun								
+Zaczepiać, zagadywać	Accost								
+Wąwóz	Gorge								leech
+Pas, obręcz	girdle								
+Góra stołowa, płaskowyż	Mesa								
+Krata, sieć	Lattice								
+Marszczyć, fałdować	Rumple								
+Magnetyt	Lodestone								
+Przenikać, wypełniać	Permeate								
+Obsada	Manning								
+Bunt, rebelia	Mutiny	Not Captain Kindly, though, don’t even think that,<br>woman. Not unless you want a real <b>mutiny </b>on your hands.	Sedition	There was no real <b>sedition </b>at work here. No treason. Karos Invictad used such accusations as if they encompassed a guilt that needed no proof, as if they justified any treatment of the accused he desired.					
+Straszliwy, potworny	Horrendous		Dire						
+Rozprzestrzenianie się	Proliferation								leech
+Wyposażenie	Accoutrement	Marching amidst discarded <b>accoutrements </b>and the rubbish left by the Letherii legions as the day drew to a close and the shadows lengthened.							
+Przekazać	Convey	Welcome to this book! We’re delighted to have this opportunity to&nbsp;<b>convey </b>the excitement of the world of computer systems.							
+Ożywiać, zapalać	Rekindle								
+Właściciel	Proprietor								
+Krzepki	Burly								
+Oszust (udający kogoś innego)	Impostor								
+Marny, nieznaczący	Paltry								
+Sędzia	Arbiter								
+Rywalizować, ubiegać się	Vie								
+Zawiły, szczegółowy w kunsztowny sposób	Intricate	The <b>intricate</b> patterns on a hooded snake held mesmerizing charms, but the bite was no less deadly for that.							
+Handel wymienny	Barter								
+Morświn	Porpoise								
+Piechota	Infantry								
+Wojowniczy, agresywny	Belligerent	creating a <b>belligerent</b>, warmongering and potentially overwhelming force – the Horde of the Bolkando Conspiracy							
+Supeł, skręt, skręcać	Kink								
+Płótno malarskie	Canvas								
+Szkodliwy, zgubny	Pernicious								
+Opowiadać się za czymś	Espouse								
+Uświęcać	Sanctify								
+Paczka związanej slomy	Bale								
+Śmiertelnie poważny (o humorze)	Deadpan								
+Ostrzyć, np na kamieniu	Hone (honing)								
+Słoma	Straw								
+Bogato zdobiony	Ornate	She wore a noblewoman’s dress—a pretty one-piece garment that was only slightly less <b>ornate</b> than a ball gown.							
+Szturchać	Prod								
+Piszczel	Shin								
+Hasać	Cavort								
+Fircyk, elegancik	Fop		<div><div>Dandy</div></div>	Kelsier was a selfish <b>dandy</b> until the Pits nearly broke him.					
+Obornik, nawóz naturalny	Manure		Dung	"I will rot your teeth from your head! Take your eyes from their sockets! Fill your mouth with <b>dung </b>and your ears with worms!"""					
+Służąca	Handmaid								
+Niezdarny, tyczkowaty	Gangly								
+Wypukłość	Bulge								
+Płótno	Burlap								
+Utykać (chodzić kładąc większość ciężaru na jedną nogę)	Limp								
+Konfiskować	Impound								
+Nadęty	Pompous		Prissy	"Linda blew more smoke. ""That <b>prissy</b> little bitch. Yes, I worked with Jen."""					
+Cumować	Berth		Moor	A peninsula jutted out into the lake, leaving enough room for the house and a small dock, at which no boats were <b>moored</b>.					
+Zasłona, kotara	Drape		Awning						
+Plandeka	Tarpaulin								
+Kopiec, sterta	Mound		Heap						
+Zgromadzić	Muster	"<img alt=""Muster for Battle - Cards - Hearthstone"" src=""RLK_Prologue_GVG_061.gif"">"							
+Kipiący ze złości	Seething								
+Różnica zdań, sprzeciw	Dissent	Hail the mighty Errant, the god who brooks<br>no <b>dissent</b>.							
+Przewidujący	Prescient								
+Oddzielać	Sunder								
+Bóstwo	Deity								
+Bezwzględny	Ruthless	"<span style=""font-style: italic;"">Tavore knew her own kind, knew their weaknesses and was <b>ruthless</b> in exploiting them. What could drive a person to such viciousness?</span>"							
+Uroczy, osobliwy	Quaint								
+Spierać się	Quibble								
+Więzienie	Gaol								
+Rozciągnięty	Sprawling								
+Jurta (rodzaj namiotu)	Yurt								
+Hałas, zgiełk	Bustle	Soldiers moved in a <b>bustle</b> through the spacious room.	Din	The forges hammered the <b>din</b> of war once more.<br>“We’ll never find seats,” Kaladin said over the <b>din</b>. Even with the reduced population of Dalinar’s warcamp, this place was packed.					
+Wonny	Redolent								
+Pstry, kolorowy	Motley								
+Odmienny, różny	Disparate								
+Prowizoryczny, tymczasowy	Makeshift								
+Żądanie, rozkaz	Behest		Bidding						
+Kaprysy	Vagaries								
+Mulisty	Silty								
+Sączyć	Seep								
+Uczony, erudyta	Savant								
+Czubek głowy	Pate								
+Wlec się	Trudge								
+Zgrzyt	Rasp								
+Gnijący	Festering								
+Moczary, bagna	Marshland								
+Kręgi szyjne	Vertebrae								
+Brodzący	Wading								
+Szczątki unoszące się na wodzie	Flotsam								
+Sterczeć	Jut								
+Uśmierzać, łagodzić	Assuage								
+Skwierczący	Sizzling								
+Dorzecze	Basin								
+Przenikać	Percolate								leech
+Stop cyny z ołowiem	Pewter								
+Zalewać	Deluge								
+Mdły, bez smaku	Insipid		Bland		Sickly				
+Skłonny, podatny	Prone to	<div>‘You need clout,’ he said.</div><div>‘Clever man.’</div><div>‘Even as a child, you were <b>prone to</b> sarcasm.’</div><div>‘Sorry.’</div>	Amenable to	I have a task for you, Cutter. Are you <b>amenable to</b> providing a service to your patron?'	Inclined to	‘So do I, but I don’t think the warlord’s <b>inclined to</b> listen. Hood knows, he hasn’t thus far.’<br>She’s at least a Misting, and if Marsh says she’s more, I’m <b>inclined to</b> believe him.			
+Poszarpany, urwany	Jagged								
+Nędzny, obskurny	Squalid								
+Obładowany, obciążony (czymś)	Laden	Pacs <b>laden</b> with loot are often short on supplies.							
+Błahy, nieistotny	Trifling								
+Skubać, ogryzać	Nibble								
+Bezkarność	Impunity	"""Executed with <b>impunity</b>!"""							
+Dwór	Manor								
+Pilny, staranny, pracowity	Diligent								
+Pełen przepychu	Lavish								
+Cherubiczny, dziecięcy, słodki	Cherubic	Blond hair a tangled shock above a deeply tanned, <b>cherubic</b> face smeared with dirt, the child faced the ranks of soldiers with an air of unperturbed calculation.	"<img alt=""Exemplary Word: cherubic | Membean"" src=""cherubic-large.jpg"">"						
+Hulanka, popijawa	Revelry								
+Grabie, grabić	Rake								
+Zęby trzonowe	Molars								
+Kajdany	Manacle								
+Żółć	Bile								
+Rozgrzeszenie, przebaczenie	Absolution								
+Tętniący, pulsujący	Throbbing								
+Prześwitujący, przeźroczysty	Translucent		<div><div>Diaphanous</div></div>	Outside, the sunlight was nearly gone, and <b>diaphanous</b> patches of mist were beginning to form in the air.					
+Jęczeć, skomleć	Whine		Yelp						
+Wytępić	Eradicate								
+Odrażający, wstrętny	Abhorrent								leech
+Wierzchołek, szczyt	Apex								
+Pokuta, zadośćuczynienie	Atonement								leech
+Rozpadający się	Ramshackle								
+Cienki, wątły; wątpliwy	Tenuous								
+Mikrokosmos, mikroświat	Microcosm								
+Skąpy, skromny	Meagre								
+Pozbawiony środków do życia	Destitute								
+Wyprzeć się, zaprzeczyć	Disavow								
+Małomówność, powściągliwość w słowach	Reticence								
+Odpowiedzialność prawna	Liability								
+Uśpiony	Dormant								
+Przedostatni, second from last	Penultimate								
+Oddalać się	Slink								leech
+Burzliwy (np. okres), gromki (o oklaskach), hałaśliwy (np. tłum)	Tumultuous								
+Żmija	Viper	‘Other guests?’ Hedge asked. ‘You almost had one more of those, and she would have been a <b>viper </b>in your midst, Rud Elalle.’	Adder	Brullyg managed to control them because he could back his claim to being the nastiest <b>adder </b>in the pit.					
+Mieszkać	Dwell								
+Skupisko, gromada ludzi	Huddle								
+Klapka (do namiotu)	Flap								
+Ropienie	Suppuration								
+Pomysłowy, genialny	Ingenious								
+Rechot	Cackle		Chortle						
+Kadencja	Tenure								
+Ręczyć za kogoś	Vouch								
+Ugasić pragnienie	Quench								
+Część garderoby (jako towar)	Garment								
+Ślinienie się	Drooling								
+Krzykliwy, ekstrawagancki	Flamboyant								
+Podły, nikczemny	Vile								
+Skromny, pokorny	Humble								
+Parszywy, zapuszczony	Mangy								
+Przybłęda, włóczęga	Vagrant	"When the top hat went back on his head, he (Wayne) looked shockingly like a <b>vagrant</b>. Of course, he was always one step from&nbsp;<span style=""font-style: italic;"">that</span>, but it was still surprising how much of a difference two little changes could make."	Vagabond	If you can’t tell from my humble aspect, I am in dreadful need of a little luxury. I’d rather not arrive at the Shattered Plains looking like a <b>vagabond</b>.					
+Handel obnośny	Peddling								
+Odciski	Calluses								
+Spostrzegawczy, wnikliwy	Perceptive								
+Nagonka	Battue								
+Rozpraszać, pozbyć się tłumu 	Disperse	- The crowd's getting restless. Do I have the permission to <b>disperse</b> them?							leech
+Rżenie	Neighing								
+Oddział, gałąź	Branch	"<span style=""color: rgb(57, 50, 43);"">The freight dock for the Ironspine was alongside its own <b>branch</b> from the canal.<br></span>He snapped a <b>branch</b> off a tree they passed, spun it around his finger, then held it down before himself like a gnarled cane."							
+Grasować	Prowling								
+Spustoszenie, zniszczenie	Havoc								
+Niniejszym, w ten sposób	Hereby	"<span style=""color: rgb(57, 50, 43);"">'you and your warriors are free to go where you please. I am High Fist Ganoes Paran, and I <b>hereby</b> release you.'</span>"							
+Smolisty	Tarry								
+Brzoza	Birch	---							
+Opaska uciskowa	Tourniquet								
+Bóle	Throes								
+Umrzeć	perish								
+Dziedziczny (np. choroba, tytuł arystokratyczny)	Hereditary								
+Głęboko zakorzeniony	Entrenched								
+Poczekalnia, hol	Lounge								
+Czuć się urażonym	Resented								
+Szpula(obracająca się część np przedłużacz na budowę)	Spool								
+Pamięciowy	Mnemonic								
+Postrzępiony, wytarty	Frayed								
+Nierzucający się w oczy	Unobtrusive								
+Spowodować np jakieś złe wydarzenie	Precipitate								
+Postawić w stan oskarżenia	Indict								
+Wygasły (np o ubezpieczeniu)	Lapsed								
+Aleja	Avenue	Another company of guards appeared from the <b>avenue</b> to the right of the main colonnade, bristling with pikes.		/ˈævənuː/					
+Kolec	Barb								
+Zrozumieć	Apprehend								
+Nieokreślony, niejasny	Indeterminate								leech
+Ujawnić	Divulge								leech
+Zabarwiony	Tinged with								
+Tytułowy	Titular								
+Brak szacunku	Irreverence	‘Yet he chose you, meaning he is either profoundly stupid or he anticipated your <b>irreverence</b>.’							
+Dowiadywać się	Inquire								
+Kuszący, ponętny	Enticing								
+Smuga	Streak								
+Ubrany, odziany	Clad								
+Sztywny, twardy	Stiff								
+Szorstki, oschły	Curt								
+Chichot, stłumiony śmiech	Chuckle								
+Obejmować	Span								
+Ograniczenia	Strictures								
+Pielęgnować	Nurture								
+Dobrobyt, opieka społeczna	Welfare								
+Łagodzący	Extenuating								
+Czujący, odczuwający	Sentient								
+Rozgoryczenie	Bitterness								
+Koronka, koronkowy	Lace								
+Poplamiony	Blotchy								
+błyszczeć, połyskiwać, lśnić	glisten								
+Cham, prostak	Boor		Lout	“He’s a dull-minded <b>lout</b>, sir. His father left him the position, but you could hit his steel against flint all night and not get a spark, if you know what I mean.”					
+Utracić, zostać pozbawionym	Forfeit	‘Know that I intend to proclaim you an outlaw and traitor of Lether. Your life is <b>forfeit</b>.’							
+Rurka do nurkowania	Snorkel								
+Plik, rulon, zwitek	Wad								
+Trzon	Shank								
+Trzepotać skrzydłami	Flutter								
+Tłum, motłoch	Mob		Throng	In years a child of ten, I had seen and heard many wonders unknown to the <b>throng</b>; and was oddly aged in certain respects.	Rabble	The usual <b>rabble</b> lounged at tables in the room, playing at dice or discussing minor jobs.			
+Plamka	Speck								
+Uginać się	Sag								
+Wyświęcony	Ordained								
+Szeleścić	Rustle								
+Opieka	Custody								
+Porwanie, uprowadzenie	Abduction								
+Włókno	Fiber								
+Wrogość	Enmity								
+Giez (rodzaj owada)	Gadfly								
+Dolegliwość	Affliction		Malady	“You missed Lord Cabe’s ball last week! Not due to a relapse of your earlier <b>malady</b>, I hope?”					
+Podziw	Awe	---							
+Nagły, gwałtowny	Abrupt								
+Ściskanie, zaciskanie	Clenching								
+Opanowany, spokojny	Composed		Poised						leech
+Błyszczący	Glittering								
+Drżenie	Trembling&nbsp;		Trepidation						
+Zabłąkany, zagubiony	Astray								
+Zajrzeć	Peered								
+Rzucać groźne spojrzenie, patrzeć wilkiem	Scowl								
+Oblicze, wyraz twarzy	Countenance								
+Osobliwy, dziwny	Peculiar								
+Nagły ostry ból	Pang	Now, sitting in the training room with Thufir Hawat, Paul felt a sharp <b>pang</b> of fear.	Twinge	I had been too tense for too much of the day to avoid feeling my shoulders constrict in a sudden&nbsp;<b>twinge</b>.					
+Postawa	Stance								
+Napadać, atakować	Assail								
+Szczelina	Cleft		Crevasse	We’ve sent rats into every fissure, every <b>crevasse</b>, every crack. Nothing	Fissure	We’ve sent rats into every <b>fissure</b>, every&nbsp;crevasse, every crack. Nothing			
+Uniwersytecki	Tertiary								
+Nasycony	Saturated								
+Wcięcie	Notch								
+Szałwia	Sage								
+Frędzle	Tassels								
+Sad,oranżeria	Orchard								
+Wewnętrzny przymus	Compulsion								
+Ulec	Succumb								
+Niechętny	Reluctant								
+Strój, ubiór	Attire		<div><div>Garb</div></div>	"Ball gowns and dresses were beautiful—but there was something&nbsp;<span style=""font-style: italic;"">right</span>&nbsp;about Vin in simple <b>garb</b>. She wore it more comfortably."					
+Rękojeść	Hilt								
+Wypowiedzieć	Utter								
+Krzątanie	Hustling								
+Wyryty	Etched								
+falujący	rippling								
+Natknąć się	Stumbled into								
+Dywanik	Rug								
+Zachodnie wiatry	Westerlies								
+Ostrożnie	Cautiously								
+Pinezka	Tack								
+Przekupiona	Suborned								
+Uciekinierzy	Fugitives								
+Otchłań	Chasm								
+Nieudolny	Inept								
+Pieścić	Caress		Fondle	I tried not to <b>fondle </b>the envelope. At least I wasn't crass enough to dump the money on my desk and count it out.					Storm_Front
+Surowy (o osobie)	Stark		Harsh						
+Woźnica	Charioteer								
+Przeciwstawiać się	Defy								
+Postęp	Advancement								
+Opierzony	Fledged								
+Pomysłowość	Ingenuity								
+Wstążka	Ribbon								
+Niedorzeczny, absurdalny	Preposterous		Screwy	It only goes to show that people are funny when they're nervous about something. They say <b>screwy </b>things, make odd choices which, in retrospect, they feel amazingly foolish for making.	Ludicrous	There were some who thought that the judgment against me was a <b>ludicrous </b>injustice.	Incongruous	That still struck Kaladin as <b>incongruous</b>. Parshmen? Fighting? It was just so strange.	Storm_Front
+Dobrze uzasadniony	Well-founded								
+Rówieśnik	Peer	---							
+Wprowadzony	Inducted								
+Spadać gwałtownie	Plunge								
+Powstający	Emerging								
+Interweniować	Intercede								
+Nieczuły, niewrażliwy	Impervious								
+Skręcać się, zwijać się (np. z bólu)	Writhe								
+Przesiewanie	Sifting								
+Wzburzony	Perturbed								
+Pozbycie się	Riddance								
+Wydobywać miecz z pochwy	Unsheathe								
+Sięgać	Reach up								
+Wytrysk (np. krwi)	Gush								
+Rzucać	Fling								
+Jeden z dźwięków wydawanych przez kota	Caterwaul								
+Rozważając	Pondering								
+Cuchnący, śmierdzący	Fetid								
+Piżmowy	Musky								
+Zwichnięty	Wrenched								
+Złożyć, składać	Fold								
+Zręczność	Slickness								
+Schowany, wsunięty	Tucked								
+Krzyk	Clamor								
+Łydka	Calf								
+Przyziemny	Mundane								
+Kpiący	Wry	And Seren knew why. It was enough to brighten this morning, enough to bring a <b>wry </b>smile to her lips.	Derisive	<div>Silchas Ruin eyed his fellow Tiste Andii. ‘Clip, you remain blind to . . . necessity.’</div><div>A faint, <b>derisive </b>smile. ‘Hardly, O White Crow. Hardly.’</div>					
+Szeroki uśmiech	Grin								
+Wilgoć	Dampness								
+Rozstanie	Parting								
+Krawędź przepaści, urwiska	Precipice								
+Wypierać	Supersede								
+Kość w górnej części szczęki	Maxilla								
+Szept	Susurration								
+Chochla	Ladle								
+Prehistoryczna budowla megalityczna o charakterze grobowca	Dolmen								
+Nieszczęście	Calamity								
+Zachłanny, żądny	Avid								
+Udaremnić, pokrzyżować	Thwart								leech
+Chwiać się, zataczać	Stagger		Totter		Teeter	“Please do,” Elend said, bending down and scooting the tall stack of books off the table and into his arms. He <b>teetered</b> for a moment, then steadied himself and peeked to the side.	Wobble		
+Żuchwa	Mandible	---							
+Wklęsły	Concave								
+Obrzmiały	Turgid								
+Cuchnący	Rank								
+Solanka, solny	Saline								
+Sklepienie	Canopy								
+Dar wotywny	Votive offering								
+Bezbarwnie, głupio	Dully								
+Widok	Vista								
+Odwilż, rozmrażać	Thaw								
+Gumowaty, zawiesisty	Viscid								
+Żywy obraz	Tableau								
+Nieprzemakalny	Impermeable								
+Trzy osoby podejmujące wspólnie jakieś działania	Triumvirate								
+Drzazga, odłamek	Splinter								
+Spleciony	Braided								
+Wrogi, nieprzyjazny	Inimical								
+Wieczne potępienie	Perdition								
+Zadzierzysty	Perky								
+Odwet, zemsta	Retaliation								
+Letni, ciepławy	Lukewarm								
+Czopek	Suppository								
+zestaw aplikacji	suite								
+Mowny, gadatliwy	Verbose								
+Rektor	Provost								
+Śpiączkowy	Comatose								
+Znakomity	Illustrious								
+Trafny	Pertinent		Apt	The lad knows, too, what will please me and be most <b>apt</b> to stay my wrath from falling on him.					leech
+Nudny	Tedious								
+Zaoczny, pozauniwersytecki	Extramural								
+Opłata	Fare								
+Dotacja	Subsidy								
+14 dni, dwa tygodnie	Fortnight	---		/ˈfɔːrtnaɪt/					
+Cegła i zaprawa	Brick-and-mortar								
+Próbny	Probationary								
+Przyznać, naradzać się	Confer								
+Zniechęcające	Daunting								
+Mądry, roztropny	Sagacious								
+Mały	Pint-sized								
+Wzmocnić, wzmacniać	Buttress								
+Pomocniczy	Auxiliary		Ancillary<br>						
+Wieloletnia, wieczna (roślina)	Perennial	<b>Perennial</b> plant -&nbsp;A <b>perennial</b> plant or simply <b>perennial</b> is a plant that lives more than two years.							
+Przeczucie, ostrzeżenie (czegoś złego)	Premonition								
+Wymyślać	Devise								
+Polepszyć	Ameliorate								
+Wąglik	Anthrax								
+Podstęp, fortel	Subterfuge		Ruse						
+Zwracać koszty	Reimburse								
+Opuszczony, zdewastowany	Desolate								
+Stwardniały, zrogowaciały	Callous								
+Mroczny	Tenebrous		Murky						leech
+Wystawny, wspaniały	Sumptuous								
+Glony	Kelp								
+Mech	Moss								
+Wąs	Whisker								
+Winorośl	Vine								
+Koniczyna	Clover								
+Pokrzywa	Nettle								
+Welon	Veil								
+Jaśmin	Jasmine								
+Mak	Poppy								
+Ptactwo	Fowl								
+Pozłacany	Gilded								
+Łosoś	Salmon								
+Homar	Lobster								
+Polędwica	Tenderloin								
+Okoń	Bass								
+Kebab	Kabobs								
+Skrzela	Gills								
+Delikatny	Tender								
+Zupa z mięczaków	Chowder								
+Worek	Sac								
+Padlina	Carrion								
+Pstrąg	Trout								
+Żurawina	Cranberry								
+Dorsz	Cod								
+Myszołów	Buzzard								
+Chudy, niskokaloryczny	Lean								
+Lepki	Gooey								
+Dziczyzna	Venison								
+Sum	Catfish								
+Soczysty	Succulent	‘A horse – we had those – you had them. I was forced to run. Horse. Large four-legged animal. <b>Succulent </b>meat.’	Luscious	<div>‘Masan?’</div><div>‘Over here,’ came the <b>luscious</b>, heavenly voice, and a moment later she emerged out of the gloom ahead.</div>					
+Jajka faszerowane	Deviled eggs								
+Cząber	Savory								
+Zbaczać, schodzić z drogi	Deviate	So long as their goals ran in parallel, things were fine enough, and Shurq had made certain to never <b>deviate</b>, so as to avoid any confrontation.	Swerve	I <b>swerved </b>the old Studebaker into a parking place, racing a Volvo for it and winning by dint of driving the older and heavier vehicle and having the more suicidal attitude.	Veer	L'oric hesitated. They were not running towards him, but he well knew that such stampedes could <b>veer</b> at any time.			
+Oset	Thistle								
+Tuńczyk biały	Albacore								
+Podsmażony	Basted								
+Zwęglony	Charred								
+Ryś	Lynx								
+Rak(zwierzę)	Crawdad								
+Wąż	Serpent								
+Wypaczenie	Warp								
+Gotowany	Poached								
+Półksiężyc	Crescent								
+Zarodnik	Spore								
+Upieczony	Broiled								
+Niszczyciel	Ravager								
+Omułek(zwierzę, małż)	Mussel								
+Udziec	Haunch								
+Mątwa	Cuttlefish								
+Płaszczka	Manta ray								
+Lucjan (ryba)	Snapper								
+Śledź	Herring								Eng_fish Eng_food
+Żeglarz portugalski(meduza)	Man o' war								
+Śliwka	Plum								
+Babka (ryba)	Goby	---							
+Cichy, spokojny	Tranquil								
+Żyroskop	Gyro								
+Pomyłka	Blunder								
+Ukrywanie, maskowanie	Cloaking								
+Gadżet	Gizmo								
+Klucz do nakrętek, francuski	Spanner								
+Naramiennik	Bracer								
+Kaptur	Cowl								
+Haft	Embroidery								
+Płaszcz	Mantle								
+Kapcie	Slippers								
+Zwinny	Nimble								
+Odkażający, antybakteryjny	Antiseptic								
+Nękać kłopotliwymi pytaniami	Heckle								
+Nikczemny	Nefarious								
+Zuchwałość, bezczelność	Audacity		Impudence		Insolence		Temerity		
+Gburowaty	Surly								
+Uniewinnić	Acquit	"""After all as the Bible says: ''If the dick don't spit, you must acquit.''"" - Sam O'Nella"							
+Punkt podparcia	Fulcrum								
+Wykrzywienie, przekrzywienie	Contortion								
+Osa	Wasp								
+Szerszeń	Hornet								
+Fusy, osad	Dregs		Sediment	“Shake it up first,” Vin said. “So you get some of the <b>sediment</b>.”					
+Obręcz	Rim								
+Wykrzywiony	Gnarled								
+Dumać	Muse		Brood						
+Ulewa, śnieżyca	Flurry								
+Zarządzać	Enact								
+Wypad	Sally		Excursion						
+Prawdopodobieństwo	Verisimilitude								
+Brew	Brow	---							
+Podium	Dais								
+Gibki, smukły	Lithe		Slender						
+Niezdarny	Hulking		Clumsy		Maladroit	She stumbled, slowing herself <b>maladroitly</b>, as if she had forgotten how to do anything other than run.			
+Cofać się, odskoczyć	Recoil								
+Kwestionować	Gainsay	We cannot take back the deeds of Father Shadow; nor were we in any position, ever, to <b>gainsay</b> him. He led, the Edur followed.	Impugn	Hull’s actions in no way <b>impugn</b> you in our eyes, Brys. Be assured of that.’<br>'Nothing of what follows will <b>impugn</b> your honour, Captain,'					
+Wędrowny	Migratory	Out on the bay, ships. Four in all, pushing through the mist, their dark hulks crouching on the grey water like <b>migratory </b>leviathans, sweeps crabbing the swells.	Itinerant	Shurq Elalle, an <b>itinerant </b>pirate					
+Piana	Foam								
+Cofająca się fala morska	Undertow								
+Szalanda	Scow								
+Jednoznaczny	Unequivocal								
+Prestiżowy	Prestigious	"Entering	government	service, the	most	lucrative and	<b>prestigious</b>	of	occupations,	was	often	more about bribes	and	connections	than	it	was	about skill	or	aptitude."							
+Gwałtowność	Vehemence								
+Istny, prawdziwy	Veritable								
+Pismo	Missive								
+Wyżebrać	Scrounge								
+Zabawnie	Droll								
+Potajemnie	Clandestine	The marines had been flung onto the Letherii shore, not a single landing en masse, in strength, but one scattered, <b>clandestine</b>, at night.	Furtive		Covert				
+Drobiazgowy, pedantyczny	Meticulous								
+Założyć, postawić jako postulat	Posit								
+Skuteczność	Efficacy	Tehol had seen guard dogs standing no higher than his ankle, and while cute and appropriately yappy, he had doubts as to their <b>efficacy</b>, although they were probably a terror for the thumbnail-sized mice and the cats that ...							
+Błogi	Blissful								
+Odszyfrować	Decipher								
+Podglądaczy, podglądanie innych sprawia mi przyjemność	Voyeuristic								
+Śluza, rynna	Sluice								
+Tandetny, lipny	Shoddy								
+Opuszczony (budynek)	Derelict								
+Pałacowy	Palatial								
+Gmach, budowla	Edifice								
+Cudzołożyć	Fornicate								
+Kundel, pies (obraźliwie)	Mongrel		Cur	The Emperor – his Tiste Edur – Hannan Mosag – they would all give answer to these foreign <b>curs</b>.					
+Przydzielać	Allot								
+Nowobogacki, parweniusz	Upstart								
+Łączyć	Coalesce								
+Wgłębienie	Cavity								
+Kamieniołom	Quarry								
+Zgnieść	Crumple								
+Arogancja	Hubris	They had set themselves up as gods. Their <b>hubris</b> had earned them their fate. In another situation, Hrathen would have been content in leaving them to their punishment.		/ˈhjuːbrɪs/					
+Sterowiec	Blimp								
+Marakuja	Passion fruit								
+Butny	Vainglorious								
+Krużganek klasztorny	Cloister								
+Miejsce zebrań	Concourse								
+Fala	Billow								
+Magazyn	Repository								
+Łagodny (o charakterze)	Benign								
+Wywołać	Elicit								
+Rozbrykane	Riotous								
+Gryzoń	Rodent								
+Połączenie, krytyczna chwila	Juncture								
+Kinkiet (uchwyt na świecę na ścianie)	Sconce								
+Pożądać czegoś, łakomić się na cudze	Covet								
+Kroczyć dumnie	Strut								leech
+Szacunek	Deference								leech
+Wzniosły, szczytny	Lofty	‘A <b>lofty</b> notion, but you won’t find it in the real world. We have hammered freedom into a sword. And if you won’t be like us we will use that sword to kill you one by one, until your spirit is broken.’							
+Udusić	Smother								
+Wierność (w systemie feudalnym)	Fealty								
+Szmer, pomruk	Murmur								
+Pograniczny	Frontier	'I would hear details on the defence of our <b>frontier</b> cities and the Sea of Katter.'							
+Ochoczość, gotowość	Alacrity								
+Uprzejmość	Comportment								
+Niepokoić się	Fret								
+Potrącenie od dochodu	Reprise								
+Regenerowanie, powrót do życia	Revivification								
+Krzywo	Askew								
+Pojednanie	Reconciliation								
+Ozdobić, przystroić	Bedeck		Adorn						
+Oszklony (o oczach)	Glazed								
+Nieprzyzwoity	Obscene								
+Chód	Gait								
+Boleść, udręczenie	Anguish	'The woman named Lorn, the woman who once was a child, who once had a family,' he looked upon the Adjunct with <b>anguish</b> in his eyes, 'that woman does not exist. She ceased to exist the day she became the Adjunct.'							
+Niepewny	Tentative	Slowly, <b>tentatively</b>, the Jhag clambered upright once more. ‘That was most alarming. It seems we may have to fly after all.’	Precarious	The Malazan Empire is at its most <b>precarious </b>moment, and all is uncertain, hovering on the cusp.					leech
+Cechą bycia niepisanym, niesłychanym, niewysłowionym, niewymownym	Ineffability								
+Nieodwołalny	Irrevocable								
+Zdezelować, zużyć wskutek użytkowania	Dilapidate								
+Nadproże	Lintel								
+Rosnące w nieregularny, nieuporządkowany sposób (o włosach w szczególności)	Straggly								leech
+Kołtunowaty	Matted								leech
+Grymas twarzy	Wince	‘Last in, looking around,’ Lostara said without thinking, then <b>winced</b>. ‘Sorry, Adjunct—’							
+Oszczędność, skromność	Frugality								
+Przyglądać się badawczo	Peruse								
+Szpik kostny	Marrow								
+Zwracać pokarm	Regurgitate								
+Blady	Wan	The stone walls were cold and dark, his candle a <b>wan</b> light.	Pallid	Whiskeyjack only now noted the <b>pallid</b> cast of the healer’s round face. ‘Recoiled?’	Pallor	Her flesh did not decay, although its <b>pallor</b> was noticeably unhealthy.			
+Zaczerwienione oczy	Bleary-eyed								
+Zasępiać się	Despond								
+Odwrotnie	Conversely								
+Ogromny, kolosalny	Prodigious		Immense						
+Zestawienie	Tally								
+Pouczać	Edify								
+Wyrok	Adjudication								
+Zapobiec (poprzez czyn wykonany zawczasu)	Obviate								leech
+Zalety i wady	Merits and demerits								
+Malinka	Hickey								
+Dwustronny	Bilateral								
+Zrodzić, spłodzić	Beget								
+Nierozważny	Precipitous								leech
+Strachliwy	Timid	Barathol had been trudging back and forth during this conversation, and now Chaur had come down, <b>timidly</b>, closer to the water.							
+Rosnąć szybko	Burgeon								
+Rozmokły	Sodden								
+Zwymyślać, skrzyczeć	Berate								
+Omylny	Fallible								
+Odosobniony, ustronny	Secluded								
+Konsekwencje	Ramifications								
+Wysterylizować	Spay								
+Wola	Volition								
+Rozczochrany, potargane 	Dishevelled		Ruffled						
+Gorączkowy, szaleńczy	Hectic		Febrile						
+Skandaliczny	Egregious								
+Wymagane (przez zajmowaną pozycję)	Incumbent	Furthermore, it seems <b>incumbent</b> that, for the moment at least, we should do nothing.<br>I can speak on behalf of the Malazans. In that capacity, however, it’s <b>incumbent</b> that I ask a few questions first.							leech
+Afiszować, obnosić się	Flaunt	Jaghut were very different in another way—they did not <b>flaunt</b> their power. And many of their efforts in self-defense were…passive.		/flɔːnt/					
+Niepocieszony	Disconsolate								
+Rozrzutny	Profligate	Mogaba's soldiers complained that the general was too <b>profligate</b> with their lives.							
+Głupkowaty, idiotyczny	Inane								
+Zaćma, katarakta(duży wodospad)	Cataract								
+Jałowy	Barren								
+Spokojny, pogodny	Serene	There was nothing normal to this lake, Cotillion knew, although the scene it presented from this section of the shore was deceptively <b>serene</b>. Barring the lack of birds. And the absence of molluscs, crustaceans or even insects.	Placid	He stood on a rise, before him a gentle, elongated slope reaching down to a lake’s <b>placid </b>waters.					
+Kara	Chastisement								
+Korki (buty)	Cleats								
+Wałęsać się	Loiter								
+Zniedołężniały	Decrepit								
+Przebłaganie	Propitiation								
+Płodny, żyzny	Fecund								
+Przybysz	Sojourner								
+Śluz, wydzielina	Mucus								
+Zgasić	Douse								
+Pyszny, apodyktyczny	Overbearing	He’s effective, and I don’t think he even knows that he’s being <b>overbearing</b>.							leech
+Na zawiasach	Hinged								
+Sukurs, odsiecz	Succour								
+Domysł, przypuszczenie	Surmise								
+Dłuto	Chisel								
+Zaimprowizowany	Impromptu								
+Żmudny	Arduous								
+Sprzeczka	Altercation								
+Poplecznik	Adherent								
+Ociosany	Hewn								
+Żarzyć, hartować	Anneal								
+Skarpa	Escarpment								
+Królewski	Regal								
+Ukojenie, spokój	Serenity								leech
+Bagno, trzęsawisko	Quagmire	---							
+Sanie (do ciągnięcia przez psy)	Travois								
+Sanie	Sledge								
+Aczkolwiek, chociaż	Albeit	Almost two years had passed. Then she had been a youth, <b>albeit</b> one with the life experiences of someone far older.		/ˌɔːlˈbiːɪt/					
+Małomówny	Taciturn								
+Zadowolony	Content								
+Niedostatek, brak (czegoś)	Paucity	For all our takings of late, we still possess a strange <b>paucity </b>in actual coin, and I want to know why.	Dearth	We have reached a state of crisis – the <b>dearth</b> of hard coin, of silver, of gold, of cut gems and indeed of copper bars, is now acute.					
+Urwis, łobuz	Urchin								
+Miłośnicy, kibice	Aficionados								
+Pobyt	Sojourn								
+Wędkarstwo	Angling								
+Drapieżnictwo	Predation								
+Beztrosko	Blithely	All eyes turned to Silverfox, who <b>blithely</b> continued, ‘Those sappers and their games – they cheat, don’t they?’	Jauntily	He didn't sound right. His footsteps fell more heavily, <b>jauntily</b>, and he whistled. A new guy.					Storm_Front
+Zwięzłość, treściwość	Brevity								
+Posocznica	Sepsis								
+Zapadać	Subside								
+Obracać	Swivel								
+Przemknąć	Flit								leech
+Przedwczesny, wcześnie rozwinięty	Precocious								
+Przechwycić	Intercept								
+Rozpowszechniony, wszechobecny (w danym miejscu)	Pervasive		<div><div>Prevalent</div></div>	Mist floated in the air, <b>prevalent</b> as ever, though the balcony was close enough to the keep’s warmth that the mist was weak.					leech
+Zjadliwy (szczep)	Virulent (strain)								
+Wnętrzności, trzewia	Viacera								
+Ekshumować	Disinter								
+Olśnienie	Epiphany								
+Obalić (teorię), wykazać błędność twierdzeń	Refute	He said as much now, daring Stilgar to <b>refute</b> his argument.							
+Krótkotrwały	ephemeral								
+Zieloność, zieleń	Verdancy		Verdure	It was in mid-summer, when the alchemy of Nature transmutes the sylvan landscape to one vivid and almost homogeneous mass of green; when the senses are well-nigh intoxicated with the surging seas of moist <b>verdure </b>and the subtly indefinable odours of the soil and the vegetation.					
+Jeleń	Deer								
+Ruja u jeleni	Rut								
+Świerk	Spruce								
+Jałowiec	Juniper								
+Krzew	Shrub								
+Zad	Rump								
+Próżność	Vanity								
+Zdobycz/kamieniołom	Quarry								
+Prawdziwość	Veracity								
+Żołnierz w pełnym uzbrojeniu	cataphract								
+Zaprzestanie	cessation								
+Ospały, senny	Languid		Languorous 						
+Obłudny, fałszywy	Unctuous	Pearl would not turn to face the fat, <b>unctuous </b>man. He dare not, lest his impulse overwhelm him	Disingenuous	<div>Another bow. ‘As I said, Emperor, the guiding hand was yours.’</div><div>To be so <b>unctuous</b> was to reveal contempt. Rhulad understood that much.</div>					leech
+Spiżarnia	Larder								
+Napomnienie	Admonishment								
+Lodowaty	Gelid	This was old anger, held back overlong, now turning the air gelid and brittle.	Frigid	But his mind cleared, as if he’d suddenly bathed in <b>frigid</b> water.					leech
+Suszarnia	Kiln								
+Gawron	Rook								
+Lenistwo	Indolence	<div>‘Find allies. Our kin—’</div><div>‘Are fools. Grown soft with <b>indolence</b>, blind with uncertainty.</div><div>They are more lost than is Rhulad.’</div>							leech
+Kopiec (fizyczny)	Cairn								
+Dwupłciowy, obojniacki	androgynous								
+Kufel z pokrywką	Tankard								
+Plądrować	Forage								
+Wycieńczony	Enervated								
+Pobierzny, powierzchowny	Perfunctory		Cursory	He [Silchas Ruin] explored each such side chamber, his interest desultory and <b>cursory</b> at best.	Superficial	The cuts on his fingers were <b>superficial</b>, though they stung like hell and the blood made his grip slippery.			
+Strumyczek	Rivulet								
+Wzruszający, chwytający za serce	Poignant								
+Wodnik (zodiak)	Aquarius ♒								
+Baran (zodiak)	Aries ♈								leech
+Byk (zodiak)	Taurus ♉								leech
+Bliźnięta (zodiak)	Gemini ♊								
+Rak (zodiak)	Cancer ♋								
+Lew (zodiak)	Leo ♌								
+Panna (zodiak)	Virgo ♍								
+Waga (zodiak)	Libra ♎								
+Skorpion (zodiak)	Scorpio ♏								
+Strzelec (zodiak)	Sagittarius ♐								
+Koziorożec (zodiak)	Capricorn ♑								
+Ryby (zodiak)	Pisces ♓								
+Podłużny	Oblong								
+Wapień	Limestone								
+Tynk	Plaster								
+Czerw	Grub								
+"Smark (""wydzielina z nosa"" xd)"	Snot								
+Portki	Breeches								
+Dziecinny	Puerile								
+Interpretacja, wykonanie	Rendition								
+Mocna strona	Forte								
+Potomność, wszystkie przyszłe pokolenia	Posterity								leech
+Przerażający, zatrważający	Appalling								
+Pogardliwy, lekceważący	Contemptuous								
+Nieokiełznany, niepohamowany	Unbridled								
+Wspaniałość	Grandiosity								
+Gryzący, cierpki	Acrid								
+Flecista z Hamelin	Pied Piper of Hamelin								
+Birema	Bireme	The Hiroth <b>bireme</b> drummed like thunder in the heaving swells of this fierce north sea							
+Morderczy	Internecine								
+Kulić się że strachu	Cower								
+Pociągać za sobą	Entail								
+Sutek	Teat								
+Spieniona ślina	Froth								
+Nieożywiony, nieczuły (np kamień, materia)	Insensate	Would-be King of the Isle, crushed and smeared flat under <b>insensate </b>ice. Face to face with that kind of truth had been like dragon claws through his sail. After all he’d done . . .							
+Wyrzutek	Pariah								
+Warunek, zastrzeżenie	Stipulation								
+Piorunujący (o chorobie)	Fulminant								
+Naprężony, napięty (o mięśniach)	Taut	Elend flared pewter. A warm sensation—now familiar to him—burst to life in his chest, and his muscles became <b>taut</b> with extra strength and energy.							
+Pieśń pogrzebowa	Dirge	<div>‘To create a professional army? Yes, it’s essential, but it will change everything. Your people, your culture, everything.’ He paused, then added in a dry, mocking tone, ‘You’ll need a new song.’</div><div>‘Then you must create it,’ Redmask replied. ‘Choose one from among the Malazans. Something appropriate.’</div><div>‘Aye,’ the man muttered, ‘a <b>dirge</b>.’</div>							
+Umierający, konający	Moribund								
+Rozżarzony	Incandescent	When Fear was tugged backward, when his throat opened wide, Trull Sengar felt his mind, his soul, obliterated, inundated by <b>incandescent </b>fury, and he was moving forward, the tip of his spear seeking the slayer of his brother<br><br>Incandescent light bulb							
+Łączność	Liaison								
+Przysłowie	Proverb								
+Podżegać	Instigate	"<span style=""color: rgb(57, 50, 43);"">The crew had done an amazing job of <b>instigating</b> a house war; three entire Great Houses were no more, and the rest were seriously weakened.&nbsp;</span>"	Foment	"Free the Letherii to
+rebel. Aye, <b>foment </b>a civil war, the very thing we fled the
+Malazan Empire to avoid."					Reapers_Gale
+Naszej ery	Common Era								
+Samotność	Reclusiveness								
+Przypadkowy	Fortuitous								
+Dręczyć	Badger								
+Wyróżniający się, widoczny	Prominent	The Chancellor’s hands, there on the desktop, had gone white, the veins and arteries <b>prominent </b>in their sickly blue and green hues. The hands – his hands – felt cold as death.							
+Przyjazna, koleżeńska twarz	Amicable face								
+Gama (kolorów)	Gamut	Tyrannical control was dependent on a multitude of often disparate forces, running the <b>gamut </b>from perception to overt viciousness.							
+Grzane wino	Mulled wine	---							
+Szarpana wieprzowina	Pulled pork	---							
+Jęczmień	Barley								
+Nasiona rzepaku	Rapeseed								
+Pszenica	Wheat	---							
+Rośliny strączkowe	Legumes	---							
+Kąt ostry	Acute angle								
+Smalec	Lard								
+Roślina ozdobna	Ornamental plant	---							
+Rozweselić	Exhilarate								
+Parafia	Parish								
+Porosty	Lichen								
+Iść spokojnym krokiem	Amble								
+Wyprzeć i zastąpić	Supplant								
+Praca podrzędna	Menial job								
+Pomywacz	Scullion								
+Unosić się radością	Exult	While those who possessed wealth clearly <b>exulted</b> in its display, that very ostentation underscored the fact that they were a distinct minority.							
+Ponury	Sullen	Silchas Ruin appeared, leading a dozen mounts, accompanied by <b>sullen </b>moaning from the scabbarded swords.							
+Pociągający	Winsome								
+Chciwość	Avarice	It had become a simple enough thing, a lone, seemingly lost woman of high birth, wandering through crowds unaware of the hooded looks and expressions of <b>avarice </b>tracking her. She was like the bait the fisher folk used to snare brainless fish in the river.							
+Zakłopotanie	Bemusement	He watched as she sought to look past him, first to one side, then the other. <b>Bemused</b>, Bugg turned, to see Tehol moving back and forth in an effort to keep the manservant between himself and the woman on the bed. ‘Tehol? What are you doing?’							Reapers_Gale
+Odrobina, mała ilość czegoś	Modicum	The Jaghut had come to comprehend the nature of futility, inspiring the Errant to a certain <b>modicum </b>of empathy for those most tragic of people.							
+Potępiać	Decry	<div>‘I suppose we do (have a strange relationship with our gods). Some <b>decry </b>it as cynical and they may have a point.</div>							Reapers_Gale
+Zdradziecki (w podstępny, ukryty sposób)	Insidious	What did they know? How vast and <b>insidious </b>this deceit?							
+Święto Bożego ciała	Corpus Christi	---							
+Rakotwórczy	Carcinogenic	---							
+Zmartwienie	Chagrin	Memory or no, you are no stranger to me, and I have been much <b>chagrined </b>of late, seeing you so forlorn.							
+Lękać się, drżeć że strachu	Quail	<div>‘Quiet! You have heard my will, Hannan Mosag. Defy me again and I will have you flailed.’</div><div>Hannan Mosag did not <b>quail </b>at the threat.</div>							Reapers_Gale
+Rzeczownik	Noun	---							
+Psychiatra (kolokwialnie)	Shrink (noun)	---							
+Prokurator okręgowy	DA	---	District Attorney	---					
+Paser	Fence								
+Czcigodny, sędziwy 	Venerable 	His gaze noted the disembarking of Tomad Sengar – the <b>venerable </b>warrior looking worn and aged...							Reapers_Gale
+Opatrzność boża 	Providence 								
+Ciosać 	Knap								
+Pochlebca, bootlicker	Sycophant 	<div>‘A word or two, no more than that. I am Bruthen Trana—’</div><div>‘One of Rhulad’s <b>sycophants</b>.’</div><div>‘Alas, no. I was appointed early in the regime to oversee the Letherii security organization known as the Patriotists.</div>							Reapers_Gale
+Jawny, otwarty	Overt	While the authority he represents no doubt bolsters compliance, I rarely make <b>overt </b>use of it.							Reapers_Gale
+Rozkoszować się 	Luxuriate 	<b>Luxuriating </b>in their unearned wealth, squatting on land not their own, arrogant enough to demand that it change to suit their purposes.							Reapers_Gale
+Zestawienie(z kontrastem)	Juxtaposition	‘A most extraordinary <b>juxtaposition </b>there,’ she replied, reaching for another hog’s ear. ‘Idiocy and genius. In particular, his genius for creating idiotic moments.’							Reapers_Gale
+Przeciąganie liny	Tug of war	---							
+Suszona śliwka	Prune	---							
+Później niż zwykle	Belatedly 	He hacked out a noise Seren <b>belatedly </b>realized was laughter.							Reapers_Gale
+Offspring of a demon and human	Cambion	---							The_Binding_Of_Isaac
+Niepokalane poczęcie	Immaculate conception 	---							The_Binding_Of_Isaac
+Drób 	Poultry 	---							
+Mintaj	Pollock 	---							
+Zabronić 	Forbid	With, Onrack, your love. Yours was a <b>forbidden </b>desire and it wounded so many. But not me.							
+Leżący brzuchem do góry	Supine	Orders were given, passed down the ragged row of <b>supine </b>soldiers.							Reapers_Gale
+Przeciwnik 	Adversary 	<b>Adversaries</b>, dignitaries, ladies and gentlemen<br>My beloved citizens<br>It is time to ignite the mighty flame<br>Of the royal beacon							Song
+Dostojnik (osoba ważna że względu na rangę lub pozycję)	Dignitary 	Adversaries, <b>dignitaries</b>, ladies and gentlemen<br>My beloved citizens<br>It is time to ignite the mighty flame<br>Of the royal beacon							Song
+Skroń 	Temple (not building)	And the quarrel sank into the side of the man’s head, dead in the centre of his left <b>temple</b>.							Reapers_Gale
+Gniew	Ire	Raise the <b>ire </b>of these people, Karsa, and you will not have to wait long to face the Emperor.							Reapers_Gale
+Schować 	Stow	‘You presume too much, Sergeant. Now return to your squad, tell your soldiers to <b>stow </b>all the theorizing, and go get some sleep.’							Reapers_Gale
+Nienawistny	Invidious 	I was born to be a traitor<br><b>Invidious </b>to the core							Song
+Dawne czasy 	Times of yore 	I betray to be the saviour<br>In times to come and<b> times of yore</b>							Song
+Gubiące liście zimą (o drzewach)	Deciduous	Beyond the ice field’s ragged demise two thousand paces distant, copses of <b>deciduous </b>trees rose in defiant exuberance, broken here and there by glades green with chest-high grasses.							Reapers_Gale
+Zagajnik, mała grupa drzew	Copse	Beyond the ice field’s ragged demise two thousand paces distant, <b>copses </b>of deciduous trees rose in defiant exuberance, broken here and there by glades green with chest-high grasses.							Reapers_Gale
+Obfitość, bujność 	Exuberance	Beyond the ice field’s ragged demise two thousand paces distant, copses of deciduous trees rose in defiant <b>exuberance</b>, broken here and there by glades green with chest-high grasses.							Reapers_Gale
+Ławica	Shoal	Wondering when the next vanishing of the <b>shoals </b>would spell her watery demise [sacrifice].							Reapers_Gale
+Drapieżny	Rapacious	And plants that, when one brushed innocently against them, started up an awful itching rash that then leaked some kind of oil – this was a true underworld, peopled by demon farmers and every life form of the night a raving, <b>rapacious </b>devourer of desertborn men.							Reapers_Gale
+Łotwa 	Latvia 	---							Geography
+Wypolerować	Burnish	And there was Masan Gilani, another invitation to manly blubbering – oh, how Shurq wished she had skin that luscious, <b>burnished </b>hue, and the graceful,&nbsp;leonine&nbsp;lines of those long legs and full thighs, the swell of unsagging breasts with nipples that made her think of overripe figs – not that I needed to peek, she’s got less modesty than me and that’s saying a lot indeed.							Reapers_Gale
+Lwi/Lwie (przypominające lwa)	Leonine	"And there was Masan Gilani, another invitation to manly blubbering – oh, how Shurq wished she had skin that luscious, burnished hue, and the graceful, <b>leonine </b>lines of those long legs and full thighs, the swell of unsagging breasts with nipples that made her think of overripe figs – not that I needed to peek, she’s got less
+modesty than me and that’s saying a lot indeed."							Reapers_Gale
+Garbić się, siedzieć przygarbionym	Slouch	He <b>slouched </b>in the chair at the other end of the long table, directly opposite the Adjunct but with his heavy-lidded eyes fixed on Masan Gilani.							Reapers_Gale
+Lubieżny	Lascivious	The man truly believed that <b>lascivious </b>leers could make a woman swoon with desire.							Reapers_Gale
+Omdleć, zemdleć	Swoon	The man truly believed that lascivious leers could make a woman <b>swoon </b>with desire.							Reapers_Gale
+Porzucowny przez ukochanego	Lovelorn	‘Poor Brullyg’s despondent,’ Shurq said. ‘And <b>lovelorn</b>.’							Reapers_Gale
+Bogaty, zasobny	Opulent 	In the city of Drene at this time, riots raged over the entire north half of the city, and with the coming night the mayhem would spread into the more <b>opulent</b> south districts.							Reapers_Gale
+Wstrętny, ohydny	Odious 	‘I assume you won’t let me strangle this <b>odious </b>worm.’							leech Reapers_Gale
+Skrajne ubóstwo	Penury 	Sunken eyes wherein resided the despairing <b>penury </b>of his spirit, a spirit that at times pushed close to those glittering dark prisms and let loose its silent howl.							Reapers_Gale
+Pobożny, bogobojny	Pious 	"‘Retribution seen in natural catastrophes is
+manufactured by all too eager and all too <b>pious </b>people, each one
+convinced the world will end but spare them and them alone."							Reapers_Gale
+Gadatliwy, rozgadany	Loquacious	‘I become <b>loquacious </b>when I get nervous, Master Bugg.’							Reapers_Gale
+Zmienny (o człowieku)	Fickle	Because our masters are <b>fickle</b>. You might wake up one morning with a toothache, leaving you miserable and short-tempered, and in consequence an entire family of slaves might suffer devastation before the sun’s at midday.							Reapers_Gale
+Drzewo iglaste 	Conifer	This patchwork landscape extended onward, climbing modest hills until those hills lifted higher, steeper, and the forest canopy, unbroken now, was the darker green of <b>conifers</b>							Reapers_Gale
+Krzykliwy, hałaśliwy	Obstreperous	... jaws [of a dragon] hingeing open to unleash deadly magic down on the <b>obstreperous </b>emlava [lynx-like creature] and their masters.	Vociferous&nbsp;	"The	arbiters	had	delivered	the	journal	to	her	reluctantly,	and	with <b>vociferous</b>	justification."	Raucous	The sky overhead was <b>raucous</b> with sound and motion as thousands of birds winged southward.			Reapers_Gale
+Przeprowadzać ciągłe ataki	Harry	‘Pully and Skwish seem to have decided their sole purpose in living these days is to <b>harry </b>me at every turn.’							Reapers_Gale
+Pienić się, kipieć	Churn	Soldiers from both of the squads on that haunted ship were visible on the deck, a handful gathered about a game of bones or some such nefarious activity, whilst the sweeps <b>churned </b>the water in steady rhythm.							Reapers_Gale
+Zdolności piśmiennicze	Penmanship	‘I have decided to accompany you, Lieutenant. To oversee your <b>penmanship</b>.’							Reapers_Gale
+Dobre maniery	Decorum	For a man? Well, <b>decorum </b>for one, as in not taking advantage of your rank.							Reapers_Gale
+Rycerskość (galanteria)	Chivalry	All real acts of <b>chivalry </b>are forms of repressed behaviour.							Reapers_Gale
+Patrzeć zalotnie	Ogle	‘You get the <b>ogles </b>because you want the <b>ogles</b>, Masan Gilani. Keep your armour on and we’ll all forget about you quick enough.’							Reapers_Gale
+Chodzić kołysząc biodrami	Sashay	He watched Masan Gilani <b>sashay </b>her way up the main deck to where Balm and the rest were gambling, Crump with all the winnings, thus far.							Reapers_Gale
+Przeciągły, przewlekły	Protracted	Conquered by barbaric Tiste Edur, and now in the midst of a <b>protracted </b>war that might well bleed them out, right down to a lifeless corpse.							Reapers_Gale
+Wtajemniczony	Privy	A very real possibility, and Shurq was not <b>privy </b>to any details of the campaign so she had no way of knowing either way.							Reapers_Gale
+Przeczyścić	Scour	Those fires were so hot, now, burning – but there was no pain. Pain had been <b>scoured </b>away, cleansed away.							Reapers_Gale
+Jaskrawe, krzykliwe, barwne	Gaudy	From a side entrance, the new Chancellor entered in a swirl of <b>gaudy </b>robes.							Reapers_Gale
+Brudny	Grubby	Most commanders would have raged at this – uncontrolled soldiers raising mayhem somewhere ahead, a handful of <b>grubby </b>marines who’d lived in the wilds for too long now battering at the palace door, frenzied with bloodlust and eager to deliver vengeance.							Reapers_Gale
+Paplać, gderać	Natter	‘Can you believe that, Captain? Brullyg an old friend of yours and you can’t e’en get in to see him while a bunch of cheap foreigners can <b>natter </b>in his ear all day an’ every day!’	<div><div>Prattle</div></div>	“I stayed home today; listening to noblewomen <b>prattle</b> over their lunches can get a bit annoying.”					Reapers_Gale
+Przekonywujący, nieodparty (argument)	Cogent	The newspaper's lawyers must prepare a <b>cogent</b> argument 							Reapers_Gale
+Pochować (zwłoki)	Inter	Beneath the jumbled boulders, sandy earth and snaking dead roots, the capstone that had once protected a slab-walled burial chamber had cracked, collapsing to swallow the space beneath, and in so doing settling an immense weight upon the body <b>interred </b>within.							Reapers_Gale
+Zapał, żarliwość	Ardour	One look at the odious stains your feet have left on that wall is enough to quench any <b>ardour </b>I might – in sudden madness – experience							Reapers_Gale
+Najważniejszy	Paramount	Of course, it is not in a single man’s mind to think in terms of generation upon generation, although the need to sow his seed is ever <b>paramount</b>.							Reapers_Gale
+Wesołość, wyrażona przez śmiech	Mirth	The eyes, a soft brown, were brimming with silent <b>mirth </b>with each statement.							Reapers_Gale
+Tolerować krytycyzm lub sprzeciw	Brook	"Hail the mighty Errant, the god who <b>brooks
+</b>no dissent."							Reapers_Gale
+Kasztan	Chestnut	---							
+Drwina, kpić	Jeer	Ain’t nobody waiting other<br>side of Hood’s Gate, unless it’s to <b>jeer</b>.	Deride	Shan took every occasion to <b>deride</b>, insult, and demean Vin.<br>“Do not <b>deride</b> someone’s faith simply because you do not share it, Lord Cladent,”	Gibe	"Shaizan	didn’t	have	the	patience for	witticisms	or	<b>gibes</b>.<br>Bridge Four is better than petty <b>gibes</b> and threats."			Reapers_Gale
+Psiarnia	Kennel	Those Edur pulled out fast as hares in a <b>kennel</b>.							Reapers_Gale
+Wyzwolić, wyplątać (z trudnej sytuacji)	Extricate	‘She [the Adjunct Tavore] was taking them [the Bonehunters] to Lether – to the Tiste Edur empire – once she managed to <b>extricate </b>them from Malaz harbour.							Reapers_Gale
+Nadmiar, mnóstwo (czegoś)	Plethora of (something)	If the ancient tales were true, there had once been a <b>plethora of</b> instruments in use among the Tiste Edur, but most of these were now unknown, beyond the names given them.							Reapers_Gale
+Zwapniała kość 	Calcified bone	An array of <b>calcified bones</b> were knotted in the filthy long hair dangling from the warrior’s mottled, scarred pate.							Reapers_Gale
+Srogość, dotkliwość	Severity	It was getting easier to disdain these bold gestures, the <b>severity </b>so readily embraced by males of any species.							Reapers_Gale
+Peryferie (np miasta, państwa)	Fringe (territories)	There had been backward tribes all along the <b>fringe </b>territories of the Letherii kingdom where such archaic notions were practised...							Reapers_Gale
+Niewinny, nieszkodliwy	Innocuous	A Letherii soldier approached – an oversized man he’d seen before – with a pleasant smile on his <b>innocuous</b>, oddly gentle face.							Reapers_Gale
+Złowieszczy, złowrogi	Baleful	Hedge sensed that night was close, as the wind’s pockets of warmth grew more infrequent, the ember cast to what he assumed was west deepening into a shade both lurid and <b>baleful</b>.	Portentous	"“Ham,” Elend said, “<span style=""font-style: italic;"">everything</span>&nbsp;seems <b>portentous</b> to you. We’ll be fine.”"					Reapers_Gale
+Lakoniczny (krótkie, zwięzłe wypowiedzi)	Laconic	<div>‘We got gold, damn you!’</div><div>‘Everybody’s got that,’ replied the barkeep, <b>laconic </b>as ever.</div>							Reapers_Gale
+Niewytłumaczalny	Inexplicable	Beneath their strange armour, beneath the fused swords at the end of the K’ell Hunter’s arms, beneath their silent language and <b>inexplicable </b>alliance with Redmask of the Awl, the K’Chain Che’Malle were reptiles, and their blood was cold, and deep in their brains, perhaps, could be found ancient memories, recollections of a pre-civilized existence, a wildness bound in the skein of instincts.							Reapers_Gale
+Rytm, takt	Cadence	In the wake of this sudden horror, the Letherii horns sounded like cries of rage, and all at once the wedges were moving down the slope, and some battle song lifted skyward to set <b>cadence </b>– but it was a shrill sound, erupting from the throats of shaken soldiers.							Reapers_Gale
+Radość, wesołość	Glee	Shurq Elalle, who had been <b>gleefully </b>observing Brullyg’s emotional dissolution, slowly frowned.	Elation						Reapers_Gale
+Bezkompromisowy, nieugięty	Adamant	Redmask had been <b>adamant </b>with his instructions.							Reapers_Gale
+Iskrzyć	Coruscate	"He saw in Bottle <b>coruscating </b>waves of raw power, a refulgence devoid of all control – but that would come. It
+will come."							Reapers_Gale
+Blask	Refulgence	"He saw in Bottle coruscating waves of raw power, a <b>refulgence </b>devoid of all control – but that would come. It
+will come."							Reapers_Gale
+Usadowniony	Perched	An owl, <b>perched </b>high on a branch of a dead tree, had watched the troop pass.							Reapers_Gale
+Żałosny	Piteous	Rhulad cried out, a <b>piteous </b>sound that echoed in the empty chamber.							Reapers_Gale
+Rekompensata, naprawienie krzywdy	Redress	Few mortal priests understood the necessity for <b>redress</b>, although they often spouted the notion in their sermons of guilt, with their implicit extortions that did little more than swell the temple coffers.							Reapers_Gale
+Kazanie (np księdza)	Sermon	Few mortal priests understood the necessity for redress, although they often spouted the notion in their <b>sermons</b> of guilt, with their implicit extortions that did little more than swell the temple coffers.							Reapers_Gale
+Koleżeństwo	Camaraderie	Trull Sengar was like that, inviting friendship and <b>camaraderie </b>like the sweet scent of a flower – probably a poisonous one – but that might be just me.							Reapers_Gale
+Potylica (tylnio-górna część czaszki)	Occiput	---							Reapers_Gale
+Potyliczny	Occipital	When it [paw of soletaken] had completed its passage, all that was left was a section of <b>occipital </b>plate attached to a flopping patch of scalp, dangling from the back of the neck.							Reapers_Gale
+Zalać (wodą, rzeczami do zrobienia)	Inundate	The recent floods had <b>inundated </b>both this level and the one above it, although the waters had since drained, leaving behind thick silts and the stench of stagnant, filthy water.<br><br>Tanal Yathvanar said nothing, <b>inundated </b>with a storm of suspicions, none of which he could isolate, chase down.							Reapers_Gale
+Obojczyk	Clavicle	A slash opened up the Betrayer’s skin at the base of his throat, the tip skittering away across one <b>clavicle</b>; then a thrust, punching into the apparition’s left shoulder muscle.	Collarbone	The sword lashed out in a blur, taking the horse from the front, at the neck, just above its <b>collarbones</b>.					Reapers_Gale
+Cieńko pokrojone kawałki	Slivers	"If I get to you, dear
+Emperor of Lether – if I get to you first, I’m going to slice you
+into <b>slivers</b>. Slow, with lots of pain."							Reapers_Gale
+Ogłupiały z miłości (zauroczenia)	Besotted	‘The fool’s <b>besotted</b>,’ her corporal said from behind Skulldeath.							Reapers_Gale
+Pędzone stado [zwierząt]&nbsp;	Drove	Strangers, and strangers could die in <b>droves </b>for all he cared.							Reapers_Gale
+Wejście boczne lub tylne	Postern	The guards standing at the side <b>postern </b>gate saluted.							Reapers_Gale
+Pogrom (wroga)	Rout	As Fiddler led his squad into a seeming <b>rout</b>, with fifty or sixty Letherii soldiers charging after them, Gesler raised his hand, which held a burner.							Reapers_Gale
+Ostrożny, przezorny	Circumspect	<div>The guard hesitated, then said, ‘I will assemble an escort—’</div><div>‘No no. I intend to be <b>circumspect</b>.’</div>	Prudent	Besides, I think it’s <b>prudent</b> to keep Renoux’s activities a bit removed from the Lord Ruler.					Reapers_Gale
+Nawoływanie	Exhortation	Failure to keep the streets clean was symbolic of a moribund culture, a culture that had, despite loud and public <b>exhortations </b>to the contrary, lost its sense of pride, and its belief in itself.							Reapers_Gale
+Znużenie	Lassitude	He continued looking round, feeling a heavy <b>lassitude </b>settle on his shoulders.							Reapers_Gale
+Kosz z przykrywką (piknikowy)	Hamper	Ursto unstoppered the jug as Pinosel unwrapped the <b>hamper</b>.							Reapers_Gale
+Smakołyk	Tidbit	He reached for a <b>tidbit </b>and she slapped his hand away.							Reapers_Gale
+Kawałek, 'gryz'	Morsel	With her hands full, he snatched the tidbit then leaned back, content as he popped the <b>morsel </b>into his mouth.							Reapers_Gale
+Sadza	Soot	Through the stench and <b>sooty </b>puddles of the compound, figures walked, armoured as soldiers might be and awkward in the heavy gear.							Reapers_Gale
+Odprzysięgać, wypierać się (np. wiary)	Abjure	But, since you <b>abjure </b>all aspects of humour, anything I might consider and then observe with the word “funny” is obviously something you would not understand.							Reapers_Gale
+Wykwalifikowany, szanowany i wybitny	Eminent	Janath, once <b>eminent </b>scholar, had found in herself a beast, prodded awake as if from a slumber of centuries, perhaps millennia.							Reapers_Gale
+Owinąć	Enwreathe	Fouled K’ell, Naw’rhuk A’dat and Matrons, said Silchas Ruin as, <b>enwreathed </b>in sorcerous light, he explored each such side chamber, his interest desultory and cursory at best.	Swathe	<b>Swathed </b>in the furs the Andii had provided, Udinaas moved up alongside her.					Reapers_Gale
+Grynszpan (niebiesko-zielony barwnik powstający na miedzi), uogólnienie patyny	Verdigris	Armour green with <b>verdigris </b>and furred with slime.							leech Reapers_Gale
+Chrząstka	Cartilage	<div>But now her other hand took him by the throat.</div><div>And squeezed.</div><div><b>Cartilage </b>crumpled like eggshells.</div>							Reapers_Gale
+Nadmierny, przesadny	Inordinate	More than this, the Letherii Empire had been hunting them for an <b>inordinate </b>amount of time, and out of forbearance Silchas Ruin had ignored the affront.	Exorbitant	“The cost is <b>exorbitant</b>,” Straff said. “Ridiculously so.”					Reapers_Gale
+Wyrozumiałość, cierpliwość	Forbearance	More than this, the Letherii Empire had been hunting them for an inordinate amount of time, and out of <b>forbearance</b> Silchas Ruin had ignored the affront.							Reapers_Gale
+Krętacz	Shyster	I heard later that he'd hired a <b>shyster </b>psychic to come in and perform a ceremony with a lot of incense and black lights.							Storm_Front
+Kadzidło	Incense	I heard later that he'd hired a shyster psychic to come in and perform a ceremony with a lot of <b>incense</b> and black lights.							Storm_Front
+Przywilej	Prerogative	"It is the <b>prerogative </b>of wizards to be grumpy. It is not, however, the <b>prerogative </b>of freelance consultants who are late on their rent, so instead of saying something smart, I told the woman on the phone, ""Yes, ma'am. How can I help you today?"""							Storm_Front
+Sztuczny, imitujący	Faux	The outer room of the suite looked like some kind of a sitting room done in rich tones of red and gold, like a set from an old movie in the thirties—expensive-looking, but somehow <b>faux</b>, nonetheless.							Storm_Front
+Aksamitny, wykonany z aksamitu	Velvet	The <b>velvet </b>velour curtains had been drawn.		/ˈvelvɪt/					Storm_Front
+Welur (pluszowa tkanina, podobna do aksamitu)	Velour	The velvet <b>velour </b>curtains had been drawn.							Storm_Front
+Być przepełnionym	Brimming 	Champagne bottle warming in a stand holding a <b>brimming </b>tub of what had been ice the night before, with two empty glasses set beside it.							Storm_Front
+Rozkładany fotel	Recliner	A bit to one side, under the skirt of one of the leather <b>recliners</b>, was a little piece of satiny cloth.							Storm_Front
+Atłasowy (gładka tkanina, z jednej strony błyszcząca, z drugiej matowa)	Satiny	A bit to one side, under the skirt of one of the leather recliners, was a little piece of <b>satiny </b>cloth.		/ˈsætni/					Storm_Front
+Zesztywnienie pośmiertne	Rigor mortis	They must have died sometime the night before, as <b>rigor mortis</b> had already set in.							Storm_Front
+Tętnica	Artery	<b>Arterial </b>blood had sprayed out of their bodies, all the way to the mirror on the ceiling, along with pulped, gelatinous masses of flesh that had to be what remained of their hearts.							Storm_Front
+Rozetrzeć na miazgę	Pulp	Arterial blood had sprayed out of their bodies, all the way to the mirror on the ceiling, along with <b>pulped</b>, gelatinous masses of flesh that had to be what remained of their hearts.							Storm_Front
+Wystrychnąć na dudka, oszukać	Dupe	I got the uncomfortable impression that he had <b>duped </b>me. That he had found out more about me than I had about him.							Storm_Front
+Zaniepokoić kogoś	Rattle	Thank God for wisecracks. I was too <b>rattled </b>to have said anything intelligent.							Storm_Front
+Rozpinany sweter	Cardigan	She was wearing a long, full skirt of palest yellow with brown riding boots, a crisp white blouse, and an expensive-looking green <b>cardigan </b>over it, to ward off the chill of early spring.							Storm_Front
+Śnieżnobiały	Crisp white	She was wearing a long, full skirt of palest yellow with brown riding boots, a <b>crisp white</b> blouse, and an expensive-looking green cardigan over it, to ward off the chill of early spring.							Storm_Front
+Kolczasty, ciernisty	Prickly	If you wore it [dried scorpion] next to your skin, as such things are supposed to be worn, the <b>prickly </b>legs of the thing would be a constant poking and agitation at your chest, a continual reminder that it was there.							Storm_Front
+Szcypce	Pincer	Its [dried sropion's] crablike <b>pincers </b>would catch in a man's chest hair, or scratch at the curves of a woman's breasts.							Storm_Front
+Zepsuć się (w niekontrolowany sposób), oszaleć (o sprzęcie)	Go haywire	There isn't even a jukebox. Mac keeps a player piano instead. It's less likely to go <b>haywire </b>around us [wizards].							
+Okrążać, krążyć, obwód	Circuit	I made a quick <b>circuit </b>of the house, tried the front and rear doors, and even the door up on the deck that led, presumably, to a kitchen.							
+Kark	Nape of somebodys neck	Her dark, straight hair was trimmed in a neat cut that ended at the <b>nape of her neck </b>and was parted off of the dark skin of her forehead, emphasizing the lazy appeal of her dark eyes.							
+Podpierać	Prop	She put an elbow on the counter and <b>propped </b>her chin in her hand, studying me through narrowed eyes and thick, long lashes.							
+Ponętna seksualnie	Sultry	She drew back and quirked her smirky little smile at me. It was a killer look, <b>sultry</b> and appealing.							
+Scyzoryk	Penknife	I collected the things I would need from my kitchen—fresh-baked bread with no preservatives, honey, milk, a fresh apple, a sharp silver <b>penknife</b>, and a tiny dinner set of a plate, bowl, and cup that I had carved myself from a block of teakwood.	Pocket knife	---					
+Gazować (auto), dodawać gazu	Rev up	I <b>revved up</b> the Beetle and drove down I-94, around the shore of Lake Michigan, crossing through Indiana, briefly, and then crossing over the state line into Michigan itself.							
+Osłabiać, uszkadzać	Impair	It isn't harmful to a human wizard, like me, but it can really <b>impair </b>anything you try to do with magic.							
+Naparstek (mała ilość płynu, szególnie alkocholu)	Thimbleful	I poured a <b>thimbleful </b>of milk into the cup and daubed the bowl full of honey from the little plastic bear in my backpack.							
+Mazać, paćkać	Daub	I poured a thimbleful of milk into the cup and <b>daubed </b>the bowl full of honey from the little plastic bear in my backpack.							
+Mieć rozterkę o czymś	Dither	Toot <b>dithered</b> for a while, fluttering back and forth around the meal, but slowly getting closer.							
+Dąsać się, stroić fochy	Sulk	"Toot <b>sulked </b>and kicked up a little spray of dirt with one tiny foot. ""You could at least pretend to be afraid, Harry."""							
+Wrzody	Ulcers	"""Why, I remember the folk who lived here before you pale, wheezy guys came in. And they never complained about <b>ulcers </b>or—"" Toot's eyes wandered to the bread and milk and honey again, and glinted."							
+Przechadzać się, spacerować	Saunter	"“So that’s it? You <b>saunter</b> in before a fight, claiming to be some high lord, so you can take credit for our victory? """							
+Raczyć, zechcieć łaskawie	Deign	"""Very well,"" he said, his tone lofty. ""I have <b>deigned </b>to grant you a single request of some small nature, for the generous gift of your cuisine."""							
+Życzliwy, łaskawy	Benevolent	"""It is my nature to be both <b>benevolent </b>and wise."""							
+Winowajca, sprawca	Culprit	Cops looked for people who had already committed crimes before they started looking for other <b>culprits</b>.							
+Odczuwany za kogoś, z drugiej ręki	Vicarious	I struggled to rationalize the action. It would appease Bob, and give him some kind of <b>vicarious </b>thrill.							
+Dzban	Pitcher	The magic left me in a sudden wave, like a <b>pitcher </b>abruptly emptied out.							
+Plan podróży	Itinerary	I struggled to put together an <b>itinerary </b>for the next couple of days through the haze of exhaustion.							
+Pentagram w okręgu	Pentacle	I put on my favorite talisman, a silver <b>pentacle </b>on a silver chain—it had been my mother's.							
+Kasztanowy, rudawy	Auburn	Her hair was a burnished shade of <b>auburn </b>that was too dark to cast back any ruddy highlights, but did anyway.	Maroon	He was backlit by the study’s window, and its colors fell upon the back of his white uniform, dyeing it a brilliant <b>maroon</b>.					
+Czerwonawy	Ruddy	Her hair was a burnished shade of auburn that was too dark to cast back any <b>ruddy </b>highlights, but did anyway.							
+Stukać, pukać	Rap	I smiled, hung up the phone, walked over to the limo, and <b>rapped </b>on the window.							
+Zadbany, uczesany	Kempt	His denim jeans and jacket were battered, <b>unkempt</b>, as was his hair.							
+Słabo, anemicznie	Feebly	He [ecapee] slid to the top of the stairs and stopped, <b>feebly </b>struggling. The officers pounded past me toward him, one going to either side.							
+Głośny i wyraźny głos	Clarion voice	His eyes rolled back into his head until he could hardly have been able to see, and he started to shout in a <b>clarion voice</b>.							
+Między, pomiędzy	Betwixt	Men of broader intellect know that there is no sharp distinction <b>betwixt </b>the real and the unreal; that all things appear as they do only by virtue of the delicate individual physical and mental media through which we are made conscious of them; but the prosaic materialism of the majority condemns as madness the flashes of super-sight which penetrate the common veil of obvious empiricism.							
+Dzieciństwo	Infancy	Down its [wooden hollow's] moss-covered slopes my first steps of <b>infancy</b> were taken, and around its grotesquely gnarled oak trees my first fancies of boyhood were woven.							
+Grób, grobowiec	Sepulchre	I never carried out of the <b>sepulchre </b>any of the things I came upon whilst within its walls.							
+Leśny	Sylvan	It was in mid-summer, when the alchemy of Nature transmutes the <b>sylvan </b>landscape to one vivid and almost homogeneous mass of green; when the senses are well-nigh intoxicated with the surging seas of moist verdure and the subtly indefinable odours of the soil and the vegetation.							
+Jednorodny	Homogeneous	It was in mid-summer, when the alchemy of Nature transmutes the sylvan landscape to one vivid and almost <b>homogeneous </b>mass of green; when the senses are well-nigh intoxicated with the surging seas of moist verdure and the subtly indefinable odours of the soil and the vegetation.							
+Wrzosy	Briers	When, upon forcing my way between two savage clumps of <b>briers</b>, I suddenly encountered the entrance of the vault, I had no knowledge of what I had discovered.							
+Cmentarz z kościołem	Churchyard	Of graves and tombs I knew and imagined much, but had on account of my peculiar temperament been kept from all personal contact with <b>churchyards </b>and cemeteries.							
+Prózno, bezskutecznie	Vainly	The strange stone house on the woodland slope was to me only a source of interest and speculation; and its cold, damp interior, into which I <b>vainly </b>peered through the aperture so tantalisingly left, contained for me no hint of death or decay.							
+Orzechy nerkowca	Cashew nuts 	---							
+Przyspieszyć coś	Expedite 	How the Vivado Tools <b>Expedite</b> the Design Process							
+Łatwo psujące się (o jedzeniu)	Perishable	---							
+Chwalić, wysławiać	Laud	"Their	faction	<b>lauded</b>	the glory	and learning	of	past	cultures,	even	going	so far	as	to	rebuild	their	wing	of	the palace	as	an imitation	of	an	ancient	building."							
+Drobny, maleńki	Diminutive	"One	of	the	surgeons	cleared	his	throat.	The <b>diminutive</b>	man	had	ears	like window	shutters that	had	been	thrown	open	wide	on	a	sunny	day.&nbsp;"							
+Przypuszczenie	Inkling	"“If	the	Glory Faction	has	any	<b>inkling</b>	of	what	we’ve	done,	they	will	pounce.	The	emperor must	not	act	erratically.”"							
+(O zwierzęciu) rzucić się nagle na coś, zaatakować nagle	Pounce	"“If	the	Glory Faction	has	any	inkling	of	what	we’ve	done,	they	will	<b>pounce</b>.	The	emperor must	not	act	erratically.”"		/paʊns/					
+Nieregularnie	Erratically	“If the Glory Faction has any inkling of what we’ve done, they will&nbsp;pounce. The emperor must not act <b>erratically</b>.”							
+Pleśń	Mold	---	Mildew	---					
+Pracować bezmyślnie, (na przykład na lini produkcyjnej)	Work by rote	"Shai	had	heard that	the	Heritage	Faction	kept lines	of	half-trained	Forgers <b>	working	by	rote</b>, creating	these	pieces	like	rows	of	men	making shoes	in	a	factory."							
+Drewniany młotek	Mallet	"She	took	her	<b>mallet</b>	and chisel,	then	brought	them down	at	an	angle	on the	embossed	rim	of	the	vase’s	seal."							
+Pozór	Semblance	"They	had stopped	knocking.	Why	would they?	They	already denied	her	any	<b>semblance</b>	of	privacy."							
+Wrodzony talent	Aptitude	"Entering	government	service, the	most	lucrative and	prestigious	of	occupations,	was	often	more about bribes	and	connections	than	it	was	about skill	or	<b>aptitude</b>."							
+Ozdoba	Adornment	"It’s	customary	for	the	plate	to	be	designed	as a	piece	of	<b>adornment</b>.	A	large	medallion,	perhaps,	or	an	upper	arm	bracer	with square	sides."							
+Stryczek, pętla do powieszenia	Noose	"And	yet	now,	she had	to	wait	as	if	with	a	<b>noose</b>	around	her	neck."							
+Unikać	Eschew	"They	[Grands] would <b>eschew</b>	what	they	considered	evil	without	ever	trying	to	understand	it."							
+Wstrząs polityczny	Political upheaval	Some mysterious population explosion or <b>political upheaval </b>had triggered an exodus from the savanna and jungles of Dal Hon.							
+Szal (ubranie)	Shawl	---							
+Nietrzeźwy, pod wpływem	Inebriated	This damned Sergeant Hellian, who by Urb’s account had crossed all the way from the coast in an <b>inebriated</b> haze – this soft-featured woman, soft just on the edge of dissolute, with the bright always wet lips – this Hellian had managed to succeed where every other squad – as far as Fiddler knew – had failed miserably.							
+Wskazujące na coś	Telltale	Of course, Rautos Hivanar, his master, had noted the <b>telltale</b> signs of impending chaos.<br><br><div><i></i></div><div>The <b>telltale</b> bulge of a concealed weapon</div>							
+Bolesna praca, harówka	Travail	These sessions, the Errant understood, with some admiration, were deliberate <b>travails</b> intended to further exhaust the Emperor.							
+Chłop pańszczyźniany	Serf	But she had cut loose the common people, all these <b>serfs</b> and slaves and Indebted, and had watched them dance off in joy and freedom.							
+Żyto	Rye	---							
+Wał przeciwpowodziowy	<div><div>Embankment</div></div>								
+Walczyć wręcz	Grapple	‘Not so fast,’ the corporal said in a strangely matter-of-fact tone, as he lunged forward to <b>grapple</b> the Edur.&nbsp;							
+Asceta, człowiek odmawiający sobie przyjemności życiowych	Ascetic	Tehol Beddict, wearing his blanket like a sarong, walked with the benign grace of an <b>ascetic</b> from some obscure but harmless cult.		/əˈsetɪk/					
+Kość udowa	Femur	---							
+Lekkomyślność, frywolność (reakcja na poważną sytuację humorem)	Levity	“This isn’t a time for <b>levity</b>, Sazed,” Elend said.							
+Przedmiot lub rzecz istotna dla przedsiębiorstwa lub organizacji	Linchpin	It’s difficult to agree to a daring plan that puts a newcomer in as the <b>linchpin</b> member of the team.<br>But Sazed was faster. He spun, raising a hand to try to pull out Marsh’s <b>linchpin</b> spike—the one in between his shoulder blades, pounded down lengthwise into the back.							
+Blanki (zwieńczenie murów)	Battlements	Elend’s stomach twisted as he leaned against the <b>battlement</b>, looking out through a merlon.							
+Pzestrzeń pomiędzy blankami	Merlon	Elend’s stomach twisted as he leaned against the battlement, looking out through a <b>merlon</b>.							
+O ile	Insofar	Straff was cruel, but only <b>insofar</b> as it served him.							
+Ospałość	Languor	The passing whip of a taskmaster would force them into dedicated motion for a few moments, but as soon as the taskmaster passed, they would return to their <b>languor</b>.							
+Igraszki	Dally	Rumors say that you like to <b>dally</b> with your skaa women.							
+Handlowy	Mercantile	His official story is that he came south in order to expand his <b>mercantile</b> efforts.							
+Surowo (coś powiedzieć)	Sternly	“They’ll have to,” Kelsier said <b>sternly</b>.&nbsp;							
+Godny ubolewania	Deplorable	And, might I add that while your lord’s taste in food is <b>deplorable</b>, his eye for soldiers is far more impressive							
+Kleik (papka z rozgotowanego zboża (ryżu, owsu. itp))	Gruel	However, this was a people who had been fed on nothing but soup and <b>gruel</b> since they were children.							
+Nieroztropny, szaleńczy	Foolhardy	Honestly, Kell, I’d nearly forgotten how <b>foolhardy</b> you can be.							
+Siedzieć zrelaksowanym	Lounge	The room beyond was lavish and plush, and several noblemen <b>lounged</b> in various postures of waiting.							
+Kumpel	Crony	His closest <b>cronies</b> sat at the table with him, ale—and laughter—flowing freely.							
+Surowy, ascetyczny (o miejscu, pomieszczeniu)	Austere	Camon paused in the doorway. The room was <b>austere</b>, bearing only the desk and simple gray carpeting.							
+Pasterski	Pastoral	The people here are mostly herdsmen—though timber harvesters and farmers are not uncommon. It is a <b>pastoral</b> land, certainly.							
+Obdarowany	<div><div>Endowed</div></div>	<b>Endowed</b> with senses beyond what any normal Allomancer would need—or even want—they become slaves to what they touch, hear, see, smell, and taste.							
+Pokraść, zwędzić (coś o małej wartości)	Pilfer	That left only Spook, who sat on one of the serving tables a distance away, legs swinging over the side as he occasionally <b>pilfered</b> a tidbit of food from the annoyed cooks.	Filch	Elend had spread his books across the table, and her alcove was lit by several more candelabra—apparently <b>filched</b> from other tables.					
+"Zapowiadające coś złego, ""giving bad vibes"""	Foreboding	Even noblemen and thieves were apprehensive about going out at night—it took a strong heart to brave the <b>foreboding</b>, misty silence.							
+Brzęk, ostry, metaliczny lub dzwoniący dźwięk&nbsp;	Plink	Across the street, the coin—now released from her control—<b>plinked</b> to the ground.							
+Poważnie (przysłówek)	Solemnly	Dockson watched <b>solemnly</b>, as if witnessing the deaths were some sort of vigil.							
+Osika (drzewo)	Aspen	---							
+Ukryty motyw	Ulterior motive	Everyone would assume that my <b>ulterior motive</b> is to marry her off to a high noble family, thereby gaining myself another connection to those in power.							
+Osoba towarzyska	Socialite	Few people expect a man of your age and mercantile concerns to bother himself with balls and parties, but having a young <b>socialite</b> to send instead of a rejection note will serve as an advantage to your reputation.							
+Żwawy	Spry	Vin hopped <b>spryly</b> through the window, mistcloak rustling.							
+Rumieniec	Blushdip	My family works in trading dyes, specifically <b>blushdip</b> red, from the snails that are common there, and callowfield yellow, made from tree bark.							
+Haniebny	<div><div>Heinous</div></div>	He must have admitted to something <b>heinous</b> during his torture.<br>It was ironic indeed that TenSoon would end up on trial for the most <b>heinous</b> of kandra crimes.							
+Zamieszanie&nbsp;	Ruckus	People were entering to see what the <b>ruckus</b> was about.							
+Mieszanina, nieporządek	Jumble								
+Zdumienie	<div><div>Stupefaction</div></div>	"<span style=""font-style: italic;"">My father,</span>&nbsp;she realized with <b>stupefaction</b>."							
+Środek usypiający	Sedative	---							
+Duży, stojący, kilkuramienny świecznik	Candelabrum	He leaned back in the chair, angling toward a <b>candelabrum</b> beside her table, and opened a book to begin reading.							
+Utajniony, ukryty	Latent	A person’s Allomantic powers were always <b>latent</b> until something traumatic brought them out.							
+Napastować, nie dawać spokoju	Pester	What did you do at these parties before you had me to <b>pester</b>?” she asked in an annoyed tone							
+Wyrzuty sumienia	Qualm	The Great Houses wouldn’t have any <b>qualms</b> about crushing your entire family just to get at me and my father.							
+Być z dala od czegoś (niefizycznie, uczuciowo(?) )	Aloof	He visited tables, trying to not be <b>aloof</b>, but also speaking little.							
+Wyniosły w zarozumiały sposób	Haughty	“You come highly recommended,” Kelsier said, mimicking the <b>haughty</b> accent of a nobleman.<br>'a look of <b>haughty</b> disdain'							
+Bratać się	Fraternize	“<b>Fraternizing</b> with the enemy in public…”<br>Condemned for <b>fraternizing</b> with thieves and rebels, he quietly accepted his punishment.							
+Oficjalny obiad	<div><div>Luncheon</div></div>	<b>Luncheons</b>, sitting parties, and other forms of daily entertainment were just as popular.<br>“This isn’t about balls or <b>luncheons</b>, father. It’s about something more important.”							
+Pozornie, wydaje się	Ostensibly	“<b>Ostensibly</b>, we’re sending this all via canal barges to my plantation in the west. However, the barges will stop to drop off supplies—and many of the canalmen—at the rebellion caverns.<br>The building is <b>ostensibly</b> a woodcrafter’s shop, m’lord.							
+Schlebianie, chwalenie, płaszczenie się	Adulation	“Of course, Lord Kelsier.” There was respect—even a growing bit of <b>adulation</b>—in his voice.							
+Spójność, jedność	<div><div>Cohesion</div></div>	However, maybe seeing their leaders in uniform would help give the men a sense of <b>cohesion</b>.							
+A witty remark	Quip	<div>“Well, now he’s dancing with the worms,” said Tyden, the final man in the group.</div><div>Milen gave the <b>quip</b> a pity laugh, which was more than it deserved.</div>		/kwɪp/					
+Konkurent (mężczyzna starający się o&nbsp; kobietę)	<div><div>Suitor</div></div>	<div>She reached up to dab her eyes, and Elend eyed her handkerchief.</div><div>“Who gave you that?” he asked curiously.</div><div>“A <b>suitor</b>,” Vin said.</div>							
+Zbity z tropu	<div><div>Crestfallen</div></div>	Ham looked <b>crestfallen</b> for just a moment, then he relaxed, smiling. “I’ll finally be able get out of this uniform! But, do you think Yeden can handle it?”							
+Animozja (niechęć/nienawiść do kogoś najczęsciej wywołana urazą)	<div><div>Animosity</div></div>	"<span style=""font-style: italic;"">It is a thing of destruction, madness, and corruption. It would destroy this world not out of spite or out of <b>animosity</b>, but simply because that is what it does.</span>"		/ˌænɪˈmɑːsəti/					
+Popchnąć, przepchnąć się (w tłumie)	<div><div>Jostle</div></div>	He let a soldier <b>jostle</b> him, pushing him out of the Citizen’s way. That <b>jostle</b> placed Spook right next to Beldre. She smelt just faintly of perfume.							
+Przekomarzać się, żartować	<div><div>Banter</div></div>	Breeze and Ham continued their general <b>banter</b>.							
+Mglisty, zamglony	Caliginous	<div><i></i></div><div>the <b>caliginous</b> sky</div>	Hazy						
+Wściekły	<div><div>Livid</div></div>	“Your father is going to be <b>livid</b> when you get back,” Jastes noted, still tapping the armrest.							
+Lekceważący, nonszalancki	<div><div>Flippant</div></div>	<div>Marsh’s expression darkened. “How can you be so <b>flippant</b> about something like this?”</div><div>“Because, Marsh,” Kelsier said, “humor is the only thing I’ve got left. Humor and determination.”</div>							
+Kupiec	<div><div>Chandler</div></div>	<b>chandler’s</b> rejected wares							
+Pałka (broń)	<div><div>Cudgel</div></div>	The Thug raised his <b>cudgel</b> as Vin landed.&nbsp;							
+Potwierdzenie, konfirmacja	<div><div>Corroboration</div></div>	Teur apparently had a reputation for tall tales. Yet, the body was a chilling <b>corroboration</b>—not to mention Sazed’s own experience several weeks before.							
+Antagonizować (doprowadzać do wzajemnej wrogości)	<div><div>Antagonize</div></div>	Elend nodded. “I should know better than to <b>antagonize</b> her when there are weapons lying around, eh?”		/ænˈtæɡənaɪz/					
+Miejsce lub pozycja mająca dobry widok na coś	<div><div>Vantage</div></div>	Unfortunately for him, his window opened toward Spook’s <b>vantage</b> point.<br>It had a <b>vantage</b> to see the rooftop where Vin and OreSeur had been talking.							
+Sprzeciwiać się	Balk at something	Elend had <b>balked at</b> Vin’s demands to having guards both in front of the stage and behind it.							
+Uparcie, zawzięcie	<div><div>Obstinately</div></div>	Most obligators <b>obstinately</b> refused to lend their knowledge of bureaucracy and administration to Elend’s government							
+Utylitarny (dążący do praktyczności)	Utilitarian	Tall, like most Terris, she wore a bright-colored, but <b>utilitarian</b>, dress.							
+Niewyszukany, pospolity	<div><div>Homely</div></div>	Elend likes to shock the court—and so, naturally, he chose to do so with the most <b>homely</b> and lumpish woman he could find.							
+Przeszkoda, bariera	<div><div>Hindrance</div></div>	"“Leave me bound, if you wish,” the woman said.&nbsp;<br><span style=""font-style: italic;"">If she really is a Feruchemist, that won’t be much of a <b>hindrance</b>,</span>&nbsp;Elend thought."							
+Niechlujny, zapuszczony	<div><div>Slovenly</div></div>	“Sazed warned me about your <b>slovenly</b> appearance, but I honestly assumed that no king could have such a poor sense of self-presentation.”							
+Uprawa roli, rolnictwo	<div><div>Husbandry</div></div>	One book on <b>husbandry</b> claimed that herdsmen sometimes left their flocks alone to graze.<br>A large number of the youths think that their unusual powers should be used for more than just fieldwork, <b>husbandry</b>, and stonecarving.							
+Brud, plugastwo	Squalor	That secrecy had forced Zane to live a life of near <b>squalor</b> while his half brother, Elend, had been privileged.	<div><div>Grime</div></div>	The smell would make her less inconspicuous, true, but that seemed a slim price for ridding herself of the dirt and <b>grime</b> she’d picked up while traveling.					
+Ubliżać, oczerniać	<div><div>Disparage</div></div>	I mentioned your Mistborn in a mildly <b>disparaging</b> way, and now you’re ready to throw me out.							
+Przedsionek	<div><div>Atrium</div></div>	They stood inside the palace <b>atrium</b>, the same place where Elend had met with his father’s messenger.&nbsp;							
+Lubiący dyskutować	<div><div>Argumentative</div></div>	"<span style=""font-style: italic;"">He could trade words with the finest of philosophers, and had an impressive memory. Nearly as good, even, as my own. Yet, he was not <b>argumentative</b>.</span>"							
+Osoba, przybywająca/ pracująca w danym miejscu tylko przez chwilę	<div><div>Transient</div></div>	“Then we’ll probably find the homes filled with skaa <b>transients</b>, I’d guess.”							
+Niejasny, zamglony (koncept)	Nebulous	Um, yes. I speak of items a little more <b>nebulous</b>, I fear.<br>Ruin and Preservation were not <b>nebulous</b> abstractions. They were integral parts of existence. In a way, every object that existed in the world was composed of their power.							
+Rozpieszczać	Pamper	“The lad grew up as a <b>pampered</b> son of a great lord,” Tindwyl said. “Now that he’s king, he needs a little harsh truth, I think.”							
+Przeczyć, zadać kłam	<div><div>Belie</div></div>	However, at that moment—as if to <b>belie</b> Vin’s assurances of safety—several warning drums began to beat atop the city wall. - One of the armies was attacking.							
+Zakochany, zamiłowany czymś	<div><div>Infatuated with something</div></div>	He’s a perfect imperial nobleman. Ruthless, clever, and <b>infatuated</b> <b>with</b> power.							
+Izolować lub ukryć	Sequester	"<span style=""font-style: italic;"">What good is it to <b>sequester</b> my people beneath the ground if they’re just going to starve?<br></span>Seize control of key points, and <b>sequester</b> the members of the Assembly so that your enemies can’t raise a resistance against you."							
+Sympatyczny, miły	Amiable	Besides, I have a feeling Cett will be more <b>amiable</b> without me around.	Affable	Kaladin looked at his brother, with his innocent face and <b>affable</b> nature.					
+Osłupiały z przerażenia	<div><div>Aghast</div></div>	You seem more <b>aghast</b> at my breach of etiquette than you do about the fact that I brought an army to conquer you, boy!							
+Giętki, podatny, uległy	<div><div>Pliant</div></div>	That included besieging the city to make Yomen more <b>pliant</b>.							
+Liście, listowie	<div><div>Foliage</div></div>	No tree, <b>foliage</b>, or structure stood to distract one’s eye from the disturbing, asymmetric collection of wings, towers, and spires that was Kredik Shaw.<br>An army who had eaten the <b>foliage</b> to the ground in a wide swath around them. Koloss.							
+Chylić się, omdlewać ze zmęczenia	<div><div>Droop</div></div>	Tindwyl was doing a little better than he, but her wakefulness was obviously beginning to run out, for she was starting to <b>droop</b>.<br>She settled back in her chair, letting her eyes <b>droop</b>, trying to give the impression that she was falling asleep.&nbsp;							
+Jęczeć, stękać	Groan	The two men Vin had felled lay <b>groaning</b> on the rooftop. They weren’t dead; in fact, one was climbing unsteadily to his feet.							
+Bezcześcić, bluźnierczy	<div><div>Profane</div></div>	The skaa called Sazed holy, but at that moment he realized that he was the most <b>profane</b> of men.							
+Prymitywny, elementarny	<div><div>Rudimentary</div></div>	Most kandra took hours to form a body—some younger ones needed days. In seconds, however, TenSoon had a <b>rudimentary</b> tongue.<br>Either way, he knew some <b>rudimentary</b> moves—and, with both Feruchemy and surprise to aid him, that was about all he needed.							
+Dogmat, doktryna	<div><div>Tenet</div></div>	"<span style=""font-style: italic;"">This thing wants the power held in the Well, and it has raped our religion’s holiest <b>tenets</b> in order to get it.<br></span>It listed the <b>tenets</b> of the Nelazan people, who had worshipped the god Trell."							
+Gruby, tęgi, otyły	Stout	<div><div></div></div><div><div>having a <b>stout</b> body; somewhat fat (used especially of a man). // definition of portly</div></div>	Portly	He’d gained back most of the weight he’d lost during Luthadel’s siege and its aftermath, and could reasonably be described as “<b>portly</b>” once again.	Corpulent	<div>'I have faith.’</div><div>‘In what?’ his commander snapped. ‘In whom? Pray, tell me!’</div><div>‘In a certain short, <b>corpulent</b>, odious little man—’</div><div>‘Kruppe?! Have you lost your mind?’</div>			
+Grupa reprezentująca	<div><div>Contingent</div></div>	Elend had sent a <b>contingent</b>—including Sazed, who was his chief ambassador—to secure the loyalty of the Lekal king.<br>The Citizen had given Sazed leave to bring his small <b>contingent</b> of troops into the city.							
+Nachalny, bezczelny	<div><div>Brazen</div></div>	Breeze was a Soother—in fact, he was the most <b>brazen</b>, flagrant Soother Sazed had ever known.<br>If there was anyone more <b>brazen</b> with their Allomantic powers than Breeze, it was Allrianne.							
+Bezwstydny, rażący	<div><div>Flagrant</div></div>	Breeze was a Soother—in fact, he was the most brazen, <b>flagrant</b> Soother Sazed had ever known.							
+Zaszczepiony	<div><div>Inoculated</div></div>	One need only go out in the mists once, however, to become <b>inoculated</b>—and immune—to mistsickness.							
+Sporny, dyskusyjny	<div><div>Moot</div></div>	He couldn’t see the soldier who had fallen. Soon, the point was <b>moot</b>, for others began to scream.							
+Apatyczny (obojętny na to co się wokół dzieje)	Apathetic	He tried to summon the mental energy to think on the issue, but he felt traitorously <b>apathetic</b>. He just wanted to hide somewhere where nobody would expect anything of him.<br>He’d done it out of fear: fear that he’d become content and <b>apathetic</b> like the Seconds and begin to think that the outside world didn’t matter to the kandra people.	Torpid	Even Beneth had complained that her lovemaking had become…<b>torpid</b>.					
+Niepozorny	Inconspicuous	The smell would make her less <b>inconspicuous</b>, true, but that seemed a slim price for ridding herself of the dirt grime she’d picked up while traveling.							
+Zawrót głowy	<div><div>Vertigo</div></div>	Come down off that railing—you’re giving me <b>vertigo</b>.							
+Ciągle, nieustannie	Perpetually	“The ash falls <b>perpetually</b>, Citizen,” Sazed said. “The mists are deadly, and the koloss run free.”	Incessant 						
+Przesunąć się odbrobinę, drgnąć	<div><div>Budge</div></div>	Sazed joined him, pushing hard. The door did not <b>budge</b>.							
+Uprzedzenie	<div><div>Prejudice</div></div>	I think you should reconsider your <b>prejudices</b>. The Lord Ruler probably isn’t fond of Vin and me, but I’d say that he’d rather that your people live than get themselves killed.							
+Niedbały, niewystarczająco surowy, uważny	<div><div>Lax</div></div>	I should have been more formal. I allowed the setting to make me <b>lax</b>.<br>There…there was one I may have been too <b>lax</b> with. I didn’t know she was skaa at first. The soldier I sent to kill her was too lenient, and he let her go.							
+Otępienie, osłupienie	<div><div>Stupor</div></div>	And when I finally find you, I discover that you have intoxicated yourself into a <b>stupor</b>?”<br>Fatren shook out of his <b>stupor</b>. “Yes,” he said. “My name is Fatren.”							
+Odrzucić z pogardą	<div><div>Spurn</div></div>	“Didn’t the boy (Elend) just <b>spurn</b> you? What do you owe him?”							
+Uspokoić, ułagodzić	<div><div>Placate</div></div>	How long do you think that you can keep Elend <b>placated</b>?&nbsp;							
+Szpital, szpitalik	<div><div>Infirmary</div></div>	Yomen’s <b>infirmary</b> was a converted Ministry building—which, in Elend’s opinion, showed that Yomen was willing to be flexible. His religious buildings weren’t so sacred to him that he couldn’t acknowledge that they were the best facilities for taking care of the sick and wounded.							
+Laik, osoba nieznająca się na czymś	<div><div>Layman</div></div>	"<span style=""font-style: italic;"">To the <b>layman</b>, this might seem like a logical connection—tin, after all, enhances the senses</span>.<br>Knowing such things did not make him a brilliant mathematician or architect—however, it did give him enough competence to make him a good deal better than a <b>layman</b>."							
+Bulwar (szeroka aleja, najczęściej z drzewami w linii)	Boulevard	He shook his head and Pushed himself into the air again, moving out over the wide <b>boulevard</b> and parallel canal.							
+Bekać	Belch	Of course, Wayne also claimed to have once stolen a horse that <b>belched</b> in perfect musical notes, so one learned to take what he said with a pinch of copper.							
+Przepoczwarzać się (np z larwy w motyla)	Pupate	"<span style=""color: rgb(57, 50, 43);"">Towers where men watched for chasmfiends coming up to <b>pupate</b>.</span>"							
+Stokrotka	Daisy								
+Najdować się w zastoju, stagnacji	<div><div>Doldrums</div></div>	And as she walked among them—hearing their concerns, their fears, their uncertainty—she remembered things she’d&nbsp;lost to the <b>doldrums</b> of daily work.<br>Fourteen leagues west of the Draconean Isles, <b>doldrums</b> had settled on this stretch of ocean, levelling the seas to a glassy, greasy patina beneath humid, motionless air.							
+Obszywka (ubrania) [the edge of a piece of cloth or clothing which has been turned under and sewn.]<div><div></div></div>	Hem	She pulled her tunic’s <b>hem</b> close around her, clamping her legs tight.<br>I think I was giving orders…when you were still clutching the <b>hem</b> of your mother’s dress, Fiddler.							
+Ziele angielskie	Allspice	---							
+Liść laurowy	Bay leaf	---							
+Schorowany	Ailing	Highprince Valam—the brightlord to whom her family gave fealty—was <b>ailing</b>, and no longer offered them the protection he once had.							
+Strach, przerażenie	Fright	Dockson pulled out a pair of daggers, and Clubs’s six apprentices moved to the back of the room, eyes wide with <b>fright</b>.							
+Odział, grupa ludzi	Posse	“We’ll have to put together a <b>posse</b>, my lord. (for chasing down the criminals)							
+Ostra część widelca, poroża; Ząb	Tine	Dalinar, as the middle <b>tine</b> of the trident, would try to hold the assassin’s attention while Kaladin and Adolin attacked from either side.							
+Rzygać	Retch	Behind him, one of the men <b>retched</b>, which caused a few of the others to do so as well.<br>She’d (Shallan) cried herself dry, then had actually <b>retched</b> into the bedpan, over what she had done (stolen a soulcaster from Jasnah). She felt miserable.							
+Rozczulać się nad sobą	Wallow	And yet, he didn’t let himself <b>wallow</b> in that failure.<br>No more moping. He would not whine or <b>wallow</b>.							
+Zwalić się (spaść) na kogoś	Bear down	Kelsier cursed quietly as the Inquisitor <b>bore down</b> on him.<br>They (arrows) flew individually, rapidly, wildly, each archer loosing at Kaladin as quickly as he could. A swarm of death <b>bore down</b> on him.							
+Przystań, molo	Pier	The transport glided toward the Imperial <b>Pier</b>, pushed along by a low bank of oars that had appeared close to the hull’s waterline.<br>He nodded and rushed off, leaving her on the docks, surrounded by a group of parshmen who were laboriously moving wooden crates from one <b>pier</b> to another.							
+Truchtać (człowiek), kłusować (koń)	Trot	He eased his horse down to a fast <b>trot</b> as he drew nearer.<br>Then he began to <b>trot</b> from one end of the lumberyard to the other, carrying the board on his shoulder, feeling the heat of the rising sun on his skin.&nbsp;							
+Dziki, oszalały ze strachu, stresu	Frantic	<div><div><div>She was <b>frantic</b> with worry.</div></div><div><div><b>Frantic</b> attempts to resuscitate the girl.</div></div></div>							
+Rosa	Dew	<div><div>A cold, heavy <b>dew</b> dripped from the leaves.</div></div><div><div><div>The grass was wet with <b>dew.</b></div></div></div>							
+Zamyślony	Pensive	They sat for a few moments, Vin poking at the coals. She looked <b>pensive</b>.							
+Herb&nbsp;	Crest (noun)	They wore the burnt-orange <b>crest</b> of Kharbranth.&nbsp;							
+Wdrapać się, wspiąć się	Crest (verb)	Szeth almost ran into it (plateau). Instead, he Lashed upward enough to <b>crest</b> it, then landed on the surface.							
+Lawirować (w tłumie)	Weave	Spook put up the hood of his cloak, keeping his eyes obscured as he <b>wove</b> his way through the crowd.&nbsp;							
+Zsypisko, usypisko	Scree	The slope of detritus at the base of the sea wall was a treacherous <b>scree</b> of splintered wood, slabs of plaster, brick and potsherds.<br>Tumbling, rolling, sprawling out onto a <b>scree</b> of rubble on the main floor of the palace							
+Murawa, część ziemi z rosnącą trawą	Sod (formal)	Two permanent buildings of cut-log walls and <b>sod</b>-capped roofs overlooked the shallow valley							
+Skurwysyn	Sod (offensive)	Also, stop breakin’ character, ya <b>sod</b>.<br>“Stand in one place so I can clobber ya in a fair-type manner, ya rustin’ <b>sod</b>.”							
+Naciągać łuk ze strzałą	Nock an arrow	Lances were lowered, flanking bowmen <b>nocking arrows</b> on the fly.&nbsp;<br>Behind her, the soldiers called out, <b>nocking</b> more <b>arrows</b>.							
+Wysoki i chudy (o osobie)	Spindly	Sazed alone stood in the quiet snow, a <b>spindly</b>, bald scholar, nearly naked.							
+(O głosie) niski i ochrypły	Gruff	A <b>gruff</b> burst of laughter escaped Idaho.<br>“It’s impossible,” a <b>gruff</b> voice said from the back of the room. Clubs sat with folded arms, regarding Kelsier with a scowl.		/ɡrəf/					
+<div><div></div></div><div><div>Hold gently and protectively.</div></div>	Cradle	<div>He <b>cradled</b> the small rock sphere (Hathsin geode), breathing heavily with joy.</div><div>Marsh groaned, sitting up. He <b>cradled</b> his stomach with one arm. “What…is that…?”<br></div>							
+Strona zawietrzna (ochroniona od wiatru)	Leeward	Gaz had fastened a small metal basket on the <b>leeward</b> wall of one of the barracks, and a soft glowing light came from within.	"<img src=""windward_leeward.jpeg"">"						
+Strona nawietrzna (nieochroniona od wiatru)	Windward		"<img src=""windward_leeward.jpeg"">"						
+Sztaluga	Easel	Sarene procured herself an <b>easel</b> and paints, and set them up directly in the middle of Iadon’s throne room.							
+Raucous	Krzykliwy, hałaśliwy	Ruckus	Zamieszanie						
+Droll	Zabawnie	Drool	Ślinienie się						
+Poultry	Drób	Paltry	Marny, nieznaczący						
+Rozsypać, rozrzucić	Strew	Marasi asked as they passed rubble, <b>strewn </b>spears, and darts.<br>The bodies lay <b>strewn</b> about, many near the low wall that surrounded the keep.							
+Nadejście	Advent	Dalinar and Navani had retired at the <b>advent</b> of the storm.<br>It was slow, muggy work in the southern heat, which was strong despite the <b>advent</b> of autumn.							
+Kurzajka, brodawka	Wart	I’m as obvious as a <b>wart</b> on a queen’s nose.<br>Wax stood out like a big ol’ <b>wart</b> on a fellow’s face.							
+Wybuch śmiechu	Peal of laughter	Sarene flushed with embarrassment, an action that only sent Kaloo into another <b>peal of laughter</b>.<br>She nodded, but her response was cut off by a sudden <b>peal of laughter</b> from beside her.							
+Zamiłowanie do, upodobanie	Penchant for something	Windspren were devious spirits who had a <b>penchant for</b> staying where they weren’t wanted.<br>I heard you the first time, Kallor. Your <b>penchant for</b> repetition is wearisome.&nbsp;							
+Olśniewający kolorami	Resplendent	He eyed her, standing <b>resplendent</b> in her dress, arms crossed, tapping her left arm with her right index finger.<br>The king was <b>resplendent</b> in his golden Shardplate—of course, Plate could make any man look regal.							
+Niezgodny, niedobrany	Discordant	... moving with the grace of Shardplate that was so <b>discordant</b> with its apparent bulk.<br>He’d also been given a particularly <b>discordant</b> group of men.							
+Falisty, kręty	Sinuous	He was as <b>sinuous</b> and speedy as a moving eel.							
+Skorupiak	Crustacean	---							
+Skorupa skorupiaka	Carapace	---							
+Rozdrażnienie	Petulance	‘What’s that supposed to indicate?’ Ghanima asked. There was <b>petulance</b> in her tone.							
+Pokutnik, żal, skrucha	Penitent	He passed among the <b>penitent</b> seeking forgiveness on his way to the altar.<br>Hrathen allowed himself to smile, knowing that the <b>penitent</b> arteth couldn’t see his face ('cuz he's kneeling before Hrathen).&nbsp;							
+Pełen niedowierzania, z niedowierzaniem	Incredulous	Adolin regarded her with an <b>incredulous</b> expression.<br>‘He’s barefoot!’ Cutter said, <b>incredulous</b>.							
+Lojalny i rzetelny&nbsp;	Stalwart	"<span style=""font-style: italic;""><b>Stalwart</b> and brave Greyfrog has defended your sanctity, and the brood even now squirms in Brother L’oric’s arms’.<br></span>First, we shall have to get you out of here, and for that I have a <b>stalwart</b>, loyal mule."							
+Gałka muszkatołowa	Nutmeg	---							
+Peron (dworzec)	Platform								
+Odwrotność 	Reciprocal								
+Patyczki do jedzenia	Chopsticks								
+Zbędny, zbyteczny 	Superfluous 	Deleted superfluous scripts							
+Wielkoduszność, łaskowość	Magnanimity								
+Litować się, współczuć 	Commiserate	I don't need to <b>commiserate</b>. I need to know what's going on.							
+Zmówić się	Collude	Are you colluding with Luna							
+Plotka	Rumor		Canard						
+Karmazyn (ryba)	Redfish								
+Maślanka	Buttermilk								
+Żebrak 	Pauper		Mendicant 						
+Mnich, brat zakonny	Friar								
+Taniec towarzyski 	Ballroom dancing 								
+Drobne szczegóły 	Minutiae	Another might have missed the tension, but she had trained him in the Bene Gesserit Way - in the <b>minutiae</b> of observation.							
+Środowisko, otoczenie	Milieu	... your matches will be quite close to those of other people in your cultural <b>milieu</b>							
+Dotyczący sexu	Coital 	Post-coital - po sexie<br>Pre-coital  - przed sexem							
+Szycha, grub ryba	Fat cat	He's a fat cat who cares about his pay only.							
+Namiętny	Torrid	Didn't you once have a torrid affair with her?							
+Dynia pizmowa	Butternut Squash		"<img alt=""Butternut squash - Wikipedia"" src=""paste-5a4d601e8d634d93485338db110f43529d710c9b.jpg"">"						
