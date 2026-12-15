@@ -37,7 +37,7 @@ Run:
 python3 scripts/validate_vocabulary.py data/vocabulary.json
 ```
 
-The validator uses only the Python standard library. It checks required fields, field types, duplicate IDs, duplicate English expressions, and potentially ambiguous Polish prompts. Ambiguous Polish prompts are warnings because several English words can legitimately share a translation; they require editorial review before reverse cards are generated.
+The validator uses only the Python standard library. It checks required fields, field types, duplicate IDs, repeated English expressions, and potentially ambiguous Polish prompts. Ambiguous Polish prompts are warnings because several English words can legitimately share a translation; they require editorial review before reverse cards are generated.
 
 ## Legacy export audit
 
