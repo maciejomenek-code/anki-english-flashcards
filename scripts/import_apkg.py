@@ -88,7 +88,8 @@ def main() -> None:
         entries: list[dict] = []
 
         def add(note: sqlite3.Row, mapping: dict[str, str], word: str,
-                polish: str, example: str = "", mnemonic: str = "",\n                legacy_ipa: str = "") -> None:
+                polish: str, example: str = "", mnemonic: str = "",
+                legacy_ipa: str = "") -> None:
             word, polish = clean(word), clean(polish)
             if not word or not polish:
                 return
@@ -117,7 +118,8 @@ def main() -> None:
             row = dict(zip(names, values))
             if model == "English_1_word":
                 add(note, row, row.get("English", ""), row.get("Polish", ""),
-                    row.get("Use Example", ""), row.get("Mnemonic Help", ""),\n                    row.get("IPA", ""))
+                    row.get("Use Example", ""), row.get("Mnemonic Help", ""),
+                    row.get("IPA", ""))
             elif model in {"English_2_words", "English_3_words", "English_4_words"}:
                 for index in range(1, 5):
                     word_key = f"Word {index}"
