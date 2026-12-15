@@ -128,7 +128,7 @@ def main() -> None:
                     # In these legacy templates card 0 is the shared Polish-to-all
                     # card; the remaining cards are English-to-Polish in reverse
                     # word order. Do not assign the shared card to every new note.
-                    card_ord = len(indexes) - index + 1
+                    card_ord = 2 if index == 1 else 1 if index == 2 else index
                     own_card = old_cards[card_ord] if card_ord < len(old_cards) else None
                     add(note, row[f"Word {index}"], row.get("Polish", ""),
                         row.get(f"Use Example {index}", ""),
