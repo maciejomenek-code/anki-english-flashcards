@@ -70,7 +70,7 @@ def main() -> int:
 
     errors: list[str] = []
     ids: dict[str, int] = {}
-    english: dict[str, int] = {}
+    english: dict[str, list[tuple[int, str]]] = defaultdict(list)
     polish_to_english: dict[str, set[str]] = defaultdict(set)
 
     for index, entry in enumerate(data):
@@ -91,13 +91,9 @@ def main() -> int:
 
         if isinstance(word, str) and word.strip():
             key = normalized(word)
-            if key in english:
-                errors.append(
-                    f"entry[{index}]: duplicate English expression '{word}' "
-                    f"(also entry[{english[key]}]); use separate sense IDs only when meanings differ"
-                )
-            else:
-                english[key] = index
+            part_of_speech = entry.get("part_of_speech", "")
+            if isinstance(part_of_speech, str):
+                english[key].append((index, normalized(part_of_speech)))
 
         if isinstance(word, str) and isinstance(translation, str):
             polish_to_english[normalized(translation)].add(word.strip())
@@ -107,20 +103,31 @@ def main() -> int:
             print(f"ERROR: {error}")
         return 1
 
-    warnings = [
+    polish_warnings = [
         (translation, sorted(words))
         for translation, words in polish_to_english.items()
         if len(words) > 1
     ]
+    english_warnings = [
+        (word, entries)
+        for word, entries in english.items()
+        if len(entries) > 1
+    ]
 
     print(f"Valid entries: {len(data)}")
-    if warnings:
-        print(f"Warnings: {len(warnings)} potentially ambiguous Polish prompt(s)")
-        for translation, words in sorted(warnings):
+    if polish_warnings:
+        print(f"Warnings: {len(polish_warnings)} potentially ambiguous Polish prompt(s)")
+        for translation, words in sorted(polish_warnings):
             print(f"  - {translation}: {', '.join(words)}")
         print("Review these before generating Polish → English cards.")
     else:
         print("No duplicate Polish prompts detected.")
+    if english_warnings:
+        print(f"Warnings: {len(english_warnings)} English expression(s) have multiple entries")
+        for word, entries in sorted(english_warnings):
+            senses = ", ".join(f"entry[{index}] ({pos or 'part of speech missing'})" for index, pos in entries)
+            print(f"  - {word}: {senses}")
+        print("Check whether these are genuinely distinct senses or accidental duplicates.")
 
     return 0
 
