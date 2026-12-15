@@ -105,7 +105,7 @@ def main() -> None:
                 "notes": "",
                 "source": "legacy APKG; dictionary fields require verification",
                 "legacy_note_id": note["id"],
-                "legacy_card_ids": cards_for(conn, note["id"]),
+                "legacy_card_ids": legacy_card_ids or [],\n                "legacy_shared_reverse_card_id": shared_reverse_card_id,
                 "legacy_note_type": models[note["mid"]],
                 "legacy_tags": note["tags"].split(),
                 "enrichment_status": "pending",
