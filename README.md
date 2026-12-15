@@ -45,6 +45,12 @@ The first classic note-type field mapping and card templates are in [`anki/note-
 
 These are template sources, not yet an APKG migration or build pipeline. Existing notes still need to be migrated and enriched before the templates can be installed into a finished deck.
 
+## Legacy migration and enrichment
+
+Use `scripts/import_apkg.py` to expand the classic note types into individual migration candidates while retaining legacy card IDs, tags, examples, mnemonic text, and existing IPA. Then use `scripts/enrich_dictionary.py` to fetch definition, part-of-speech, and IPA candidates. Dictionary matches require manual sense and pronunciation verification before entering `data/vocabulary.json`. See [`docs/enrichment-workflow.md`](docs/enrichment-workflow.md).
+
+The migration output is intentionally separate from the canonical dataset: incomplete or ambiguous records must not pass as finished vocabulary entries.
+
 ## Legacy export audit
 
 The repository's current `English.txt` is an Anki text export with nine note-field columns plus a tags column. It contains multiple legacy note types with different field layouts. The first migration utility therefore creates a lossless audit snapshot rather than guessing which columns represent words, definitions, examples, mnemonic text, or IPA.
