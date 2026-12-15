@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """Extract classic English–Polish entries from an Anki APKG.
 
-The output is an audit/migration queue, not schema-valid vocabulary.json:
-dictionary fields are intentionally left blank until verified. The script
-preserves source note/card IDs, tags, examples, and mnemonic text.
+Writes an audit queue, not schema-valid vocabulary.json: definitions and parts
+of speech remain blank until reviewed. Existing IPA, examples, tags and source
+card IDs are retained where a one-to-one mapping exists.
 """
-
 from __future__ import annotations
 
 import argparse
@@ -81,31 +80,33 @@ def main() -> None:
         tmp.flush()
         conn = sqlite3.connect(tmp.name)
         conn.row_factory = sqlite3.Row
-
         models = {r["id"]: r["name"] for r in conn.execute(
             "SELECT id,name FROM notetypes"
         )}
         entries: list[dict] = []
 
-        def add(note: sqlite3.Row, mapping: dict[str, str], word: str,
-                polish: str, example: str = "", mnemonic: str = "",
-                legacy_ipa: str = "") -> None:
+        def add(note: sqlite3.Row, word: str, polish: str,
+                example: str = "", mnemonic: str = "", ipa: str = "",
+                own_card_ids: list[int] | None = None,
+                shared_reverse_card_id: int | None = None) -> None:
             word, polish = clean(word), clean(polish)
             if not word or not polish:
                 return
+            slug = re.sub(r"[^a-z0-9]+", "-", word.lower()).strip("-")
             entries.append({
-                "id": f"legacy-{note['id']}-{len(entries) + 1}",
+                "id": f"legacy-{note['id']}-{slug}",
                 "english": word,
                 "polish": polish,
                 "definition": "",
                 "part_of_speech": "",
-                "ipa": clean(legacy_ipa),
+                "ipa": clean(ipa),
                 "examples": [clean(example)] if clean(example) else [],
                 "mnemonic": clean(mnemonic),
                 "notes": "",
-                "source": "legacy APKG; dictionary fields require verification",
+                "source": "legacy APKG; definition and POS require verification",
                 "legacy_note_id": note["id"],
-                "legacy_card_ids": legacy_card_ids or [],\n                "legacy_shared_reverse_card_id": shared_reverse_card_id,
+                "legacy_card_ids": own_card_ids or [],
+                "legacy_shared_reverse_card_id": shared_reverse_card_id,
                 "legacy_note_type": models[note["mid"]],
                 "legacy_tags": note["tags"].split(),
                 "enrichment_status": "pending",
@@ -117,32 +118,32 @@ def main() -> None:
             values = note["flds"].split("\x1f")
             row = dict(zip(names, values))
             if model == "English_1_word":
-                add(note, row, row.get("English", ""), row.get("Polish", ""),
+                add(note, row.get("English", ""), row.get("Polish", ""),
                     row.get("Use Example", ""), row.get("Mnemonic Help", ""),
-                    row.get("IPA", ""))
+                    row.get("IPA", ""), cards_for(conn, note["id"]))
             elif model in {"English_2_words", "English_3_words", "English_4_words"}:
-                for index in range(1, 5):
-                    word_key = f"Word {index}"
-                    if word_key not in row:
-                        continue
-                    add(note, row, row[word_key], row.get("Polish", ""),
-                        row.get(f"Use Example {index}", ""))
-            elif model == "English_difference":
-                for index in (1, 2):
-                    add(note, row, row.get(f"Word{index}", ""),
-                        row.get(f"Def {index}", ""),
-                        mnemonic=row.get("Mnemonic Help", ""))
+                indexes = [i for i in range(1, 5) if f"Word {i}" in row]
+                old_cards = cards_for(conn, note["id"])
+                for index in indexes:
+                    # In these legacy templates card 0 is the shared Polish-to-all
+                    # card; the remaining cards are English-to-Polish in reverse
+                    # word order. Do not assign the shared card to every new note.
+                    card_ord = len(indexes) - index + 1
+                    own_card = old_cards[card_ord] if card_ord < len(old_cards) else None
+                    add(note, row[f"Word {index}"], row.get("Polish", ""),
+                        row.get(f"Use Example {index}", ""),
+                        own_card_ids=[own_card] if own_card is not None else [],
+                        shared_reverse_card_id=old_cards[0] if old_cards else None)
+            # English_difference is intentionally excluded: it is a comparison
+            # activity, not a classic English–Polish vocabulary note.
 
         conn.close()
 
-    # Deterministic IDs per source note/word, independent of global ordering.
-    for entry in entries:
-        entry["id"] = f"legacy-{entry['legacy_note_id']}-{re.sub(r'[^a-z0-9]+', '-', entry['english'].lower()).strip('-')}"
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")
-    print(f"Exported {len(entries)} entries to {args.output}")
-    print("Definition, part of speech and IPA remain blank pending dictionary enrichment and sense verification.")
+    print(f"Exported {len(entries)} classic entries to {args.output}")
+    print("Existing IPA was retained; missing definitions/POS/IPA require enrichment and review.")
 
 
 if __name__ == "__main__":
