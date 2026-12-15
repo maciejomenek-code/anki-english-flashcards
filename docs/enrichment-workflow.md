@@ -17,7 +17,7 @@ The importer handles the four classic vocabulary note types:
 - `English_4_words`
 - `English_difference` (split into separate word entries)
 
-Other stock Anki note types are not converted into vocabulary records.
+Other stock Anki note types are not converted into vocabulary records. The source APKG currently yields 1,390 classic entries: 1,164 single-word notes plus 226 entries expanded from grouped synonym notes. Three `English_difference` comparison notes are deliberately excluded from this initial classic-only migration.
 
 ## Generate dictionary candidates
 
