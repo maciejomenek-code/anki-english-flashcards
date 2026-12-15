@@ -13,7 +13,7 @@ Each vocabulary note represents one English word or expression in one specific s
 | `polish` | Yes | String | Natural Polish equivalent(s) for this sense |
 | `definition` | Yes | String | Concise English definition that explains the sense |
 | `part_of_speech` | Yes | String | E.g. noun, verb, adjective, adverb, phrasal verb, idiom |
-| `ipa` | Yes | String | IPA for the recorded pronunciation |
+| `ipa` | Yes | String | IPA for the recorded pronunciation; shown on the answer side of every generated card |
 | `examples` | No | Array of strings | Authentic usage examples; displayed on the back only |
 | `mnemonic` | No | String | Optional memory aid; displayed on the back only |
 | `notes` | No | String | Additional editorial or usage notes; displayed on the back only |
@@ -25,8 +25,10 @@ British English is the default pronunciation convention for the deck. A pronunci
 
 Each note has the two classic directions:
 
-1. **English → Polish**: English expression on the front; Polish translation on the back.
-2. **Polish → English**: Polish translation on the front; English expression on the back.
+1. **English → Polish**: English expression on the front; Polish translation and IPA on the back.
+2. **Polish → English**: Polish translation on the front; English expression and IPA on the back.
+
+IPA is displayed on the answer side of both card directions. It must not appear on the front: showing the pronunciation before recall could reveal the target word or provide an unintended hint. Each generated card therefore displays the entry's IPA after the answer is revealed.
 
 The reverse direction must be suppressed for a note when its Polish prompt is not sufficiently discriminative. Do not solve ambiguity by putting examples, mnemonic hints, long contextual passages, or the target English word on the front. Those fields belong on the back.
 
