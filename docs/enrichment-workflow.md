@@ -8,16 +8,15 @@ Run:
 python scripts/import_apkg.py /path/to/English.apkg
 ```
 
-This writes `data/migration_candidates.json`. It expands grouped synonym notes into one candidate per English expression, retains the original note/card IDs, tags, examples, mnemonic text, and existing IPA, and leaves missing dictionary fields blank.
+This writes `data/migration_candidates.json`. It expands grouped synonym notes into one candidate per English expression, retains the original note IDs, each individual English→Polish card ID, shared reverse-card ID as audit metadata, tags, examples, mnemonic text, and existing IPA, and leaves missing dictionary fields blank.
 
 The importer handles the four classic vocabulary note types:
 - `English_1_word`
 - `English_2_words`
 - `English_3_words`
 - `English_4_words`
-- `English_difference` (split into separate word entries)
 
-Other stock Anki note types are not converted into vocabulary records. The source APKG currently yields 1,390 classic entries: 1,164 single-word notes plus 226 entries expanded from grouped synonym notes. Three `English_difference` comparison notes are deliberately excluded from this initial classic-only migration.
+Grouped-note shared Polish→English card IDs are recorded for audit only and are not assigned to every expanded entry. Individual English→Polish card IDs are mapped by the legacy template ordinal. Other stock Anki note types are not converted into vocabulary records. The source APKG currently yields 1,390 classic entries: 1,164 single-word notes plus 226 entries expanded from grouped synonym notes. Three All three `English_difference` comparison notes are deliberately excluded from this initial classic-only migration.
 
 ## Generate dictionary candidates
 
