@@ -65,4 +65,4 @@ The snapshot preserves all nine field values, tags, and source row numbers. It i
 
 ## Migration status
 
-The initial commit only establishes the canonical format and validation foundation. The next stage is to migrate the existing APKG into structured records, preserving source content and reporting missing IPA and ambiguous reverse prompts. Deck generation and scheduling-preserving migration will follow only after that audit.
+The classic APKG importer and dictionary-candidate generator are now present on the feature branch. The importer expands 1,390 classic entries, excludes the three comparison notes, and preserves source note IDs, individual card IDs where there is a one-to-one mapping, tags, examples, and existing IPA in a migration-candidate file. Grouped-note shared reverse-card IDs are retained as audit metadata only. Definitions and parts of speech are not yet populated; IPA coverage remains sparse. Dictionary output is candidate material and requires manual sense and pronunciation verification. A finished scheduling-preserving APKG has not yet been generated.
