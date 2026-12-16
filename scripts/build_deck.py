@@ -19,7 +19,10 @@ import zipfile
 from pathlib import Path
 
 import genanki
-from synonym_notes import collect_notes
+try:
+    from .synonym_notes import collect_notes
+except ImportError:
+    from synonym_notes import collect_notes
 
 
 MODEL_ID = 2051612161
