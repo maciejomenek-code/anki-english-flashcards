@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import html
 import re
+import subprocess
 from dataclasses import dataclass, field
 from typing import Callable, Iterable
 
@@ -52,6 +53,19 @@ class Comparison:
     examples: list[str]
     source_group: str
     distinction: str = ""
+
+
+
+def british_ipa(term: str) -> str:
+    """Generate British English IPA using eSpeak NG when source IPA is absent."""
+    try:
+        result = subprocess.run(
+            ["espeak-ng", "-q", "--ipa=3", "-v", "en-gb", term],
+            check=True, capture_output=True, text=True, timeout=10,
+        )
+    except (FileNotFoundError, subprocess.SubprocessError):
+        return ""
+    return " ".join(result.stdout.split()).strip()
 
 
 def _pad(row: list[str], length: int = 11) -> list[str]:
@@ -115,7 +129,7 @@ def collect_notes(
                     polish=plain_text(row[0]),
                     definition=definition,
                     part_of_speech=pos,
-                    ipa="REVIEW REQUIRED — IPA not present in source export",
+                    ipa=british_ipa(synonym) or "REVIEW REQUIRED — IPA generation unavailable",
                     examples=[example] if example else [],
                     tags=set(row[9].split()) | {"synonym_note", "polish_gloss_review"},
                     source="synonym",
