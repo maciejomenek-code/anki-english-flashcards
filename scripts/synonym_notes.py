@@ -262,7 +262,7 @@ def collect_notes(
         key = normalize_term(term)
         if not key:
             continue
-        examples = [plain_text(row[i]) for i in EXAMPLE_COLUMNS if plain_text(row[i])]
+        examples = [plain_text(row[2])] if plain_text(row[2]) else []
         if key in CONFUSABLE_SECONDARIES:
             examples = [
                 example for example in examples
@@ -351,7 +351,7 @@ def collect_notes(
                 definition, pos = lexical if lexical else ("", "")
                 notes[key] = Vocabulary(
                     english=synonym,
-                    polish=PROMOTED_POLISH.get(secondary_key, polish_gloss),
+                    polish=PROMOTED_POLISH.get(key, plain_text(row[0])),
                     definition=definition,
                     part_of_speech=pos,
                     ipa=british_ipa(synonym) or "REVIEW REQUIRED — IPA generation unavailable",
