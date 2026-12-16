@@ -19,10 +19,13 @@ import zipfile
 from pathlib import Path
 
 import genanki
+from synonym_notes import collect_notes
 
 
 MODEL_ID = 2051612161
 DECK_ID = 2051612162
+DIFFERENCE_MODEL_ID = 2051612163
+DIFFERENCE_DECK_ID = 2051612164
 
 FIELDS = [
     "Polish", "English", "Definition", "PartOfSpeech", "IPA",
@@ -61,6 +64,28 @@ MODEL = genanki.Model(
 .pos { color: #666; font-style: italic; margin: 8px 0; }
 .ipa { font-size: 21px; margin: 14px 0; }
 .example, .synonym { font-size: 16px; text-align: left; margin: 10px 0; }
+""",
+)
+
+
+DIFFERENCE_MODEL = genanki.Model(
+    DIFFERENCE_MODEL_ID,
+    "What's the difference?",
+    fields=[{"name": name} for name in ("Terms", "Definitions", "Distinction", "Examples")],
+    templates=[{
+        "name": "Compare related words",
+        "qfmt": '<div class="prompt">What’s the difference between</div><div class="terms">{{Terms}}</div>',
+        "afmt": """{{FrontSide}}<hr id="answer">
+{{#Definitions}}<div class="definitions">{{Definitions}}</div>{{/Definitions}}
+{{#Distinction}}<div class="distinction">{{Distinction}}</div>{{/Distinction}}
+{{#Examples}}<div class="examples">{{Examples}}</div>{{/Examples}}""",
+    }],
+    css="""
+.card { font-family: Arial, sans-serif; font-size: 19px; text-align: center; color: #222; background: #fff; }
+.prompt { font-size: 20px; margin-bottom: 12px; }
+.terms { font-size: 27px; font-weight: 600; }
+.definitions, .examples, .distinction { text-align: left; margin: 14px 0; line-height: 1.45; }
+.distinction { font-weight: 600; }
 """,
 )
 
@@ -320,7 +345,7 @@ def enrich_rows(rows):
     return enriched
 
 
-def validate_package(package_path: Path, expected_notes: int):
+def validate_package(package_path: Path, expected_vocabulary: int, expected_comparisons: int):
     """Fail the build unless the APKG is importable and structurally complete."""
     with zipfile.ZipFile(package_path) as package:
         names = set(package.namelist())
@@ -345,68 +370,100 @@ def validate_package(package_path: Path, expected_notes: int):
             finally:
                 connection.close()
 
-    if len(notes) != expected_notes or cards != expected_notes:
+    expected_total = expected_vocabulary + expected_comparisons
+    if len(notes) != expected_total or cards != expected_total:
         raise RuntimeError(
-            f"Expected {expected_notes} notes and cards; found {len(notes)} notes and {cards} cards."
+            f"Expected {expected_total} notes and cards; found {len(notes)} notes and {cards} cards."
         )
     if reviews:
         raise RuntimeError(f"Generated clean deck unexpectedly contains {reviews} review-history rows.")
 
-    empty_definition = empty_pos = empty_ipa = 0
+    vocabulary_count = comparison_count = 0
     for (field_string,) in notes:
         fields = field_string.split("\x1f")
-        if len(fields) != len(FIELDS):
-            raise RuntimeError(f"Expected {len(FIELDS)} fields per note; found {len(fields)}.")
-        empty_definition += not bool(fields[2].strip())
-        empty_pos += not bool(fields[3].strip())
-        empty_ipa += not bool(fields[4].strip())
-    if empty_definition or empty_pos or empty_ipa:
+        if len(fields) == len(FIELDS):
+            vocabulary_count += 1
+            if not fields[1].strip() or not fields[0].strip():
+                raise RuntimeError("Vocabulary note is missing English or Polish.")
+            if not fields[2].strip() or not fields[3].strip() or not fields[4].strip():
+                raise RuntimeError("Vocabulary note is missing definition, POS, or IPA.")
+        elif len(fields) == 4:
+            comparison_count += 1
+            if not fields[0].strip() or not fields[1].strip():
+                raise RuntimeError("Comparison note is missing terms or definitions.")
+        else:
+            raise RuntimeError(f"Unexpected note field count: {len(fields)}.")
+    if vocabulary_count != expected_vocabulary or comparison_count != expected_comparisons:
         raise RuntimeError(
-            f"Incomplete notes: {empty_definition} missing definitions, "
-            f"{empty_pos} missing parts of speech, {empty_ipa} missing IPA."
+            f"Expected {expected_vocabulary} vocabulary and {expected_comparisons} comparison notes; "
+            f"found {vocabulary_count} and {comparison_count}."
         )
     return len(media_map)
 
 def build(export_path: Path, source_apkg: Path, output_path: Path):
     rows, tag_column = read_export(export_path)
-    enriched_rows = enrich_rows(rows)
+    try:
+        from nltk.corpus import wordnet
+        wordnet.ensure_loaded()
+    except LookupError as error:
+        raise RuntimeError(
+            "WordNet corpus is missing. Run: python -m nltk.downloader wordnet"
+        ) from error
+
+    vocabulary, comparisons = collect_notes(
+        rows, lambda term: lookup_lexical_data(term, wordnet)
+    )
     deck = genanki.Deck(DECK_ID, "English — IPA (English to Polish)")
+    difference_deck = genanki.Deck(
+        DIFFERENCE_DECK_ID, "What's the difference? — English synonyms"
+    )
     review_count = 0
 
-    # Export columns: Polish, English, four example/synonym pairs,
-    # tags (column 10), and IPA (column 11).
-    for index, (original, definition, part_of_speech) in enumerate(enriched_rows):
-        row = list(original)
-        row += [""] * (11 - len(row))
-        data = [row[i] for i in range(9)] + [row[10]]
-        polish, english = data[0], data[1]
-        examples_synonyms = data[2:9]
-        ipa = data[9]
+    for index, item in enumerate(vocabulary):
+        examples = item.examples[:4]
+        examples += [""] * (4 - len(examples))
         fields = [
-            polish, english, definition, part_of_speech, ipa,
-            *examples_synonyms,
+            item.polish, item.english, item.definition, item.part_of_speech,
+            item.ipa, examples[0], "", examples[1], "", examples[2], "", examples[3],
         ]
-        tags = row[tag_column].split() if row[tag_column].strip() else []
-        if ipa.startswith("REVIEW REQUIRED"):
+        tags = sorted(item.tags)
+        if item.ipa.startswith("REVIEW REQUIRED"):
             review_count += 1
+        if not item.definition or not item.part_of_speech:
+            tags.append("lexical_review_required")
         note = genanki.Note(
-            model=MODEL,
-            fields=fields,
-            tags=tags,
-            guid=genanki.guid_for(index, english, polish),
+            model=MODEL, fields=fields, tags=tags,
+            guid=genanki.guid_for("vocabulary", item.english, item.polish),
         )
         deck.add_note(note)
 
-    package = genanki.Package(deck)
+    for index, item in enumerate(comparisons):
+        fields = [
+            " · ".join(item.terms),
+            "<br>".join(item.definitions),
+            item.distinction,
+            "<br>".join(item.examples),
+        ]
+        note = genanki.Note(
+            model=DIFFERENCE_MODEL, fields=fields,
+            tags=["synonym_comparison"],
+            guid=genanki.guid_for("difference", *item.terms),
+        )
+        difference_deck.add_note(note)
+
+    package = genanki.Package([deck, difference_deck])
     with tempfile.TemporaryDirectory(prefix="anki-ipa-media-") as temp:
         package.media_files = extract_media(source_apkg, Path(temp))
         package.write_to_file(str(output_path))
-    media_count = validate_package(output_path, len(rows))
-    print(
-        f"Validated {len(rows)} notes/cards: definitions, parts of speech and IPA populated; "
-        f"0 review-history rows; {media_count} media files."
+    media_count = validate_package(
+        output_path, len(vocabulary), len(comparisons)
     )
-    return len(rows), review_count
+    print(
+        f"Validated {len(vocabulary)} vocabulary notes/cards and "
+        f"{len(comparisons)} comparison notes/cards; 0 review-history rows; "
+        f"{media_count} media files."
+    )
+    return len(vocabulary), review_count
 
 
 def main():
@@ -416,7 +473,7 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("English-IPA.apkg"))
     args = parser.parse_args()
     notes, review = build(args.input, args.source_apkg, args.output)
-    print(f"Built {args.output}: {notes} notes, one English-to-Polish card per note.")
+    print(f"Built {args.output}: {notes} vocabulary notes plus comparison notes; one card per note.")
     print(f"IPA entries requiring review: {review}.")
     print("Review history and scheduling are intentionally not carried over.")
 
