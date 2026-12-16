@@ -77,7 +77,7 @@ def read_export(path: Path):
     for directive in directives:
         if directive.startswith("#tags column:"):
             tag_column = int(directive.split(":", 1)[1]) - 1
-    reader = csv.reader(io.StringIO(raw[data_start:]), delimiter="\\t", quotechar='"')
+    reader = csv.reader(io.StringIO(raw[data_start:]), delimiter="\t", quotechar='"')
     return [row for row in reader if row], tag_column
 
 
