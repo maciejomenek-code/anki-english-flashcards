@@ -287,7 +287,8 @@ SENSE_POS_OVERRIDES = {
     "diaphanous": "adjective",
     "ruckus": "noun",
     "drool": "noun",
-    "paltry": "adjective"
+    "paltry": "adjective",
+    "plink": "verb"
 }
 
 COMPARISON_DISTINCTIONS = {
@@ -303,8 +304,8 @@ COMPARISON_DISTINCTIONS = {
         "Revulsion is the intense feeling of disgust (a noun); to abhor is to feel intense hatred or disgust towards something (a verb).",
     frozenset({"implacable", "intransigent"}):
         "Implacable describes someone who cannot be appeased or persuaded to forgive; intransigent describes someone unwilling to compromise or change position.",
-    frozenset({"speckled", "dapple"}):
-        "Speckled describes a surface covered with small spots. Dapple refers to a pattern of larger, irregular patches of contrasting colour, or the act of producing that pattern.",
+    frozenset({"speckled", "dappled"}):
+        "Speckled describes a surface covered with small spots. Dappled describes an area marked with larger, irregular patches of contrasting colour or shade.",
     frozenset({"stymie", "hinder"}):
         "To hinder is to make progress more difficult or slower. To stymie is to block or frustrate progress, often by creating a decisive obstacle.",
     frozenset({"amenable to", "inclined to"}):
