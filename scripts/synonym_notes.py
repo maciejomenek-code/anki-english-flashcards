@@ -351,12 +351,12 @@ def collect_notes(
                 definition, pos = lexical if lexical else ("", "")
                 notes[key] = Vocabulary(
                     english=synonym,
-                    polish=plain_text(row[0]),
+                    polish=PROMOTED_POLISH.get(secondary_key, polish_gloss),
                     definition=definition,
                     part_of_speech=pos,
                     ipa=british_ipa(synonym) or "REVIEW REQUIRED — IPA generation unavailable",
                     examples=[example] if example else [],
-                    tags=set(row[9].split()) | {"synonym_note", "polish_gloss_review"},
+                    tags=(set(row[9].split()) | {"synonym_note"} | (set() if key in PROMOTED_POLISH else {"polish_gloss_review"})),
                     source="synonym",
                 )
             else:
