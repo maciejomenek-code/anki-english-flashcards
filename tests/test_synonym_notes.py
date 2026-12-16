@@ -35,6 +35,20 @@ class SynonymNoteTests(unittest.TestCase):
         self.assertEqual(example_for_term("District Attorney", "---"), "")
         self.assertEqual(example_for_term("Swathe", "Swathed in furs, she moved on."), "Swathed in furs, she moved on.")
 
+    def test_example_validator_handles_parenthetical_labels_and_irregular_forms(self):
+        self.assertEqual(
+            example_for_term("Temple (not building)", "The wound was in his left temple."),
+            "The wound was in his left temple.",
+        )
+        self.assertEqual(
+            example_for_term("Forbid", "It was a forbidden desire."),
+            "It was a forbidden desire.",
+        )
+        self.assertEqual(
+            example_for_term("Rev up", "I revved up the engine."),
+            "I revved up the engine.",
+        )
+
     def test_promoted_synonym_gets_its_own_polish_gloss(self):
         rows = [[
             "Pogarda, wzgarda", "Contempt", "The word contempt appears here.",
