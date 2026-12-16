@@ -111,7 +111,6 @@ def collect_notes(
         if not base:
             continue
         group_terms = [base]
-        group_examples = [plain_text(row[2]), plain_text(row[4]), plain_text(row[6])]
         for synonym_col, example_col in zip(SYNONYM_COLUMNS, EXAMPLE_COLUMNS):
             synonym = plain_text(row[synonym_col])
             if not synonym:
@@ -149,7 +148,7 @@ def collect_notes(
         examples = []
         for term in unique_terms:
             item = notes[normalize_term(term)]
-            definitions.append(f"{term} ({item.part_of_speech or 'Definition required'}")
+            definitions.append(f"{term} ({item.part_of_speech or 'part of speech unknown'}): {item.definition or 'Definition required'}")
             if item.examples:
                 examples.append(f"{term}: {item.examples[0]}")
         comparisons.append(Comparison(
