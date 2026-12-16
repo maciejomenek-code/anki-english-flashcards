@@ -117,7 +117,7 @@ Przebiegły, chytry	Vulpine		Sly							/vˈʌlpaɪn/
 Podrygiwać, podskakiwać	Prance	Hissing, Shadowthrone picked up the tattered ends of his cloak then <b>pranced </b>onto dry land. ‘Oh, wasn’t that amusing?’ he sang.								/pɹˈɑːns/
 Źrebak, źrebię	Foal									/fˈəʊl/
 Cedzić słowa	Drawl									/dɹˈɔːl/
-Nadepnąć	Trod									/tɹˈɒd/
+Stąpać, nadepnąć	Tread									/tɹˈɛd/
 Potomstwo, czyjeś dzieci	Progeny								leech	/pɹˈɒdʒənˌi/
 Kieł	Canine									/kˈeɪnaɪn/
 Hamować, utrudniać	Impede	Throughout the city, buildings erupted into clouds of dust. Stone, tile, bricks and wood sailed outward, and white fire poured forth, shafts of argent light arcing out through walls, as if nothing could exist that could <b>impede </b>them.	Stymie	Imperial ambitions had been <b>stymied</b>, and it was this fact that triggered the age of colonization to distant lands.	Hinder	“And your Survivor? Last I checked, he was somewhat dead as well. Didn’t seem to <b>hinder</b> his revolution much, now did it?”				/ɪmpˈiːd/
@@ -150,7 +150,7 @@ Upadek, przewrócenie się	Tumble									/tˈʌmbəl/
 Nieproszony	Unbidden									/ʌnbˈɪdən/
 Tryskający	Spouting									/spˈaʊtɪŋ/
 Wirnik	Impeller									/ɪmpˈɛlɐ/
-Zgrzytał zębami	Grated									/ɡɹˈeɪtɪd/
+Zgrzytać zębami	Grate									/ɡɹˈeɪt/
 Odeprzeć atak	Fend off									/fˈɛnd/ /ˈɒf/
 Przyozdobiony	Trimmed									/tɹˈɪmd/
 Pościg	Pursuit									/pəsˈuːt/
@@ -357,7 +357,7 @@ Umrzeć	perish									/pˈɛɹɪʃ/
 Dziedziczny (np. choroba, tytuł arystokratyczny)	Hereditary									/hɪɹˈɛdɪtəɹi/
 Głęboko zakorzeniony	Entrenched									/ɛntɹˈɛntʃt/
 Poczekalnia, hol	Lounge									/lˈaʊndʒ/
-Czuć się urażonym	Resented									/ɹɪsˈɛntɪd/
+Czuć urazę, mieć żal	Resent									/ɹɪzˈɛnt/
 Szpula(obracająca się część np przedłużacz na budowę)	Spool									/spˈuːl/
 Pamięciowy	Mnemonic									/nɛmˈɒnɪk/
 Postrzępiony, wytarty	Frayed									/fɹˈeɪd/
@@ -414,7 +414,7 @@ Opanowany, spokojny	Composed		Poised						leech	/kəmpˈəʊzd/
 Błyszczący	Glittering									/ɡlˈɪtəɹɪŋ/
 Drżenie	Trembling&nbsp;		Trepidation							/tɹˈɛmblɪŋ/
 Zabłąkany, zagubiony	Astray									/ɐstɹˈeɪ/
-Zajrzeć	Peered									/pˈiəd/
+Przyglądać się, zaglądać	Peer									/pˈɪə/
 Rzucać groźne spojrzenie, patrzeć wilkiem	Scowl									/skˈaʊl/
 Oblicze, wyraz twarzy	Countenance									/kˈaʊntənəns/
 Osobliwy, dziwny	Peculiar									/pɪkjˈuːliə/
