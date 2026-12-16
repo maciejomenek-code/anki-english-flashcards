@@ -149,7 +149,7 @@ def collect_notes(
         examples = []
         for term in unique_terms:
             item = notes[normalize_term(term)]
-            definitions.append(f"{term}: {item.definition or 'Definition required'}")
+            definitions.append(f"{term} ({item.part_of_speech or 'Definition required'}")
             if item.examples:
                 examples.append(f"{term}: {item.examples[0]}")
         comparisons.append(Comparison(
