@@ -91,16 +91,27 @@ def collect_notes(
         examples = [plain_text(row[i]) for i in EXAMPLE_COLUMNS if plain_text(row[i])]
         lexical = lexical_lookup(term)
         definition, pos = lexical if lexical else ("", "")
-        primary_by_term.setdefault(key, Vocabulary(
-            english=term,
-            polish=plain_text(row[0]),
-            definition=definition,
-            part_of_speech=pos,
-            ipa=plain_text(row[10]),
-            examples=examples,
-            tags=set(row[9].split()),
-            source="primary",
-        ))
+        if key not in primary_by_term:
+            primary_by_term[key] = Vocabulary(
+                english=term,
+                polish=plain_text(row[0]),
+                definition=definition,
+                part_of_speech=pos,
+                ipa=plain_text(row[10]),
+                examples=examples,
+                tags=set(row[9].split()),
+                source="primary",
+            )
+        else:
+            existing = primary_by_term[key]
+            existing.polish = existing.polish or plain_text(row[0])
+            existing.definition = existing.definition or definition
+            existing.part_of_speech = existing.part_of_speech or pos
+            existing.ipa = existing.ipa or plain_text(row[10])
+            existing.examples.extend(
+                example for example in examples if example not in existing.examples
+            )
+            existing.tags.update(row[9].split())
 
     notes = dict(primary_by_term)
     comparisons: list[Comparison] = []
