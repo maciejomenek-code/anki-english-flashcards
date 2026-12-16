@@ -389,7 +389,7 @@ def validate_package(package_path: Path, expected_vocabulary: int, expected_comp
             if not fields[1].strip() or not fields[0].strip():
                 raise RuntimeError("Vocabulary note is missing English or Polish.")
             if not fields[2].strip() or not fields[3].strip() or not fields[4].strip():
-                raise RuntimeError("Vocabulary note is missing definition, POS, or IPA.")
+                raise RuntimeError(f"Vocabulary note is incomplete: English={fields[1]!r}, definition={bool(fields[2].strip())}, POS={bool(fields[3].strip())}, IPA={bool(fields[4].strip())}.")
         elif len(fields) == 4:
             comparison_count += 1
             if not fields[0].strip() or not fields[1].strip():
