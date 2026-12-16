@@ -2,7 +2,7 @@
 #html:true
 #tags column:10
 Rozbrzmiewać, odbijać się echem	Reverberate									/ɹɪvˈɜːbəɹˌeɪt/
-Nikczemne	Nictitating									/nˈɪktɪtˌeɪtɪŋ/
+Mrugający, związany z trzecią powieką	Nictitating									/nˈɪktɪtˌeɪtɪŋ/
 Kluczowy, decydujący, zasadniczy	Pivotal									/pˈɪvətəl/
 Wychudły, mizerny	Gaunt	On his right, the High Mage Kamist Reloe, <b>gaunt</b> to the point of skeletal, his grey hair cut ...	Haggard	My face was <b>haggard</b>, with a shadow of a beard, deep circles under bloodshot eyes, and hair that looked as though it had been riding a speeding motorcycle through a cloud of greasy smoke.	Lanky	He stood, a massive, inhumanly muscular man—so different from the <b>lanky</b>, quiet scholar she had known.	Scrawny	A lad, lean - no, damn near <b>scrawny</b>, crouched down with arms wrapped about his knees, head sunk low.	leech	/ɡˈɔːnt/
 Mnóstwo	Myriad									/mˈɪɹɪˌæd/
@@ -648,7 +648,7 @@ Gwałtowność	Vehemence									/vˈiəməns/
 Istny, prawdziwy	Veritable									/vˈɛɹɪtəbəl/
 Pismo	Missive									/mˈɪsɪv/
 Wyżebrać	Scrounge									/skɹˈaʊndʒ/
-Zabawnie	Droll									/drəʊl/
+Zabawny, komiczny, osobliwy	Droll									/drəʊl/
 Potajemnie	Clandestine	The marines had been flung onto the Letherii shore, not a single landing en masse, in strength, but one scattered, <b>clandestine</b>, at night.	Furtive		Covert					/klændˈɛstɪn/
 Drobiazgowy, pedantyczny	Meticulous									/mɛtˈɪkjʊləs/
 Założyć, postawić jako postulat	Posit									/pˈɒsɪt/
