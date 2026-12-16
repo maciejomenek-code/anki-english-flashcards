@@ -92,12 +92,13 @@ def extract_media(source_apkg: Path, target_dir: Path) -> list[str]:
             print("No media index found in source APKG.")
             return []
         try:
+            # Recent Anki packages store the media manifest as a Zstandard stream.
+            if media_blob.startswith(bytes.fromhex("28b52ffd")):
+                import zstandard
+                media_blob = zstandard.ZstdDecompressor().decompress(media_blob)
             mapping = json.loads(media_blob.decode("utf-8-sig"))
-        except (UnicodeDecodeError, json.JSONDecodeError) as error:
-            print(f"Unsupported media index format: {error}")
-            print(f"Archive entries: {package.namelist()[:30]}")
-            print(f"Media index prefix: {media_blob[:64]!r}")
-            return []
+        except (UnicodeDecodeError, json.JSONDecodeError, ImportError) as error:
+            raise RuntimeError(f"Could not decode the APKG media manifest: {error}") from error
         for archive_name, filename in mapping.items():
             if Path(filename).name != filename:
                 continue
