@@ -24,7 +24,7 @@ class SynonymNoteTests(unittest.TestCase):
         notes, comparisons = collect_notes(rows, self.lookup)
         by_term = {normalize_term(note.english): note for note in notes}
         self.assertEqual(set(by_term), {"jeer", "gibe", "taunt"})
-        self.assertEqual(by_term["gibe"].polish, "Drwić, szydzić")
+        self.assertEqual(by_term["gibe"].polish, "Docinka, złośliwa uwaga")
         self.assertEqual(by_term["gibe"].source, "synonym")
         self.assertEqual(by_term["gibe"].definition, "an insulting or mocking remark.")
         self.assertEqual(len(comparisons), 1)
@@ -66,8 +66,8 @@ class SynonymNoteTests(unittest.TestCase):
         ]]
         notes, _ = collect_notes(rows, self.lookup)
         by_term = {normalize_term(note.english): note for note in notes}
-        self.assertEqual(by_term["base"].examples, ["A base-word example."])
-        self.assertEqual(by_term["synonym"].examples, ["A synonym-word example."])
+        self.assertEqual(by_term["base"].examples, ["A base example."])
+        self.assertEqual(by_term["synonym"].examples, ["A synonym example."])
 
     def test_unverified_inherited_gloss_remains_flagged(self):
         rows = [[
