@@ -72,6 +72,15 @@ class SynonymNoteTests(unittest.TestCase):
         self.assertEqual(len(comparisons), 1)
         self.assertIn("pointed insulting remark", comparisons[0].distinction)
 
+
+    def test_curated_pair_distinction_applies_inside_larger_group(self):
+        rows = [[
+            "Pogarda, wzgarda", "Contempt", "", "Disdain", "", "Scorn", "",
+            "", "", "", "/kənˈtɛmpt/",
+        ]]
+        _, comparisons = collect_notes(rows, self.lookup)
+        self.assertIn("sense of superiority", comparisons[0].distinction)
+
     def test_duplicate_synonym_groups_are_deduplicated(self):
         rows = [
             ["Szydzić", "Jeer", "", "Gibe", "", "", "", "", "", "", "/dʒɪə/"],
