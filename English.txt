@@ -1133,7 +1133,7 @@ Osika (drzewo)	Aspen	---								/ˈæspən/
 Ukryty motyw	Ulterior motive	Everyone would assume that my <b>ulterior motive</b> is to marry her off to a high noble family, thereby gaining myself another connection to those in power.								/ʌltˈiəɹɪɐ/ /mˈəʊtɪv/
 Osoba towarzyska	Socialite	Few people expect a man of your age and mercantile concerns to bother himself with balls and parties, but having a young <b>socialite</b> to send instead of a rejection note will serve as an advantage to your reputation.								/sˈəʊʃəlˌaɪt/
 Żwawy	Spry	Vin hopped <b>spryly</b> through the window, mistcloak rustling.								/spɹˈaɪ/
-Rumieniec	Blushdip	My family works in trading dyes, specifically <b>blushdip</b> red, from the snails that are common there, and callowfield yellow, made from tree bark.								REVIEW REQUIRED — no reliable dictionary match
+Rumieniec	Blushdip	My family works in trading dyes, specifically <b>blushdip</b> red, from the snails that are common there, and callowfield yellow, made from tree bark.								/ˈblʌʃdɪp/
 Haniebny	<div><div>Heinous</div></div>	He must have admitted to something <b>heinous</b> during his torture.<br>It was ironic indeed that TenSoon would end up on trial for the most <b>heinous</b> of kandra crimes.								/hˈeɪnəs/
 Zamieszanie&nbsp;	Ruckus	People were entering to see what the <b>ruckus</b> was about.								/ɹˈʌkəs/
 Mieszanina, nieporządek	Jumble									/dʒˈʌmbəl/
@@ -1241,9 +1241,9 @@ Wysoki i chudy (o osobie)	Spindly	Sazed alone stood in the quiet snow, a <b>spin
 Strona zawietrzna (ochroniona od wiatru)	Leeward	Gaz had fastened a small metal basket on the <b>leeward</b> wall of one of the barracks, and a soft glowing light came from within.	"<img src=""windward_leeward.jpeg"">"							/lˈiːwəd/
 Strona nawietrzna (nieochroniona od wiatru)	Windward		"<img src=""windward_leeward.jpeg"">"							/wˈɪndwəd/
 Sztaluga	Easel	Sarene procured herself an <b>easel</b> and paints, and set them up directly in the middle of Iadon’s throne room.								/ˈiːzəl/
-Raucous	Krzykliwy, hałaśliwy	Ruckus	Zamieszanie							REVIEW REQUIRED — no reliable dictionary match
-Droll	Zabawnie	Drool	Ślinienie się							REVIEW REQUIRED — no reliable dictionary match
-Poultry	Drób	Paltry	Marny, nieznaczący							/ˈdɑktɝ/, /ˈdɹaɪv/ /bˈiː/
+Krzykliwy, hałaśliwy	Raucous	Ruckus	Zamieszanie							REVIEW REQUIRED — no reliable dictionary match
+Zabawnie	Droll	Drool	Ślinienie się							REVIEW REQUIRED — no reliable dictionary match
+Drób	Poultry	Paltry	Marny, nieznaczący							/ˈdɑktɝ/, /ˈdɹaɪv/ /bˈiː/
 Rozsypać, rozrzucić	Strew	Marasi asked as they passed rubble, <b>strewn </b>spears, and darts.<br>The bodies lay <b>strewn</b> about, many near the low wall that surrounded the keep.								/stɹˈuː/
 Nadejście	Advent	Dalinar and Navani had retired at the <b>advent</b> of the storm.<br>It was slow, muggy work in the southern heat, which was strong despite the <b>advent</b> of autumn.								/ˈædvɛnt/
 Kurzajka, brodawka	Wart	I’m as obvious as a <b>wart</b> on a queen’s nose.<br>Wax stood out like a big ol’ <b>wart</b> on a fellow’s face.								/wˈɔːt/
