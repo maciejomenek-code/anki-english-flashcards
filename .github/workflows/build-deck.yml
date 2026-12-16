@@ -23,6 +23,7 @@ on:
       - "English.txt"
       - "English.apkg"
       - "scripts/build_deck.py"
+      - "scripts/synonym_notes.py"
       - "tests/**"
       - "requirements.txt"
       - ".github/workflows/build-deck.yml"
