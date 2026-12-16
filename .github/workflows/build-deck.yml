@@ -38,7 +38,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install British IPA engine
-        run: sudo apt-get update && sudo apt-get install -y espeak-ng
+        run: command -v espeak-ng >/dev/null || sudo apt-get install -y espeak-ng
       - name: Install builder
         run: pip install -r requirements.txt
       - name: Download WordNet corpus
