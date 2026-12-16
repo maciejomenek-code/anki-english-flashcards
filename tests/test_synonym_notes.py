@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from synonym_notes import collect_notes, normalize_term, plain_text
+from synonym_notes import collect_notes, normalize_term, plain_text, PROMOTED_POLISH
 
 
 class SynonymNoteTests(unittest.TestCase):
@@ -29,6 +29,34 @@ class SynonymNoteTests(unittest.TestCase):
         self.assertEqual(by_term["gibe"].definition, "an insulting or mocking remark.")
         self.assertEqual(len(comparisons), 1)
         self.assertEqual(comparisons[0].terms, ["Jeer", "Gibe", "Taunt"])
+
+    def test_promoted_synonym_gets_its_own_polish_gloss(self):
+        rows = [[
+            "Pogarda, wzgarda", "Contempt", "The word contempt appears here.",
+            "Disdain", "It was easier to disdain the gesture.", "", "", "", "", "", "/dɪsˈdeɪn/",
+        ]]
+        notes, _ = collect_notes(rows, self.lookup)
+        by_term = {normalize_term(note.english): note for note in notes}
+        self.assertEqual(by_term["disdain"].polish, PROMOTED_POLISH["disdain"])
+        self.assertNotIn("polish_gloss_review", by_term["disdain"].tags)
+
+    def test_primary_examples_are_not_copied_from_synonym_columns(self):
+        rows = [[
+            "Podstawowe", "Base", "A base-word example.",
+            "Synonym", "A synonym-word example.", "", "", "", "", "", "/beɪs/",
+        ]]
+        notes, _ = collect_notes(rows, self.lookup)
+        by_term = {normalize_term(note.english): note for note in notes}
+        self.assertEqual(by_term["base"].examples, ["A base-word example."])
+        self.assertEqual(by_term["synonym"].examples, ["A synonym-word example."])
+
+    def test_unverified_inherited_gloss_remains_flagged(self):
+        rows = [[
+            "Wspólny gloss", "Base", "", "Unlisted synonym", "", "", "", "", "", "", "/beɪs/",
+        ]]
+        notes, _ = collect_notes(rows, self.lookup)
+        synonym = next(n for n in notes if normalize_term(n.english) == "unlisted synonym")
+        self.assertIn("polish_gloss_review", synonym.tags)
 
     def test_existing_primary_note_is_not_duplicated(self):
         rows = [
