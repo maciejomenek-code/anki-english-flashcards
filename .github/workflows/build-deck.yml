@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - feature/ipa-single-direction-deck
+      - fix/modern-apkg-media-protobuf
       - main
     paths:
       - "English.txt"
