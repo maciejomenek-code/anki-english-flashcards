@@ -1,0 +1,35 @@
+name: Build English IPA deck
+
+on:
+  push:
+    branches:
+      - feature/ipa-single-direction-deck
+    paths:
+      - "English.txt"
+      - "English.apkg"
+      - "scripts/build_deck.py"
+      - "requirements.txt"
+      - ".github/workflows/build-deck.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install builder
+        run: pip install -r requirements.txt
+      - name: Build clean one-direction deck
+        run: python scripts/build_deck.py --input English.txt --source-apkg English.apkg --output English-IPA.apkg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: English-IPA
+          path: English-IPA.apkg
+          if-no-files-found: error
+          retention-days: 30
