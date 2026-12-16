@@ -31,6 +31,7 @@ CONFUSABLE_SECONDARIES = {
 
 # Independently curated Polish glosses for promoted synonym notes.
 PROMOTED_POLISH = {
+    "diaphanous": "Prześwitujący, zwiewny, półprzezroczysty",
     "haggard": "Wynędzniały, wychudzony, o zmęczonym wyglądzie",
     "lanky": "Wysoki i chudy, tyczkowaty",
     "scrawny": "Chudy, rachityczny",
