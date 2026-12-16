@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - feature/ipa-single-direction-deck
+      - main
     paths:
       - "English.txt"
       - "English.apkg"
