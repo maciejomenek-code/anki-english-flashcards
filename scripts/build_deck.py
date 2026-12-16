@@ -236,6 +236,7 @@ WORDNET_OVERRIDES = {
 }
 
 MANUAL_LEXICON = {
+    "nictitating": ("Relating to the nictitating membrane, a third eyelid that moves across the eye to protect and moisten it.", "adjective"),
     "tread": ("to walk or step on or over something; to press or crush with the feet.", "verb"),
     "grate": ("to make a harsh scraping or rasping sound; to irritate or annoy.", "verb"),
     "peer": ("to look closely or with difficulty, especially because of poor visibility.", "verb"),
@@ -278,6 +279,7 @@ MANUAL_LEXICON = {
     # Sense corrections where WordNet's most frequent sense conflicts with the
     # Polish gloss or the usage preserved in the source deck.
     "haggard": ("Looking exhausted and unwell, especially with a thin, drawn face.", "adjective"),
+    "droll": ("Amusing in an odd, dry, or whimsical way.", "adjective"),
     "speckled": ("Covered or marked with small spots or specks of a different colour.", "adjective"),
     "dapple": ("To mark with spots or patches of a different shade or colour.", "verb"),
     "stymie": ("To prevent or hinder someone from making progress or achieving something.", "verb"),
