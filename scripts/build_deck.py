@@ -87,8 +87,16 @@ def extract_media(source_apkg: Path, target_dir: Path) -> list[str]:
     media_paths = []
     with zipfile.ZipFile(source_apkg) as package:
         try:
-            mapping = json.loads(package.read("media").decode("utf-8"))
+            media_blob = package.read("media")
         except KeyError:
+            print("No media index found in source APKG.")
+            return []
+        try:
+            mapping = json.loads(media_blob.decode("utf-8-sig"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as error:
+            print(f"Unsupported media index format: {error}")
+            print(f"Archive entries: {package.namelist()[:30]}")
+            print(f"Media index prefix: {media_blob[:64]!r}")
             return []
         for archive_name, filename in mapping.items():
             if Path(filename).name != filename:
