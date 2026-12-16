@@ -138,6 +138,45 @@ COMPARISON_DISTINCTIONS = {
         "Raucous describes harsh, rowdy noise; vociferous stresses loud and forceful expression of opinions or demands; obstreperous describes noisy, unruly, difficult-to-control behaviour.",
     frozenset({"jeer", "deride", "gibe"}):
         "Deride is a general verb meaning to ridicule or treat with contempt. Jeer suggests openly mocking someone, often noisily or by calling out. A gibe is a pointed insulting remark or taunt; it can also be used as a verb.",
+    frozenset({"retinue", "entourage"}):
+        "A retinue is a group of attendants accompanying an important person, often in a formal or historical setting. Entourage is broader and more common, referring to the people who accompany or assist someone prominent.",
+    frozenset({"hulking", "clumsy", "maladroit"}):
+        "Hulking describes someone or something large, heavy, and awkward-looking. Clumsy describes awkward movement or handling; maladroit is more formal and can mean generally unskilful or tactless.",
+    frozenset({"viper", "adder"}):
+        "Viper is the broader name for a family of venomous snakes. Adder commonly refers to a particular viper, especially the European adder.",
+    frozenset({"chortle", "cackle"}):
+        "A chortle is a partly suppressed, chuckling laugh. A cackle is a louder, harsher, often uncontrolled or witch-like laugh.",
+    frozenset({"vagrant", "vagabond"}):
+        "Both refer to someone without a settled home. Vagrant is more neutral or legal/formal; vagabond more strongly suggests wandering from place to place and can sound literary or romanticised.",
+    frozenset({"affliction", "malady"}):
+        "An affliction is something that causes suffering or distress, including an illness or hardship. A malady is specifically an illness or disease, often in a somewhat literary register.",
+    frozenset({"composed", "poised"}):
+        "Composed emphasises calm self-control and lack of agitation. Poised suggests balanced, confident control, often in manner or bearing.",
+    frozenset({"trembling", "trepidation"}):
+        "Trembling is physical shaking or quivering. Trepidation is a feeling of fear, anxiety, or apprehension; it may cause trembling but is not the movement itself.",
+    frozenset({"pang", "twinge"}):
+        "A pang is a sudden, sharp burst of physical or emotional pain. A twinge is a brief, localised sharp pain or a momentary feeling, often milder.",
+    frozenset({"caress", "fondle"}):
+        "To caress is to touch gently and affectionately. To fondle is to touch or handle repeatedly or lingeringly; depending on context it can sound more intimate or sexual.",
+    frozenset({"preposterous", "screwy", "ludicrous", "incongruous"}):
+        "Preposterous means absurdly unreasonable; screwy is informal for strange or irrational; ludicrous means so ridiculous as to invite laughter; incongruous means out of place or incompatible, without necessarily being ridiculous.",
+    frozenset({"stark", "harsh"}):
+        "Stark suggests something bare, severe, or sharply contrasted. Harsh suggests something unpleasantly rough, cruel, severe, or grating.",
+    frozenset({"dung", "manure"}):
+        "Dung is animal faeces. Manure is animal dung used or collected as fertiliser for soil.",
+    frozenset({"fop", "dandy"}):
+        "A fop is a man excessively preoccupied with clothes and appearance, usually disapprovingly. Dandy can also describe a stylish, well-dressed man and is sometimes more neutral or admiring.",
+    frozenset({"blithely", "jauntily"}):
+        "Blithely means cheerfully or unconcernedly, sometimes with a sense of ignoring problems. Jauntily describes a lively, confident, stylish, or jaunty manner.",
+    frozenset({"pompous", "prissy"}):
+        "Pompous describes someone self-important and overly grand in manner. Prissy describes someone excessively prim, proper, or fussy about decorum.",
+    frozenset({"succulent", "luscious"}):
+        "Succulent emphasises being juicy and moist, especially food or plants. Luscious suggests rich, sweet, or deeply appealing qualities, especially taste, texture, or appearance.",
+    frozenset({"verdancy", "verdure"}):
+        "Verdure refers to green vegetation or lush greenery. Verdancy is the state or quality of being green, fresh, or flourishing.",
+    frozenset({"tentative", "precarious"}):
+        "Tentative means provisional, hesitant, or not yet certain. Precarious means unstable, unsafe, or dependent on uncertain conditions.",
+
 
     frozenset({"poultry", "paltry"}):
         "Poultry is a noun for domestic birds kept for eggs or meat. Paltry is an adjective meaning disappointingly small, meagre, or insignificant.",
