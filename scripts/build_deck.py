@@ -95,7 +95,10 @@ def extract_media(source_apkg: Path, target_dir: Path) -> list[str]:
             # Recent Anki packages store the media manifest as a Zstandard stream.
             if media_blob.startswith(bytes.fromhex("28b52ffd")):
                 import zstandard
-                media_blob = zstandard.ZstdDecompressor().decompress(media_blob)
+                # Some Anki manifests are streaming Zstandard frames without
+                # a declared decompressed content size; use stream_reader.
+                with zstandard.ZstdDecompressor().stream_reader(io.BytesIO(media_blob)) as reader:
+                    media_blob = reader.read()
             mapping = json.loads(media_blob.decode("utf-8-sig"))
         except (UnicodeDecodeError, json.JSONDecodeError, ImportError) as error:
             raise RuntimeError(f"Could not decode the APKG media manifest: {error}") from error
