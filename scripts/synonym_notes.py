@@ -19,7 +19,7 @@ from typing import Callable, Iterable
 
 
 SYNONYM_COLUMNS = (3, 5, 7)
-EXAMPLE_COLUMNS = (2, 4, 6)
+EXAMPLE_COLUMNS = (4, 6, 8)
 
 # These three source rows encode a confusable English headword in the example
 # column and its Polish gloss in the following column. They are not synonyms.
