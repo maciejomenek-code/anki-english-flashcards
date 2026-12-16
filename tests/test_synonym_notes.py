@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from synonym_notes import collect_notes, normalize_term, plain_text, PROMOTED_POLISH
+from synonym_notes import collect_notes, normalize_term, plain_text, PROMOTED_POLISH, example_for_term
 
 
 class SynonymNoteTests(unittest.TestCase):
@@ -29,6 +29,11 @@ class SynonymNoteTests(unittest.TestCase):
         self.assertEqual(by_term["gibe"].definition, "an insulting or mocking remark.")
         self.assertEqual(len(comparisons), 1)
         self.assertEqual(comparisons[0].terms, ["Jeer", "Gibe", "Taunt"])
+
+    def test_example_validator_rejects_placeholder_and_wrong_headword(self):
+        self.assertEqual(example_for_term("Disingenuous", "The man was unctuous."), "")
+        self.assertEqual(example_for_term("District Attorney", "---"), "")
+        self.assertEqual(example_for_term("Swathe", "Swathed in furs, she moved on."), "Swathed in furs, she moved on.")
 
     def test_promoted_synonym_gets_its_own_polish_gloss(self):
         rows = [[
