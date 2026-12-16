@@ -47,8 +47,8 @@ class SynonymNoteTests(unittest.TestCase):
 
     def test_primary_examples_are_not_copied_from_synonym_columns(self):
         rows = [[
-            "Podstawowe", "Base", "A base-word example.",
-            "Synonym", "A synonym-word example.", "", "", "", "", "", "/beɪs/",
+            "Podstawowe", "Base", "A base example.",
+            "Synonym", "A synonym example.", "", "", "", "", "", "/beɪs/",
         ]]
         notes, _ = collect_notes(rows, self.lookup)
         by_term = {normalize_term(note.english): note for note in notes}
