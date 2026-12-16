@@ -329,7 +329,7 @@ def example_for_term(term: str, example: str) -> str:
     value = plain_text(example)
     if not value or value.strip(" .-—–") == "":
         return ""
-    target = re.sub(r"\\s*\\([^)]*\\)", "", normalize_term(term)).strip()
+    target = re.sub(r"\s*\([^)]*\)", "", normalize_term(term)).strip()
     text = normalize_term(value)
 
     def contains(candidate: str) -> bool:
