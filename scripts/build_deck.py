@@ -235,6 +235,9 @@ WORDNET_OVERRIDES = {
 }
 
 MANUAL_LEXICON = {
+    "tread": ("to walk or step on or over something; to press or crush with the feet.", "verb"),
+    "grate": ("to make a harsh scraping or rasping sound; to irritate or annoy.", "verb"),
+    "peer": ("to look closely or with difficulty, especially because of poor visibility.", "verb"),
     "man o' war": ("a large jellyfish with long stinging tentacles; also, an armed warship.", "noun"),
     "ineffability": ("the quality of being too great or extreme to be expressed in words.", "noun"),
     "unbidden": ("not invited, requested, or expected.", "adjective"),
