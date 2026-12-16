@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from synonym_notes import collect_notes, normalize_term, plain_text, PROMOTED_POLISH, example_for_term
+from synonym_notes import collect_notes, normalize_term, plain_text, PROMOTED_POLISH, SENSE_POS_OVERRIDES, example_for_term
 
 
 class SynonymNoteTests(unittest.TestCase):
@@ -58,6 +58,7 @@ class SynonymNoteTests(unittest.TestCase):
         by_term = {normalize_term(note.english): note for note in notes}
         self.assertEqual(by_term["disdain"].polish, PROMOTED_POLISH["disdain"])
         self.assertNotIn("polish_gloss_review", by_term["disdain"].tags)
+        self.assertEqual(by_term["disdain"].part_of_speech, SENSE_POS_OVERRIDES["disdain"])
 
     def test_primary_examples_are_not_copied_from_synonym_columns(self):
         rows = [[
