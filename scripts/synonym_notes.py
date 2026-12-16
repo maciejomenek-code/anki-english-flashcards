@@ -324,6 +324,30 @@ def normalize_term(value: str) -> str:
     return " ".join(plain_text(value).casefold().replace("’", "'").split())
 
 
+def example_for_term(term: str, example: str) -> str:
+    """Keep only real examples that visibly use the intended headword."""
+    value = plain_text(example)
+    if not value or value.strip(" .-—–") == "":
+        return ""
+    target = normalize_term(term)
+    text = f" {normalize_term(value)} "
+    if f" {target} " in text:
+        return value
+    words = target.split()
+    if not words:
+        return ""
+    last = words[-1]
+    variants = [" ".join(words[:-1] + [last + suffix]) for suffix in ("s", "es", "ed", "d", "ing")]
+    if any(f" {candidate} " in text for candidate in variants):
+        return value
+    if len(words) > 1:
+        first = words[0]
+        variants = [" ".join([first + suffix] + words[1:]) for suffix in ("s", "es", "ed", "d", "ing")]
+        if any(f" {candidate} " in text for candidate in variants):
+            return value
+    return ""
+
+
 @dataclass
 class Vocabulary:
     english: str
