@@ -32,6 +32,10 @@ CONFUSABLE_SECONDARIES = {
 COMPARISON_DISTINCTIONS = {
     frozenset({"gaunt", "haggard", "lanky", "scrawny"}):
         "Gaunt suggests thinness from illness, age, or hardship; haggard describes an exhausted, worn face or appearance; lanky means tall and thin with long limbs; scrawny emphasises being excessively thin or underdeveloped.",
+    frozenset({"jeer", "gibe"}):
+        "Jeer is the act of mocking or ridiculing someone, often through hostile laughter or shouted remarks. A gibe is a pointed insulting remark or taunt; it can also be used as a verb.",
+    frozenset({"deride", "jeer"}):
+        "Deride is a general verb meaning to ridicule or treat with contempt. Jeer suggests openly mocking someone, often noisily or by calling out.",
     frozenset({"disdain", "scorn"}):
         "Disdain is the feeling that someone or something is beneath your respect, often with a sense of superiority. Scorn is stronger or more openly expressed contempt, often shown through words or behaviour.",
     frozenset({"revulsion", "abhor"}):
