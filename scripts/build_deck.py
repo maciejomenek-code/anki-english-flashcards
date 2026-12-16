@@ -300,6 +300,8 @@ MANUAL_LEXICON = {
     "impudence": ("Rude boldness or disrespectful behaviour; cheek.", "noun"),
     "disdain": ("The feeling that someone or something is unworthy of respect; contempt mixed with a sense of superiority.", "noun"),
     "scorn": ("Strong contempt or disdain, often openly expressed through words or actions.", "noun, verb"),
+    "dapple": ("A pattern of spots or patches of colour; to mark with such spots or patches.", "noun, verb"),
+    "itinerant": ("Travelling from place to place, especially for work or as part of a way of life.", "adjective"),
 }
 
 def lookup_lexical_data(english: str, wordnet):
