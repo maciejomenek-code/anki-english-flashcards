@@ -13,6 +13,7 @@ import io
 import json
 import html
 import re
+import sqlite3
 import tempfile
 import zipfile
 from pathlib import Path
@@ -279,6 +280,9 @@ def lookup_lexical_data(english: str, wordnet):
             parts.append(label)
     # WordNet orders senses by estimated frequency; use its primary gloss.
     definition = synsets[0].definition().strip()
+    # NLTK appends usage examples in a "; ; - ..." suffix. Keep the actual
+    # lexical gloss, not the corpus example or attribution.
+    definition = re.split(r";\s*;\s*-\s*", definition, maxsplit=1)[0].strip(" ;")
     if not definition:
         return None
     return definition[0].upper() + definition[1:], ", ".join(parts)
@@ -315,6 +319,54 @@ def enrich_rows(rows):
         )
     return enriched
 
+
+def validate_package(package_path: Path, expected_notes: int):
+    """Fail the build unless the APKG is importable and structurally complete."""
+    with zipfile.ZipFile(package_path) as package:
+        names = set(package.namelist())
+        if "collection.anki2" not in names or "media" not in names:
+            raise RuntimeError("Generated APKG is missing its collection or media manifest.")
+        try:
+            media_map = json.loads(package.read("media").decode("utf-8-sig"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as error:
+            raise RuntimeError(f"Generated APKG has an invalid media manifest: {error}") from error
+        missing_media = [archive_name for archive_name in media_map if archive_name not in names]
+        if missing_media:
+            raise RuntimeError(f"Generated APKG is missing {len(missing_media)} media archive entries.")
+
+        with tempfile.TemporaryDirectory(prefix="anki-ipa-validate-") as temp:
+            collection_path = Path(temp) / "collection.anki2"
+            collection_path.write_bytes(package.read("collection.anki2"))
+            connection = sqlite3.connect(collection_path)
+            try:
+                notes = connection.execute("SELECT flds FROM notes").fetchall()
+                cards = connection.execute("SELECT COUNT(*) FROM cards").fetchone()[0]
+                reviews = connection.execute("SELECT COUNT(*) FROM revlog").fetchone()[0]
+            finally:
+                connection.close()
+
+    if len(notes) != expected_notes or cards != expected_notes:
+        raise RuntimeError(
+            f"Expected {expected_notes} notes and cards; found {len(notes)} notes and {cards} cards."
+        )
+    if reviews:
+        raise RuntimeError(f"Generated clean deck unexpectedly contains {reviews} review-history rows.")
+
+    empty_definition = empty_pos = empty_ipa = 0
+    for (field_string,) in notes:
+        fields = field_string.split("\x1f")
+        if len(fields) != len(FIELDS):
+            raise RuntimeError(f"Expected {len(FIELDS)} fields per note; found {len(fields)}.")
+        empty_definition += not bool(fields[2].strip())
+        empty_pos += not bool(fields[3].strip())
+        empty_ipa += not bool(fields[4].strip())
+    if empty_definition or empty_pos or empty_ipa:
+        raise RuntimeError(
+            f"Incomplete notes: {empty_definition} missing definitions, "
+            f"{empty_pos} missing parts of speech, {empty_ipa} missing IPA."
+        )
+    return len(media_map)
+
 def build(export_path: Path, source_apkg: Path, output_path: Path):
     rows, tag_column = read_export(export_path)
     enriched_rows = enrich_rows(rows)
@@ -349,6 +401,11 @@ def build(export_path: Path, source_apkg: Path, output_path: Path):
     with tempfile.TemporaryDirectory(prefix="anki-ipa-media-") as temp:
         package.media_files = extract_media(source_apkg, Path(temp))
         package.write_to_file(str(output_path))
+    media_count = validate_package(output_path, len(rows))
+    print(
+        f"Validated {len(rows)} notes/cards: definitions, parts of speech and IPA populated; "
+        f"0 review-history rows; {media_count} media files."
+    )
     return len(rows), review_count
 
 
