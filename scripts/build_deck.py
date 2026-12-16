@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Build a clean, single-direction Anki deck from the repository export.
+"""Build fresh English-to-Polish vocabulary and synonym-comparison decks.
 
 The generated package intentionally contains no review history or scheduling.
-It preserves source note content, tags, and embedded media while creating
-exactly one English -> Polish card per vocabulary note.
+It promotes secondary English terms to independent vocabulary notes and adds
+one comparison card for each distinct synonym/confusable-word group.
 """
 from __future__ import annotations
 
