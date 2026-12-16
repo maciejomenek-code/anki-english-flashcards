@@ -29,6 +29,47 @@ CONFUSABLE_SECONDARIES = {
     "poultry": ("Paltry", "Marny, nieznaczący"),
 }
 
+COMPARISON_DISTINCTIONS = {
+    frozenset({"gaunt", "haggard", "lanky", "scrawny"}):
+        "Gaunt suggests thinness from illness, age, or hardship; haggard describes an exhausted, worn face or appearance; lanky means tall and thin with long limbs; scrawny emphasises being excessively thin or underdeveloped.",
+    frozenset({"disdain", "scorn"}):
+        "Disdain is the feeling that someone or something is beneath your respect, often with a sense of superiority. Scorn is stronger or more openly expressed contempt, often shown through words or behaviour.",
+    frozenset({"revulsion", "abhor"}):
+        "Revulsion is the intense feeling of disgust (a noun); to abhor is to feel intense hatred or disgust towards something (a verb).",
+    frozenset({"implacable", "intransigent"}):
+        "Implacable describes someone who cannot be appeased or persuaded to forgive; intransigent describes someone unwilling to compromise or change position.",
+    frozenset({"speckled", "dapple"}):
+        "Speckled describes a surface covered with small spots. Dapple refers to a pattern of larger, irregular patches of contrasting colour, or the act of producing that pattern.",
+    frozenset({"stymie", "hinder"}):
+        "To hinder is to make progress more difficult or slower. To stymie is to block or frustrate progress, often by creating a decisive obstacle.",
+    frozenset({"amenable to", "inclined to"}):
+        "Amenable to means receptive or willing to agree to a proposal. Inclined to means having a tendency or disposition to do something, whether or not a proposal is involved.",
+    frozenset({"bland", "sickly"}):
+        "Bland means mild or lacking flavour, interest, or strong character. Sickly suggests an unpleasantly weak, cloying, or unhealthy quality, often in taste or colour.",
+    frozenset({"throng", "rabble"}):
+        "A throng is simply a large, densely packed crowd. Rabble is a more judgemental term for a disorderly or unruly crowd.",
+    frozenset({"impudence", "insolence", "temerity"}):
+        "Impudence is shameless boldness or cheek; insolence is disrespectful, often arrogant behaviour towards someone; temerity is reckless boldness in taking a risk or doing something presumptuous.",
+    frozenset({"teeter", "totter", "wobble"}):
+        "Teeter is to balance precariously, often on the edge of falling; totter is to move with weak, unsteady steps; wobble is to rock or sway unsteadily.",
+    frozenset({"furtive", "covert"}):
+        "Furtive describes an action done secretly to avoid being noticed. Covert describes something concealed or not openly acknowledged; it need not involve a person trying to act sneakily.",
+    frozenset({"swerve", "veer"}):
+        "Swerve usually suggests a sudden, sharp change of direction, often to avoid something. Veer means to change course or direction and can be more gradual.",
+    frozenset({"pallid", "pallor"}):
+        "Pallid is an adjective describing an unusually pale appearance. Pallor is the noun for that paleness.",
+    frozenset({"cursory", "superficial"}):
+        "Cursory describes an examination or action done quickly and without sufficient attention. Superficial describes something shallow, concerned only with the surface rather than depth or substance.",
+    frozenset({"affable", "amiable"}):
+        "Affable emphasises being easy and pleasant to talk to. Amiable emphasises a generally friendly, agreeable, good-natured disposition.",
+    frozenset({"raucous", "ruckus"}):
+        "Raucous is an adjective describing a harsh, rowdy, or unpleasantly loud sound or atmosphere. Ruckus is a noun meaning a noisy disturbance or commotion.",
+    frozenset({"droll", "drool"}):
+        "Droll is an adjective meaning amusingly odd or dryly funny. Drool is a noun or verb referring to saliva flowing from the mouth.",
+    frozenset({"poultry", "paltry"}):
+        "Poultry is a noun for domestic birds kept for eggs or meat. Paltry is an adjective meaning disappointingly small, meagre, or insignificant.",
+}
+
 
 def plain_text(value: str) -> str:
     value = html.unescape(value or "")
