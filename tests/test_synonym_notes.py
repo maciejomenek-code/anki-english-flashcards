@@ -59,6 +59,7 @@ class SynonymNoteTests(unittest.TestCase):
         self.assertEqual(by_term["disdain"].polish, PROMOTED_POLISH["disdain"])
         self.assertNotIn("polish_gloss_review", by_term["disdain"].tags)
         self.assertEqual(by_term["disdain"].part_of_speech, SENSE_POS_OVERRIDES["disdain"])
+        self.assertEqual(SENSE_POS_OVERRIDES["plink"], "verb")
 
     def test_primary_examples_are_not_copied_from_synonym_columns(self):
         rows = [[
