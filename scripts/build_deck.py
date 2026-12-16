@@ -199,22 +199,68 @@ WORDNET_OVERRIDES = {
     "to cock one's head": "cock",
     "fan out": "fan",
     "fend off": "fend",
+    "ravager": "ravage",
+    "ineffability": "ineffable",
+}
+
+MANUAL_LEXICON = {
+    "man o' war": ("a large jellyfish with long stinging tentacles; also, an armed warship.", "noun"),
+    "ineffability": ("the quality of being too great or extreme to be expressed in words.", "noun"),
+    "travois": ("a framework dragged over the ground, traditionally by a person or animal, for carrying loads.", "noun"),
+    "albeit": ("although; even though.", "conjunction"),
+    "cambion": ("in folklore and fantasy, a being conceived from the union of a human and a demon.", "noun"),
+    "temple (not building)": ("the relatively flat area on either side of the forehead, between the eye and the ear.", "noun"),
+    "shrink (noun)": ("informal term for a psychiatrist or psychotherapist.", "noun"),
+    "brick-and-mortar": ("relating to a business that operates from physical premises rather than only online.", "adjective"),
+    "aquarius ♒": ("the eleventh sign of the zodiac, represented by the Water-Bearer.", "proper noun"),
+    "aries ♈": ("the first sign of the zodiac, represented by the Ram.", "proper noun"),
+    "taurus ♉": ("the second sign of the zodiac, represented by the Bull.", "proper noun"),
+    "gemini ♊": ("the third sign of the zodiac, represented by the Twins.", "proper noun"),
+    "cancer ♋": ("the fourth sign of the zodiac, represented by the Crab.", "proper noun"),
+    "leo ♌": ("the fifth sign of the zodiac, represented by the Lion.", "proper noun"),
+    "virgo ♍": ("the sixth sign of the zodiac, represented by the Maiden.", "proper noun"),
+    "libra ♎": ("the seventh sign of the zodiac, represented by the Scales.", "proper noun"),
+    "scorpio ♏": ("the eighth sign of the zodiac, represented by the Scorpion.", "proper noun"),
+    "sagittarius ♐": ("the ninth sign of the zodiac, represented by the Archer.", "proper noun"),
+    "capricorn ♑": ("the tenth sign of the zodiac, represented by the Sea-Goat.", "proper noun"),
+    "pisces ♓": ("the twelfth sign of the zodiac, represented by two fish.", "proper noun"),
+    "bireme": ("an ancient galley propelled by two banks of oars on each side.", "noun"),
+    "votive offering": ("an object offered to a deity in fulfilment of a vow or as an expression of gratitude.", "noun"),
+    "merits and demerits": ("the advantages and disadvantages of something; its good and bad points.", "plural noun"),
+    "amicable face": ("a friendly or agreeable facial expression.", "noun phrase"),
+    "pulled pork": ("pork cooked slowly until tender and pulled apart into shreds.", "noun"),
+    "ornamental plant": ("a plant grown primarily for decoration rather than for food or other practical use.", "noun phrase"),
+    "menial job": ("a low-status job involving routine, unskilled, or undignified work.", "noun phrase"),
+    "tug of war": ("a contest in which two teams pull opposite ends of a rope; a struggle between opposing sides.", "noun"),
+    "times of yore": ("times long ago; the distant past.", "noun phrase"),
+    "plethora of (something)": ("an excessive or abundant amount of something.", "noun phrase"),
+    "calcified bone": ("bone tissue that has hardened through the deposition of calcium salts.", "noun phrase"),
 }
 
 def lookup_lexical_data(english: str, wordnet):
     """Return a concise English gloss and all attested parts of speech."""
-    term = english.strip().lower().replace("’", "'")
+    term = " ".join(english.replace("&nbsp;", " ").replace("\u00a0", " ").strip().lower().replace("’", "'").split())
+    if term in MANUAL_LEXICON:
+        return MANUAL_LEXICON[term]
     lookup = WORDNET_OVERRIDES.get(term, term)
     candidates = [lookup, lookup.replace(" ", "_")]
+    # For inflected phrases and compounds, try the lexical head as a fallback.
+    cleaned = lookup.replace("(", " ").replace(")", " ").replace("-", " ")
+    tokens = [token.strip(".,!?;:'\"") for token in cleaned.split()]
+    tokens = [token for token in tokens if token and token not in {"to", "of", "with", "and", "into", "up", "the", "a", "an", "something"}]
+    candidates.extend(reversed(tokens))
     synsets = []
     for candidate in candidates:
         synsets = wordnet.synsets(candidate)
         if synsets:
             break
     if not synsets:
-        lemma = wordnet.morphy(lookup)
-        if lemma:
-            synsets = wordnet.synsets(lemma)
+        for candidate in candidates[1:]:
+            lemma = wordnet.morphy(candidate)
+            if lemma:
+                synsets = wordnet.synsets(lemma)
+            if synsets:
+                break
     if not synsets:
         return None
 
