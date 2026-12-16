@@ -333,7 +333,7 @@ def example_for_term(term: str, example: str) -> str:
     text = normalize_term(value)
 
     def contains(candidate: str) -> bool:
-        pattern = re.escape(candidate).replace(r"\\ ", r"\\s+")
+        pattern = re.escape(candidate).replace(r"\ ", r"\s+")
         return re.search(rf"(?<![a-z]){pattern}(?![a-z])", text) is not None
 
     if contains(target):
