@@ -97,7 +97,7 @@ PROMOTED_POLISH = {
     "ancillary": "Pomocniczy, dodatkowy",
     "ruse": "Podstęp, fortel",
     "murky": "Mętny, ciemny, niejasny",
-    "luscious": "Soczysty, smakowity, ponętny",
+    "luscious": "Zmysłowy, ponętny, kuszący",
     "swerve": "Skręcać, zbaczać z drogi",
     "veer": "Zbaczać, skręcać, zmieniać kierunek",
     "impudence": "Bezczelność, zuchwałość",
