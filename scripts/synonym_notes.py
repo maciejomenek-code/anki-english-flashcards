@@ -329,7 +329,7 @@ def example_for_term(term: str, example: str) -> str:
     value = plain_text(example)
     if not value or value.strip(" .-—–") == "":
         return ""
-    target = normalize_term(term)
+    target = re.sub(r"\\s*\\([^)]*\\)", "", normalize_term(term)).strip()
     text = normalize_term(value)
 
     def contains(candidate: str) -> bool:
@@ -343,6 +343,8 @@ def example_for_term(term: str, example: str) -> str:
         return ""
     last = words[-1]
     variants = [last + suffix for suffix in ("s", "es", "ed", "d", "ing", "er", "ers", "ly")]
+    if last.endswith("d"):
+        variants.append(last + "en")
     if last.endswith("y"):
         variants.append(last[:-1] + "ies")
         variants.append(last[:-1] + "ied")
@@ -360,8 +362,11 @@ def example_for_term(term: str, example: str) -> str:
             return value
     if len(words) > 1:
         first = words[0]
-        for suffix in ("s", "es", "ed", "d", "ing"):
-            candidate = " ".join([first + suffix] + words[1:])
+        first_variants = [first + suffix for suffix in ("s", "es", "ed", "d", "ing")]
+        if len(first) > 2 and first[-1] not in "aeiouwxy":
+            first_variants.extend([first + first[-1] + "ed", first + first[-1] + "ing"])
+        for first_variant in first_variants:
+            candidate = " ".join([first_variant] + words[1:])
             if contains(candidate):
                 return value
     return ""
