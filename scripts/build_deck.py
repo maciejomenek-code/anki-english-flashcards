@@ -190,14 +190,87 @@ def extract_media(source_apkg: Path, target_dir: Path) -> list[str]:
             media_paths.append(str(output))
     return media_paths
 
+
+# Irregular or lexicalized forms whose intended headword is not reliably
+# recoverable through WordNet's regular morphology rules.
+WORDNET_OVERRIDES = {
+    "nictitating": "nictitate",
+    "trod": "tread",
+    "to cock one's head": "cock",
+    "fan out": "fan",
+    "fend off": "fend",
+}
+
+def lookup_lexical_data(english: str, wordnet):
+    """Return a concise English gloss and all attested parts of speech."""
+    term = english.strip().lower().replace("’", "'")
+    lookup = WORDNET_OVERRIDES.get(term, term)
+    candidates = [lookup, lookup.replace(" ", "_")]
+    synsets = []
+    for candidate in candidates:
+        synsets = wordnet.synsets(candidate)
+        if synsets:
+            break
+    if not synsets:
+        lemma = wordnet.morphy(lookup)
+        if lemma:
+            synsets = wordnet.synsets(lemma)
+    if not synsets:
+        return None
+
+    pos_names = {"n": "noun", "v": "verb", "a": "adjective", "s": "adjective", "r": "adverb"}
+    parts = []
+    for synset in synsets:
+        label = pos_names.get(synset.pos())
+        if label and label not in parts:
+            parts.append(label)
+    # WordNet orders senses by estimated frequency; use its primary gloss.
+    definition = synsets[0].definition().strip()
+    if not definition:
+        return None
+    return definition[0].upper() + definition[1:], ", ".join(parts)
+
+
+def enrich_rows(rows):
+    """Fill Definition and PartOfSpeech from WordNet, preserving source content."""
+    try:
+        from nltk.corpus import wordnet
+        # Trigger a clear error here rather than silently shipping empty fields.
+        wordnet.ensure_loaded()
+    except LookupError as error:
+        raise RuntimeError(
+            "WordNet corpus is missing. Run: python -m nltk.downloader wordnet"
+        ) from error
+
+    enriched = []
+    unresolved = []
+    for row in rows:
+        padded = list(row) + [""] * max(0, 11 - len(row))
+        english = padded[1]
+        lexical = lookup_lexical_data(english, wordnet)
+        if lexical is None:
+            unresolved.append(english)
+            enriched.append((padded, "", ""))
+            continue
+        definition, part_of_speech = lexical
+        enriched.append((padded, definition, part_of_speech))
+
+    if unresolved:
+        sample = ", ".join(unresolved[:40])
+        raise RuntimeError(
+            f"No WordNet definition/POS found for {len(unresolved)} entries: {sample}"
+        )
+    return enriched
+
 def build(export_path: Path, source_apkg: Path, output_path: Path):
     rows, tag_column = read_export(export_path)
+    enriched_rows = enrich_rows(rows)
     deck = genanki.Deck(DECK_ID, "English — IPA (English to Polish)")
     review_count = 0
 
     # Export columns: Polish, English, four example/synonym pairs,
     # tags (column 10), and IPA (column 11).
-    for index, original in enumerate(rows):
+    for index, (original, definition, part_of_speech) in enumerate(enriched_rows):
         row = list(original)
         row += [""] * (11 - len(row))
         data = [row[i] for i in range(9)] + [row[10]]
@@ -205,7 +278,7 @@ def build(export_path: Path, source_apkg: Path, output_path: Path):
         examples_synonyms = data[2:9]
         ipa = data[9]
         fields = [
-            polish, english, "", "", ipa,
+            polish, english, definition, part_of_speech, ipa,
             *examples_synonyms,
         ]
         tags = row[tag_column].split() if row[tag_column].strip() else []
