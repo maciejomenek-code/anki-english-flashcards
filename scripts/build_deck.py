@@ -237,6 +237,7 @@ WORDNET_OVERRIDES = {
 
 MANUAL_LEXICON = {
     "nictitating": ("Relating to the nictitating membrane, a third eyelid that moves across the eye to protect and moisten it.", "adjective"),
+    "nape": ("The back of the neck.", "noun"),
     "tread": ("to walk or step on or over something; to press or crush with the feet.", "verb"),
     "grate": ("to make a harsh scraping or rasping sound; to irritate or annoy.", "verb"),
     "peer": ("to look closely or with difficulty, especially because of poor visibility.", "verb"),
