@@ -270,6 +270,36 @@ MANUAL_LEXICON = {
     "times of yore": ("times long ago; the distant past.", "noun phrase"),
     "plethora of (something)": ("an excessive or abundant amount of something.", "noun phrase"),
     "calcified bone": ("bone tissue that has hardened through the deposition of calcium salts.", "noun phrase"),
+
+    # Sense corrections where WordNet's most frequent sense conflicts with the
+    # Polish gloss or the usage preserved in the source deck.
+    "haggard": ("Looking exhausted and unwell, especially with a thin, drawn face.", "adjective"),
+    "speckled": ("Covered or marked with small spots or specks of a different colour.", "adjective"),
+    "dapple": ("To mark with spots or patches of a different shade or colour.", "verb"),
+    "stymie": ("To prevent or hinder someone from making progress or achieving something.", "verb"),
+    "squat": ("To crouch or sit with the knees bent and the body close to the ground.", "verb, noun"),
+    "interspersed": ("Distributed at intervals among other things.", "adjective"),
+    "sickly": ("Lacking freshness or flavour; unpleasantly bland or insipid.", "adjective"),
+    "adder": ("A small venomous snake, especially the European viper.", "noun"),
+    "vagabond": ("A person who wanders from place to place without a settled home or regular work.", "noun"),
+    "poised": ("Calm, self-assured, and in control of one's manner.", "adjective"),
+    "moor": ("To secure a boat or ship by fastening it to a fixed object or anchor.", "verb"),
+    "covert": ("Hidden or concealed; not openly acknowledged or displayed.", "adjective"),
+    "ruffled": ("Disordered or untidy, especially with hair, feathers, or clothing disturbed.", "adjective"),
+    "frigid": ("Extremely cold; icy.", "adjective"),
+    "swathe": ("To wrap or bind something in a long strip of cloth or other material.", "verb"),
+    "maroon": ("Of a dark reddish-brown colour.", "adjective"),
+    "mildew": ("A thin growth of fungus on damp surfaces, fabrics, or plants.", "noun"),
+    "luscious": ("Having a rich, sweet, juicy quality.", "adjective"),
+    "murky": ("Dark, gloomy, or difficult to see through; unclear or obscure.", "adjective"),
+    "teeter": ("To move or stand unsteadily, as if about to fall.", "verb"),
+    "mendicant": ("A beggar, especially one who lives by asking for alms.", "noun"),
+    "portly": ("Somewhat fat or stout in build, especially describing a person.", "adjective"),
+    "drool": ("To let saliva run from the mouth; saliva that runs from the mouth.", "noun, verb"),
+    "slender": ("Gracefully thin or slight in build; not thick or bulky.", "adjective"),
+    "impudence": ("Rude boldness or disrespectful behaviour; cheek.", "noun"),
+    "disdain": ("The feeling that someone or something is unworthy of respect; contempt mixed with a sense of superiority.", "noun"),
+    "scorn": ("Strong contempt or disdain, often openly expressed through words or actions.", "noun, verb"),
 }
 
 def lookup_lexical_data(english: str, wordnet):
