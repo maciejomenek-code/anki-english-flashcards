@@ -37,6 +37,8 @@ jobs:
           python-version: "3.12"
       - name: Install builder
         run: pip install -r requirements.txt
+      - name: Download WordNet corpus
+        run: python -m nltk.downloader wordnet
       - name: Test media manifest decoder
         run: python -m unittest discover -s tests -v
       - name: Build clean one-direction deck
