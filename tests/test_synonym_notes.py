@@ -45,6 +45,22 @@ class SynonymNoteTests(unittest.TestCase):
         self.assertEqual(normalize_term("<div><b>Gibe</b></div>"), "gibe")
         self.assertEqual(plain_text("one<br>two&nbsp;three"), "one two three")
 
+
+    def test_confusable_source_rows_are_recovered_as_separate_words(self):
+        rows = [
+            ["Krzykliwy, hałaśliwy", "Raucous", "Ruckus", "Zamieszanie", "", "", "", "", "", "", "/ˈrɔːkəs/"],
+            ["Zabawnie", "Droll", "Drool", "Ślinienie się", "", "", "", "", "", "", "/drəʊl/"],
+            ["Drób", "Poultry", "Paltry", "Marny, nieznaczący", "", "", "", "", "", "", "/ˈpəʊltri/"],
+        ]
+        notes, comparisons = collect_notes(rows, self.lookup)
+        by_term = {normalize_term(note.english): note for note in notes}
+        self.assertEqual(by_term["ruckus"].polish, "Zamieszanie")
+        self.assertEqual(by_term["drool"].polish, "Ślinienie się")
+        self.assertEqual(by_term["paltry"].polish, "Marny, nieznaczący")
+        self.assertNotIn("zamieszanie", by_term)
+        self.assertEqual(len(comparisons), 3)
+        self.assertTrue(all(len(item.terms) == 2 for item in comparisons))
+
     def test_duplicate_synonym_groups_are_deduplicated(self):
         rows = [
             ["Szydzić", "Jeer", "", "Gibe", "", "", "", "", "", "", "/dʒɪə/"],
