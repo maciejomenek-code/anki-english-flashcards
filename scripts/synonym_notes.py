@@ -208,7 +208,7 @@ def collect_notes(
                         examples.append(f"{term}: {item.examples[0]}")
                 comparisons.append(Comparison(
                     terms=unique_terms, definitions=definitions, examples=examples,
-                    source_group=base, distinction="",
+                    source_group=base, distinction=COMPARISON_DISTINCTIONS.get(frozenset(group_key), ""),
                 ))
             continue
 
