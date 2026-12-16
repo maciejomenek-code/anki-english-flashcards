@@ -60,6 +60,8 @@ class SynonymNoteTests(unittest.TestCase):
         self.assertNotIn("zamieszanie", by_term)
         self.assertEqual(len(comparisons), 3)
         self.assertTrue(all(len(item.terms) == 2 for item in comparisons))
+        droll = next(item for item in comparisons if item.terms == ["Droll", "Drool"])
+        self.assertIn("amusingly odd", droll.distinction)
 
     def test_duplicate_synonym_groups_are_deduplicated(self):
         rows = [
