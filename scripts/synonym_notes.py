@@ -96,7 +96,12 @@ def collect_notes(
         key = normalize_term(term)
         if not key:
             continue
-        examples = [plain_text(row[i]) for i in EXAMPLE_COLUMNS if plain_text(row[i])]\n        if key in CONFUSABLE_SECONDARIES:\n            examples = [example for example in examples if normalize_term(example) != normalize_term(CONFUSABLE_SECONDARIES[key][0])]
+        examples = [plain_text(row[i]) for i in EXAMPLE_COLUMNS if plain_text(row[i])]
+        if key in CONFUSABLE_SECONDARIES:
+            examples = [
+                example for example in examples
+                if normalize_term(example) != normalize_term(CONFUSABLE_SECONDARIES[key][0])
+            ]
         lexical = lexical_lookup(term)
         definition, pos = lexical if lexical else ("", "")
         if key not in primary_by_term:
