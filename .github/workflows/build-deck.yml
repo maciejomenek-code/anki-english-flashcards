@@ -1,15 +1,17 @@
-name: Build English IPA deck
+name: Build English vocabulary and comparison decks
 
 on:
   push:
     branches:
       - feature/ipa-single-direction-deck
       - fix/modern-apkg-media-protobuf
+      - feature/split-synonyms-comparison-notes
       - main
     paths:
       - "English.txt"
       - "English.apkg"
       - "scripts/build_deck.py"
+      - "scripts/synonym_notes.py"
       - "requirements.txt"
       - ".github/workflows/build-deck.yml"
   pull_request:
@@ -39,9 +41,9 @@ jobs:
         run: pip install -r requirements.txt
       - name: Download WordNet corpus
         run: python -m nltk.downloader wordnet
-      - name: Test media manifest decoder
+      - name: Test media manifest and synonym note transformations
         run: python -m unittest discover -s tests -v
-      - name: Build clean one-direction deck
+      - name: Build clean English-to-Polish deck with synonym comparisons
         run: python scripts/build_deck.py --input English.txt --source-apkg English.apkg --output English-IPA.apkg
       - uses: actions/upload-artifact@v4
         with:
