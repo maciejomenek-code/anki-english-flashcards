@@ -1,0 +1,59 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from synonym_notes import collect_notes, normalize_term, plain_text
+
+
+class SynonymNoteTests(unittest.TestCase):
+    def lookup(self, term):
+        definitions = {
+            "Jeer": ("to mock or ridicule contemptuously.", "verb"),
+            "Gibe": ("an insulting or mocking remark.", "noun"),
+            "Taunt": ("a remark intended to provoke or humiliate.", "noun"),
+        }
+        return definitions.get(plain_text(term), ("A test definition.", "noun"))
+
+    def test_promotes_each_synonym_to_its_own_note(self):
+        rows = [[
+            "Drwić, szydzić", "Jeer", "The crowd jeered.",
+            "Gibe", "He made a gibe.", "Taunt", "They taunted him.",
+            "", "", "reviewed", "/dʒɪə/",
+        ]]
+        notes, comparisons = collect_notes(rows, self.lookup)
+        by_term = {normalize_term(note.english): note for note in notes}
+        self.assertEqual(set(by_term), {"jeer", "gibe", "taunt"})
+        self.assertEqual(by_term["gibe"].polish, "Drwić, szydzić")
+        self.assertEqual(by_term["gibe"].source, "synonym")
+        self.assertEqual(by_term["gibe"].definition, "an insulting or mocking remark.")
+        self.assertEqual(len(comparisons), 1)
+        self.assertEqual(comparisons[0].terms, ["Jeer", "Gibe", "Taunt"])
+
+    def test_existing_primary_note_is_not_duplicated(self):
+        rows = [
+            ["Szydzić", "Jeer", "", "Gibe", "", "", "", "", "", "", "/dʒɪə/"],
+            ["Docinka", "Gibe", "", "", "", "", "", "", "", "", "/ɡaɪb/"],
+        ]
+        notes, comparisons = collect_notes(rows, self.lookup)
+        self.assertEqual(sum(normalize_term(n.english) == "gibe" for n in notes), 1)
+        gibe = next(n for n in notes if normalize_term(n.english) == "gibe")
+        self.assertEqual(gibe.polish, "Docinka")
+        self.assertEqual(gibe.source, "primary")
+
+    def test_html_is_removed_before_identity_comparison(self):
+        self.assertEqual(normalize_term("<div><b>Gibe</b></div>"), "gibe")
+        self.assertEqual(plain_text("one<br>two&nbsp;three"), "one two three")
+
+    def test_duplicate_synonym_groups_are_deduplicated(self):
+        rows = [
+            ["Szydzić", "Jeer", "", "Gibe", "", "", "", "", "", "", "/dʒɪə/"],
+            ["Szydzić", "Jeer", "", "Gibe", "", "", "", "", "", "", "/dʒɪə/"],
+        ]
+        notes, comparisons = collect_notes(rows, self.lookup)
+        self.assertEqual(len(notes), 2)
+        self.assertEqual(len(comparisons), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
