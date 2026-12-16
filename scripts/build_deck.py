@@ -11,6 +11,9 @@ import argparse
 import csv
 import io
 import json
+import html
+import re
+import sqlite3
 import tempfile
 import zipfile
 from pathlib import Path
@@ -81,6 +84,73 @@ def read_export(path: Path):
     return [row for row in reader if row], tag_column
 
 
+def _read_varint(data: bytes, offset: int) -> tuple[int, int]:
+    value = 0
+    shift = 0
+    while offset < len(data):
+        byte = data[offset]
+        offset += 1
+        value |= (byte & 0x7F) << shift
+        if not byte & 0x80:
+            return value, offset
+        shift += 7
+        if shift >= 70:
+            raise ValueError("Invalid protobuf varint.")
+    raise ValueError("Truncated protobuf varint.")
+
+
+def _protobuf_fields(data: bytes):
+    offset = 0
+    while offset < len(data):
+        tag, offset = _read_varint(data, offset)
+        number, wire_type = tag >> 3, tag & 7
+        if number == 0:
+            raise ValueError("Invalid protobuf field number 0.")
+        if wire_type == 0:
+            value, offset = _read_varint(data, offset)
+        elif wire_type == 1:
+            value = data[offset:offset + 8]
+            offset += 8
+        elif wire_type == 2:
+            length, offset = _read_varint(data, offset)
+            value = data[offset:offset + length]
+            offset += length
+            if len(value) != length:
+                raise ValueError("Truncated protobuf field.")
+        elif wire_type == 5:
+            value = data[offset:offset + 4]
+            offset += 4
+        else:
+            raise ValueError(f"Unsupported protobuf wire type {wire_type}.")
+        yield number, wire_type, value
+
+
+def _decode_modern_media_manifest(blob: bytes) -> list[str]:
+    # Anki's current MediaEntries protobuf contains repeated MediaEntry
+    # messages in field 1. Each MediaEntry stores its filename in field 1.
+    filenames = []
+    for number, wire_type, entry in _protobuf_fields(blob):
+        if number != 1 or wire_type != 2:
+            continue
+        filename = None
+        for field_number, field_wire_type, value in _protobuf_fields(entry):
+            if field_number == 1 and field_wire_type == 2:
+                filename = value.decode("utf-8")
+                break
+        if filename is None:
+            raise ValueError("MediaEntry is missing its filename.")
+        filenames.append(filename)
+    return filenames
+
+
+def _decompress_zstd(blob: bytes) -> bytes:
+    if not blob.startswith(bytes.fromhex("28b52ffd")):
+        return blob
+    import zstandard
+    with zstandard.ZstdDecompressor().stream_reader(io.BytesIO(blob)) as reader:
+        return reader.read()
+
+
 def extract_media(source_apkg: Path, target_dir: Path) -> list[str]:
     if not source_apkg.exists():
         return []
@@ -91,34 +161,221 @@ def extract_media(source_apkg: Path, target_dir: Path) -> list[str]:
         except KeyError:
             print("No media index found in source APKG.")
             return []
+
         try:
-            # Recent Anki packages store the media manifest as a Zstandard stream.
-            if media_blob.startswith(bytes.fromhex("28b52ffd")):
-                import zstandard
-                # Some Anki manifests are streaming Zstandard frames without
-                # a declared decompressed content size; use stream_reader.
-                with zstandard.ZstdDecompressor().stream_reader(io.BytesIO(media_blob)) as reader:
-                    media_blob = reader.read()
-            mapping = json.loads(media_blob.decode("utf-8-sig"))
-        except (UnicodeDecodeError, json.JSONDecodeError, ImportError) as error:
+            modern = "meta" in package.namelist()
+            decoded_manifest = _decompress_zstd(media_blob)
+            if modern:
+                media_items = [(str(index), filename) for index, filename in enumerate(
+                    _decode_modern_media_manifest(decoded_manifest)
+                )]
+            else:
+                mapping = json.loads(decoded_manifest.decode("utf-8-sig"))
+                # Legacy maps may contain gaps in their numeric archive names.
+                media_items = list(mapping.items())
+        except (UnicodeDecodeError, json.JSONDecodeError, ImportError, ValueError) as error:
             raise RuntimeError(f"Could not decode the APKG media manifest: {error}") from error
-        for archive_name, filename in mapping.items():
-            if Path(filename).name != filename:
+
+        for archive_name, filename in media_items:
+            if not filename or Path(filename).name != filename:
                 continue
+            try:
+                payload = package.read(archive_name)
+            except KeyError:
+                raise RuntimeError(f"Media manifest references missing archive entry {archive_name!r}.")
+            if modern:
+                try:
+                    payload = _decompress_zstd(payload)
+                except ImportError as error:
+                    raise RuntimeError("The zstandard package is required to extract modern APKG media.") from error
             output = target_dir / filename
-            output.write_bytes(package.read(archive_name))
+            output.write_bytes(payload)
             media_paths.append(str(output))
     return media_paths
 
 
+# Irregular or lexicalized forms whose intended headword is not reliably
+# recoverable through WordNet's regular morphology rules.
+WORDNET_OVERRIDES = {
+    "nictitating": "nictitate",
+    "trod": "tread",
+    "to cock one's head": "cock",
+    "fan out": "fan",
+    "fend off": "fend",
+    "ravager": "ravage",
+    "ineffability": "ineffable",
+}
+
+MANUAL_LEXICON = {
+    "man o' war": ("a large jellyfish with long stinging tentacles; also, an armed warship.", "noun"),
+    "ineffability": ("the quality of being too great or extreme to be expressed in words.", "noun"),
+    "unbidden": ("not invited, requested, or expected.", "adjective"),
+    "enwreathe": ("to surround or encircle something as if with a wreath.", "verb"),
+    "plink": ("to make a short, light, sharp ringing or metallic sound.", "verb, noun"),
+    "blushdip": ("a red dye or pigment made from the secretions of certain sea snails; a deep reddish colour.", "noun"),
+    "travois": ("a framework dragged over the ground, traditionally by a person or animal, for carrying loads.", "noun"),
+    "albeit": ("although; even though.", "conjunction"),
+    "cambion": ("in folklore and fantasy, a being conceived from the union of a human and a demon.", "noun"),
+    "temple (not building)": ("the relatively flat area on either side of the forehead, between the eye and the ear.", "noun"),
+    "shrink (noun)": ("informal term for a psychiatrist or psychotherapist.", "noun"),
+    "brick-and-mortar": ("relating to a business that operates from physical premises rather than only online.", "adjective"),
+    "aquarius ♒": ("the eleventh sign of the zodiac, represented by the Water-Bearer.", "proper noun"),
+    "aries ♈": ("the first sign of the zodiac, represented by the Ram.", "proper noun"),
+    "taurus ♉": ("the second sign of the zodiac, represented by the Bull.", "proper noun"),
+    "gemini ♊": ("the third sign of the zodiac, represented by the Twins.", "proper noun"),
+    "cancer ♋": ("the fourth sign of the zodiac, represented by the Crab.", "proper noun"),
+    "leo ♌": ("the fifth sign of the zodiac, represented by the Lion.", "proper noun"),
+    "virgo ♍": ("the sixth sign of the zodiac, represented by the Maiden.", "proper noun"),
+    "libra ♎": ("the seventh sign of the zodiac, represented by the Scales.", "proper noun"),
+    "scorpio ♏": ("the eighth sign of the zodiac, represented by the Scorpion.", "proper noun"),
+    "sagittarius ♐": ("the ninth sign of the zodiac, represented by the Archer.", "proper noun"),
+    "capricorn ♑": ("the tenth sign of the zodiac, represented by the Sea-Goat.", "proper noun"),
+    "pisces ♓": ("the twelfth sign of the zodiac, represented by two fish.", "proper noun"),
+    "bireme": ("an ancient galley propelled by two banks of oars on each side.", "noun"),
+    "votive offering": ("an object offered to a deity in fulfilment of a vow or as an expression of gratitude.", "noun"),
+    "merits and demerits": ("the advantages and disadvantages of something; its good and bad points.", "plural noun"),
+    "amicable face": ("a friendly or agreeable facial expression.", "noun phrase"),
+    "pulled pork": ("pork cooked slowly until tender and pulled apart into shreds.", "noun"),
+    "ornamental plant": ("a plant grown primarily for decoration rather than for food or other practical use.", "noun phrase"),
+    "menial job": ("a low-status job involving routine, unskilled, or undignified work.", "noun phrase"),
+    "tug of war": ("a contest in which two teams pull opposite ends of a rope; a struggle between opposing sides.", "noun"),
+    "times of yore": ("times long ago; the distant past.", "noun phrase"),
+    "plethora of (something)": ("an excessive or abundant amount of something.", "noun phrase"),
+    "calcified bone": ("bone tissue that has hardened through the deposition of calcium salts.", "noun phrase"),
+}
+
+def lookup_lexical_data(english: str, wordnet):
+    """Return a concise English gloss and all attested parts of speech."""
+    plain = html.unescape(re.sub(r"<[^>]*>", " ", english))
+    term = " ".join(plain.replace("\u00a0", " ").strip().lower().replace("’", "'").split())
+    if term in MANUAL_LEXICON:
+        return MANUAL_LEXICON[term]
+    lookup = WORDNET_OVERRIDES.get(term, term)
+    candidates = [lookup, lookup.replace(" ", "_")]
+    # For inflected phrases and compounds, try the lexical head as a fallback.
+    cleaned = lookup.replace("(", " ").replace(")", " ").replace("-", " ")
+    tokens = [token.strip(".,!?;:'\"") for token in cleaned.split()]
+    tokens = [token for token in tokens if token and token not in {"to", "of", "with", "and", "into", "up", "the", "a", "an", "something"}]
+    candidates.extend(reversed(tokens))
+    synsets = []
+    for candidate in candidates:
+        synsets = wordnet.synsets(candidate)
+        if synsets:
+            break
+    if not synsets:
+        for candidate in candidates[1:]:
+            lemma = wordnet.morphy(candidate)
+            if lemma:
+                synsets = wordnet.synsets(lemma)
+            if synsets:
+                break
+    if not synsets:
+        return None
+
+    pos_names = {"n": "noun", "v": "verb", "a": "adjective", "s": "adjective", "r": "adverb"}
+    parts = []
+    for synset in synsets:
+        label = pos_names.get(synset.pos())
+        if label and label not in parts:
+            parts.append(label)
+    # WordNet orders senses by estimated frequency; use its primary gloss.
+    definition = synsets[0].definition().strip()
+    # NLTK appends usage examples in a "; ; - ..." suffix. Keep the actual
+    # lexical gloss, not the corpus example or attribution.
+    definition = re.split(r";\s*;\s*-\s*", definition, maxsplit=1)[0].strip(" ;")
+    if not definition:
+        return None
+    return definition[0].upper() + definition[1:], ", ".join(parts)
+
+
+def enrich_rows(rows):
+    """Fill Definition and PartOfSpeech from WordNet, preserving source content."""
+    try:
+        from nltk.corpus import wordnet
+        # Trigger a clear error here rather than silently shipping empty fields.
+        wordnet.ensure_loaded()
+    except LookupError as error:
+        raise RuntimeError(
+            "WordNet corpus is missing. Run: python -m nltk.downloader wordnet"
+        ) from error
+
+    enriched = []
+    unresolved = []
+    for row in rows:
+        padded = list(row) + [""] * max(0, 11 - len(row))
+        english = padded[1]
+        lexical = lookup_lexical_data(english, wordnet)
+        if lexical is None:
+            unresolved.append(english)
+            enriched.append((padded, "", ""))
+            continue
+        definition, part_of_speech = lexical
+        enriched.append((padded, definition, part_of_speech))
+
+    if unresolved:
+        sample = ", ".join(unresolved[:40])
+        raise RuntimeError(
+            f"No WordNet definition/POS found for {len(unresolved)} entries: {sample}"
+        )
+    return enriched
+
+
+def validate_package(package_path: Path, expected_notes: int):
+    """Fail the build unless the APKG is importable and structurally complete."""
+    with zipfile.ZipFile(package_path) as package:
+        names = set(package.namelist())
+        if "collection.anki2" not in names or "media" not in names:
+            raise RuntimeError("Generated APKG is missing its collection or media manifest.")
+        try:
+            media_map = json.loads(package.read("media").decode("utf-8-sig"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as error:
+            raise RuntimeError(f"Generated APKG has an invalid media manifest: {error}") from error
+        missing_media = [archive_name for archive_name in media_map if archive_name not in names]
+        if missing_media:
+            raise RuntimeError(f"Generated APKG is missing {len(missing_media)} media archive entries.")
+
+        with tempfile.TemporaryDirectory(prefix="anki-ipa-validate-") as temp:
+            collection_path = Path(temp) / "collection.anki2"
+            collection_path.write_bytes(package.read("collection.anki2"))
+            connection = sqlite3.connect(collection_path)
+            try:
+                notes = connection.execute("SELECT flds FROM notes").fetchall()
+                cards = connection.execute("SELECT COUNT(*) FROM cards").fetchone()[0]
+                reviews = connection.execute("SELECT COUNT(*) FROM revlog").fetchone()[0]
+            finally:
+                connection.close()
+
+    if len(notes) != expected_notes or cards != expected_notes:
+        raise RuntimeError(
+            f"Expected {expected_notes} notes and cards; found {len(notes)} notes and {cards} cards."
+        )
+    if reviews:
+        raise RuntimeError(f"Generated clean deck unexpectedly contains {reviews} review-history rows.")
+
+    empty_definition = empty_pos = empty_ipa = 0
+    for (field_string,) in notes:
+        fields = field_string.split("\x1f")
+        if len(fields) != len(FIELDS):
+            raise RuntimeError(f"Expected {len(FIELDS)} fields per note; found {len(fields)}.")
+        empty_definition += not bool(fields[2].strip())
+        empty_pos += not bool(fields[3].strip())
+        empty_ipa += not bool(fields[4].strip())
+    if empty_definition or empty_pos or empty_ipa:
+        raise RuntimeError(
+            f"Incomplete notes: {empty_definition} missing definitions, "
+            f"{empty_pos} missing parts of speech, {empty_ipa} missing IPA."
+        )
+    return len(media_map)
+
 def build(export_path: Path, source_apkg: Path, output_path: Path):
     rows, tag_column = read_export(export_path)
+    enriched_rows = enrich_rows(rows)
     deck = genanki.Deck(DECK_ID, "English — IPA (English to Polish)")
     review_count = 0
 
     # Export columns: Polish, English, four example/synonym pairs,
     # tags (column 10), and IPA (column 11).
-    for index, original in enumerate(rows):
+    for index, (original, definition, part_of_speech) in enumerate(enriched_rows):
         row = list(original)
         row += [""] * (11 - len(row))
         data = [row[i] for i in range(9)] + [row[10]]
@@ -126,7 +383,7 @@ def build(export_path: Path, source_apkg: Path, output_path: Path):
         examples_synonyms = data[2:9]
         ipa = data[9]
         fields = [
-            polish, english, "", "", ipa,
+            polish, english, definition, part_of_speech, ipa,
             *examples_synonyms,
         ]
         tags = row[tag_column].split() if row[tag_column].strip() else []
@@ -144,6 +401,11 @@ def build(export_path: Path, source_apkg: Path, output_path: Path):
     with tempfile.TemporaryDirectory(prefix="anki-ipa-media-") as temp:
         package.media_files = extract_media(source_apkg, Path(temp))
         package.write_to_file(str(output_path))
+    media_count = validate_package(output_path, len(rows))
+    print(
+        f"Validated {len(rows)} notes/cards: definitions, parts of speech and IPA populated; "
+        f"0 review-history rows; {media_count} media files."
+    )
     return len(rows), review_count
 
 
