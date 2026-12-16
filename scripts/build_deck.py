@@ -307,10 +307,21 @@ MANUAL_LEXICON = {
     "dapple": ("To mark with spots or patches of a different shade or colour.", "verb"),
     "dappled": ("Marked with spots or patches of a different shade or colour.", "adjective"),
     "itinerant": ("Travelling from place to place, especially for work or as part of a way of life.", "adjective"),
+    "hunker down": ("To crouch or settle into a low position, often to take shelter or prepare for difficulty.", "verb"),
+    "district attorney": ("A public prosecutor who represents a local government district in the United States.", "noun phrase"),
+    "pocket knife": ("A small folding knife designed to be carried in a pocket.", "noun"),
+    "bidding": ("An order, command, or request that someone is expected to obey.", "noun"),
+    "yelp": ("To give a short, sharp cry, especially from pain, fear, or surprise.", "verb"),
+    "chortle": ("A partly suppressed, chuckling laugh.", "noun"),
+    "wobble": ("To move unsteadily from side to side or up and down.", "verb"),
+    "swerve": ("To turn or change direction suddenly, especially to avoid something.", "verb"),
+    "brood": ("To think moodily or anxiously about something for a prolonged time.", "verb"),
+    "prattle": ("To talk at length about trivial matters in a foolish or childish way.", "verb"),
+    "swathe": ("To wrap or bind something in a long strip of cloth or other material.", "verb"),
 }
 
 def lookup_lexical_data(english: str, wordnet):
-    """Return a concise English gloss and all attested parts of speech."""
+    """Return a concise English gloss and the POS of its selected sense."""
     plain = html.unescape(re.sub(r"<[^>]*>", " ", english))
     term = " ".join(plain.replace("\u00a0", " ").strip().lower().replace("’", "'").split())
     if term in MANUAL_LEXICON:
