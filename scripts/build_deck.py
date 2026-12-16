@@ -42,7 +42,7 @@ MODEL = genanki.Model(
     fields=[{"name": name} for name in FIELDS],
     templates=[{
         "name": "English → Polish",
-        "qfmt": '<div class="english">{{English}}</div>',
+        "qfmt": '<div class="english">{{English}}</div>{{#PartOfSpeech}}<div class="prompt-pos">{{PartOfSpeech}}</div>{{/PartOfSpeech}}',
         "afmt": """
 {{FrontSide}}
 <hr id="answer">
@@ -62,6 +62,7 @@ MODEL = genanki.Model(
     css="""
 .card { font-family: Arial, sans-serif; font-size: 20px; text-align: center; color: #222; background: #fff; }
 .english { font-size: 30px; font-weight: 600; }
+.prompt-pos { color: #666; font-size: 16px; font-style: italic; margin-top: 6px; }
 .polish { font-size: 24px; margin: 18px 0; }
 .definition { margin: 12px 0; text-align: left; }
 .pos { color: #666; font-style: italic; margin: 8px 0; }
@@ -293,7 +294,7 @@ MANUAL_LEXICON = {
     "swathe": ("To wrap or bind something in a long strip of cloth or other material.", "verb"),
     "maroon": ("Of a dark reddish-brown colour.", "adjective"),
     "mildew": ("A thin growth of fungus on damp surfaces, fabrics, or plants.", "noun"),
-    "luscious": ("Having a rich, sweet, juicy quality.", "adjective"),
+    "luscious": ("Richly appealing or sensually pleasing; especially attractive in taste, sound, or appearance.", "adjective"),
     "murky": ("Dark, gloomy, or difficult to see through; unclear or obscure.", "adjective"),
     "teeter": ("To move or stand unsteadily, as if about to fall.", "verb"),
     "mendicant": ("A beggar, especially one who lives by asking for alms.", "noun"),
@@ -301,9 +302,10 @@ MANUAL_LEXICON = {
     "drool": ("To let saliva run from the mouth; saliva that runs from the mouth.", "noun, verb"),
     "slender": ("Gracefully thin or slight in build; not thick or bulky.", "adjective"),
     "impudence": ("Rude boldness or disrespectful behaviour; cheek.", "noun"),
-    "disdain": ("The feeling that someone or something is unworthy of respect; contempt mixed with a sense of superiority.", "noun"),
-    "scorn": ("Strong contempt or disdain, often openly expressed through words or actions.", "noun, verb"),
-    "dapple": ("A pattern of spots or patches of colour; to mark with such spots or patches.", "noun, verb"),
+    "disdain": ("To regard someone or something as unworthy of respect; to look down on with contempt.", "verb"),
+    "scorn": ("To treat someone or something with strong contempt or disdain.", "verb"),
+    "dapple": ("To mark with spots or patches of a different shade or colour.", "verb"),
+    "dappled": ("Marked with spots or patches of a different shade or colour.", "adjective"),
     "itinerant": ("Travelling from place to place, especially for work or as part of a way of life.", "adjective"),
 }
 
@@ -336,11 +338,9 @@ def lookup_lexical_data(english: str, wordnet):
         return None
 
     pos_names = {"n": "noun", "v": "verb", "a": "adjective", "s": "adjective", "r": "adverb"}
-    parts = []
-    for synset in synsets:
-        label = pos_names.get(synset.pos())
-        if label and label not in parts:
-            parts.append(label)
+    # The POS must describe the selected definition, not every POS in which
+    # the spelling occurs. The prompt displays this POS to disambiguate senses.
+    selected_pos = pos_names.get(synsets[0].pos(), "")
     # WordNet orders senses by estimated frequency; use its primary gloss.
     definition = synsets[0].definition().strip()
     # NLTK appends usage examples in a "; ; - ..." suffix. Keep the actual
@@ -348,7 +348,7 @@ def lookup_lexical_data(english: str, wordnet):
     definition = re.split(r";\s*;\s*-\s*", definition, maxsplit=1)[0].strip(" ;")
     if not definition:
         return None
-    return definition[0].upper() + definition[1:], ", ".join(parts)
+    return definition[0].upper() + definition[1:], selected_pos
 
 
 def enrich_rows(rows):
