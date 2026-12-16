@@ -648,7 +648,7 @@ Gwałtowność	Vehemence									/vˈiəməns/
 Istny, prawdziwy	Veritable									/vˈɛɹɪtəbəl/
 Pismo	Missive									/mˈɪsɪv/
 Wyżebrać	Scrounge									/skɹˈaʊndʒ/
-Zabawnie	Droll									/dɹˈəʊl/
+Zabawnie	Droll									/drəʊl/
 Potajemnie	Clandestine	The marines had been flung onto the Letherii shore, not a single landing en masse, in strength, but one scattered, <b>clandestine</b>, at night.	Furtive		Covert					/klændˈɛstɪn/
 Drobiazgowy, pedantyczny	Meticulous									/mɛtˈɪkjʊləs/
 Założyć, postawić jako postulat	Posit									/pˈɒsɪt/
@@ -1241,9 +1241,9 @@ Wysoki i chudy (o osobie)	Spindly	Sazed alone stood in the quiet snow, a <b>spin
 Strona zawietrzna (ochroniona od wiatru)	Leeward	Gaz had fastened a small metal basket on the <b>leeward</b> wall of one of the barracks, and a soft glowing light came from within.	"<img src=""windward_leeward.jpeg"">"							/lˈiːwəd/
 Strona nawietrzna (nieochroniona od wiatru)	Windward		"<img src=""windward_leeward.jpeg"">"							/wˈɪndwəd/
 Sztaluga	Easel	Sarene procured herself an <b>easel</b> and paints, and set them up directly in the middle of Iadon’s throne room.								/ˈiːzəl/
-Krzykliwy, hałaśliwy	Raucous	Ruckus	Zamieszanie							REVIEW REQUIRED — no reliable dictionary match
-Zabawnie	Droll	Drool	Ślinienie się							REVIEW REQUIRED — no reliable dictionary match
-Drób	Poultry	Paltry	Marny, nieznaczący							/ˈdɑktɝ/, /ˈdɹaɪv/ /bˈiː/
+Krzykliwy, hałaśliwy	Raucous	Ruckus	Zamieszanie							/ˈrɔːkəs/
+Zabawnie	Droll	Drool	Ślinienie się							/drəʊl/
+Drób	Poultry	Paltry	Marny, nieznaczący							/ˈpəʊltri/
 Rozsypać, rozrzucić	Strew	Marasi asked as they passed rubble, <b>strewn </b>spears, and darts.<br>The bodies lay <b>strewn</b> about, many near the low wall that surrounded the keep.								/stɹˈuː/
 Nadejście	Advent	Dalinar and Navani had retired at the <b>advent</b> of the storm.<br>It was slow, muggy work in the southern heat, which was strong despite the <b>advent</b> of autumn.								/ˈædvɛnt/
 Kurzajka, brodawka	Wart	I’m as obvious as a <b>wart</b> on a queen’s nose.<br>Wax stood out like a big ol’ <b>wart</b> on a fellow’s face.								/wˈɔːt/
