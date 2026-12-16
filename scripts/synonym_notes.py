@@ -70,6 +70,75 @@ COMPARISON_DISTINCTIONS = {
         "Raucous is an adjective describing a harsh, rowdy, or unpleasantly loud sound or atmosphere. Ruckus is a noun meaning a noisy disturbance or commotion.",
     frozenset({"droll", "drool"}):
         "Droll is an adjective meaning amusingly odd or dryly funny. Drool is a noun or verb referring to saliva flowing from the mouth.",
+    frozenset({"cleft", "crevasse", "fissure"}):
+        "A cleft is a split or opening; a fissure is a long, narrow crack; a crevasse is a large, deep crack, especially in a glacier.",
+    frozenset({"lithe", "slender"}):
+        "Slender describes a thin or slight build. Lithe adds the idea of flexibility and graceful, easy movement.",
+    frozenset({"clumsy", "maladroit"}):
+        "Clumsy usually describes awkward movement or handling. Maladroit is more formal and can describe a generally unskilful or tactless person or action.",
+    frozenset({"gainsay", "impugn"}):
+        "To gainsay is to deny or contradict a statement. To impugn is to call the truth, validity, or integrity of something into question.",
+    frozenset({"disingenuous", "unctuous"}):
+        "Disingenuous means not candid or sincere, often deliberately giving a false impression. Unctuous describes excessive, oily-sounding friendliness or flattery that feels insincere.",
+    frozenset({"gelid", "frigid"}):
+        "Both mean extremely cold. Gelid is a literary, emphatic term for icy cold; frigid is more common and can also describe an emotionally cold manner.",
+    frozenset({"apt", "pertinent"}):
+        "Apt means suitable, appropriate, or well-chosen. Pertinent means directly relevant to the matter being discussed.",
+    frozenset({"ancillary", "auxiliary"}):
+        "Auxiliary describes something that provides additional help or support. Ancillary describes something subordinate or supplementary to a main activity or system.",
+    frozenset({"ruse", "subterfuge"}):
+        "A ruse is a specific trick used to deceive. Subterfuge is a broader deceptive device, strategy, or concealment used to achieve an aim.",
+    frozenset({"murky", "tenebrous"}):
+        "Murky is common and can mean physically dark, cloudy, or unclear. Tenebrous is literary and specifically evokes darkness, gloom, or shadow.",
+    frozenset({"dearth", "paucity"}):
+        "Both mean a shortage. Dearth often refers to a serious lack of something needed; paucity emphasises a small or insufficient quantity.",
+    frozenset({"languid", "languorous"}):
+        "Languid describes slow, weak, or low-energy movement or manner. Languorous suggests a dreamy, relaxed, often pleasantly sensual lack of energy.",
+    frozenset({"perfunctory", "cursory", "superficial"}):
+        "Perfunctory means done routinely with little care or interest; cursory means done quickly and without close attention; superficial means shallow, dealing only with the surface rather than depth.",
+    frozenset({"foment", "instigate"}):
+        "To instigate is to cause or initiate an action. To foment is to encourage or stir up unrest, conflict, or discontent.",
+    frozenset({"circumspect", "prudent"}):
+        "Circumspect emphasises caution and careful consideration before acting. Prudent emphasises sound judgement and sensible decisions.",
+    frozenset({"exorbitant", "inordinate"}):
+        "Inordinate means excessive in amount or degree. Exorbitant means unreasonably or shockingly high, especially of prices, fees, or demands.",
+    frozenset({"penknife", "pocket knife"}):
+        "A penknife is typically a small folding knife, especially in British usage. Pocket knife is the broader term for a folding knife designed to be carried in a pocket.",
+    frozenset({"auburn", "maroon"}):
+        "Auburn is a reddish-brown colour, especially used for hair. Maroon is a darker red-brown colour and is not specifically associated with hair.",
+    frozenset({"mildew", "mold"}):
+        "Mold is the general term for many kinds of visible fungus. Mildew usually refers to a particular thin, powdery fungal growth on damp surfaces or plants.",
+    frozenset({"caliginous", "hazy"}):
+        "Hazy is the common word for misty, foggy, or unclear. Caliginous is a rare literary adjective suggesting darkness, gloom, or obscurity.",
+    frozenset({"grime", "squalor"}):
+        "Grime is dirt or a layer of ingrained filth. Squalor is the filthy, neglected condition or environment in which people live.",
+    frozenset({"apathetic", "torpid"}):
+        "Apathetic describes a lack of interest, concern, or emotional involvement. Torpid describes sluggishness or inactivity, physically or mentally.",
+    frozenset({"incessant", "perpetually"}):
+        "Incessant is an adjective for something that continues without interruption. Perpetually is an adverb meaning continually or seemingly always.",
+    frozenset({"canard", "rumor"}):
+        "A rumor is an unverified report that circulates among people. A canard is a false story or claim, often deliberately spread to mislead.",
+    frozenset({"mendicant", "pauper"}):
+        "A pauper is an extremely poor person. A mendicant is specifically a beggar, especially someone who lives by asking for alms.",
+    frozenset({"dire", "horrendous"}):
+        "Horrendous means extremely bad, shocking, or unpleasant. Dire emphasises grave seriousness, urgency, or potentially disastrous consequences.",
+    frozenset({"excursion", "sally"}):
+        "An excursion is a short trip, usually for pleasure or a particular purpose. A sally is a brief, often sudden excursion or an energetic venture, and can also mean a witty remark.",
+    frozenset({"berth", "moor"}):
+        "A berth is a place where a ship can be secured or a place to sleep on a ship or train. To moor is the action of securing a vessel in place.",
+    frozenset({"drape", "awning"}):
+        "A drape is a piece of hanging cloth or a way fabric hangs. An awning is a canopy, usually over a window, door, or outdoor area, that provides shade or shelter.",
+    frozenset({"heap", "mound"}):
+        "A heap is a collection of things piled together, often irregularly. A mound is a raised mass or rounded pile, often of earth or material.",
+    frozenset({"mob", "rabble", "throng"}):
+        "A throng is a large, dense crowd without necessarily implying disorder. A mob is a large crowd that may be unruly or threatening. Rabble is dismissive and stresses disorder or low status.",
+    frozenset({"stout", "portly", "corpulent"}):
+        "Stout is a relatively mild term for a solid or somewhat heavy build; portly is a polite or euphemistic term for a noticeably round build; corpulent is formal and more bluntly means excessively fat.",
+    frozenset({"obstreperous", "raucous", "vociferous"}):
+        "Raucous describes harsh, rowdy noise; vociferous stresses loud and forceful expression of opinions or demands; obstreperous describes noisy, unruly, difficult-to-control behaviour.",
+    frozenset({"jeer", "deride", "gibe"}):
+        "Deride is a general verb meaning to ridicule or treat with contempt. Jeer suggests openly mocking someone, often noisily or by calling out. A gibe is a pointed insulting remark or taunt; it can also be used as a verb.",
+
     frozenset({"poultry", "paltry"}):
         "Poultry is a noun for domestic birds kept for eggs or meat. Paltry is an adjective meaning disappointingly small, meagre, or insignificant.",
 }
@@ -107,6 +176,19 @@ class Comparison:
     source_group: str
     distinction: str = ""
 
+
+
+
+
+def comparison_distinction(group_key: tuple[str, ...]) -> str:
+    """Use the most specific curated contrast contained in a source group."""
+    terms = set(group_key)
+    matches = [
+        (len(key), distinction)
+        for key, distinction in COMPARISON_DISTINCTIONS.items()
+        if key.issubset(terms)
+    ]
+    return max(matches, key=lambda match: match[0])[1] if matches else ""
 
 
 def british_ipa(term: str) -> str:
@@ -212,7 +294,7 @@ def collect_notes(
                         examples.append(f"{term}: {item.examples[0]}")
                 comparisons.append(Comparison(
                     terms=unique_terms, definitions=definitions, examples=examples,
-                    source_group=base, distinction=COMPARISON_DISTINCTIONS.get(frozenset(group_key), ""),
+                    source_group=base, distinction=comparison_distinction(group_key),
                 ))
             continue
 
