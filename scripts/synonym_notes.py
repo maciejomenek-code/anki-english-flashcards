@@ -257,7 +257,7 @@ def collect_notes(
             definitions=definitions,
             examples=examples,
             source_group=base,
-            distinction="",
+            distinction=COMPARISON_DISTINCTIONS.get(frozenset(group_key), ""),
         ))
 
     return list(notes.values()), comparisons
