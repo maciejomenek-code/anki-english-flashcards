@@ -44,7 +44,7 @@ PROMOTED_POLISH = {
     "entourage": "Świta, otoczenie",
     "sinew": "Ścięgno",
     "speckled": "Cętkowany, nakrapiany",
-    "dapple": "Cętkować, nakrapiać",
+    "dappled": "Cętkowany, nakrapiany",
     "terse": "Zwięzły, lakoniczny",
     "pristine": "Nieskazitelny, nietknięty",
     "accede": "Zgodzić się, przystać na coś",
