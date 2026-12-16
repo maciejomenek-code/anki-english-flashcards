@@ -245,7 +245,7 @@ MANUAL_LEXICON = {
     "ineffability": ("the quality of being too great or extreme to be expressed in words.", "noun"),
     "unbidden": ("not invited, requested, or expected.", "adjective"),
     "enwreathe": ("to surround or encircle something as if with a wreath.", "verb"),
-    "plink": ("to make a short, light, sharp ringing or metallic sound.", "verb, noun"),
+    "plink": ("to make a short, light, sharp ringing or metallic sound.", "verb"),
     "blushdip": ("a red dye or pigment made from the secretions of certain sea snails; a deep reddish colour.", "noun"),
     "travois": ("a framework dragged over the ground, traditionally by a person or animal, for carrying loads.", "noun"),
     "albeit": ("although; even though.", "conjunction"),
