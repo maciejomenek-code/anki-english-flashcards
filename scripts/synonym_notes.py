@@ -21,6 +21,14 @@ from typing import Callable, Iterable
 SYNONYM_COLUMNS = (3, 5, 7)
 EXAMPLE_COLUMNS = (2, 4, 6)
 
+# These three source rows encode a confusable English headword in the example
+# column and its Polish gloss in the following column. They are not synonyms.
+CONFUSABLE_SECONDARIES = {
+    "raucous": ("Ruckus", "Zamieszanie"),
+    "droll": ("Drool", "Ślinienie się"),
+    "poultry": ("Paltry", "Marny, nieznaczący"),
+}
+
 
 def plain_text(value: str) -> str:
     value = html.unescape(value or "")
@@ -88,7 +96,7 @@ def collect_notes(
         key = normalize_term(term)
         if not key:
             continue
-        examples = [plain_text(row[i]) for i in EXAMPLE_COLUMNS if plain_text(row[i])]
+        examples = [plain_text(row[i]) for i in EXAMPLE_COLUMNS if plain_text(row[i])]\n        if key in CONFUSABLE_SECONDARIES:\n            examples = [example for example in examples if normalize_term(example) != normalize_term(CONFUSABLE_SECONDARIES[key][0])]
         lexical = lexical_lookup(term)
         definition, pos = lexical if lexical else ("", "")
         if key not in primary_by_term:
@@ -122,6 +130,42 @@ def collect_notes(
         if not base:
             continue
         group_terms = [base]
+        base_key = normalize_term(base)
+        if base_key in CONFUSABLE_SECONDARIES:
+            secondary, polish_gloss = CONFUSABLE_SECONDARIES[base_key]
+            secondary_key = normalize_term(secondary)
+            lexical = lexical_lookup(secondary)
+            definition, pos = lexical if lexical else ("", "")
+            if secondary_key not in notes:
+                notes[secondary_key] = Vocabulary(
+                    english=secondary,
+                    polish=polish_gloss,
+                    definition=definition,
+                    part_of_speech=pos,
+                    ipa=british_ipa(secondary) or "REVIEW REQUIRED — IPA generation unavailable",
+                    examples=[],
+                    tags=set(row[9].split()) | {"confusable_word"},
+                    source="confusable",
+                )
+            group_terms.append(secondary)
+            # The two terms are related by form or sound, not by meaning.
+            unique_terms = list(dict.fromkeys(group_terms))
+            group_key = tuple(sorted(normalize_term(term) for term in unique_terms))
+            if group_key not in comparison_keys:
+                comparison_keys.add(group_key)
+                definitions = []
+                examples = []
+                for term in unique_terms:
+                    item = notes[normalize_term(term)]
+                    definitions.append(f"{term} ({item.part_of_speech or 'part of speech unknown'}): {item.definition or 'Definition required'}")
+                    if item.examples:
+                        examples.append(f"{term}: {item.examples[0]}")
+                comparisons.append(Comparison(
+                    terms=unique_terms, definitions=definitions, examples=examples,
+                    source_group=base, distinction="",
+                ))
+            continue
+
         for synonym_col, example_col in zip(SYNONYM_COLUMNS, EXAMPLE_COLUMNS):
             synonym = plain_text(row[synonym_col])
             if not synonym:
