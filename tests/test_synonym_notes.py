@@ -63,6 +63,15 @@ class SynonymNoteTests(unittest.TestCase):
         droll = next(item for item in comparisons if item.terms == ["Droll", "Drool"])
         self.assertIn("amusingly odd", droll.distinction)
 
+
+    def test_jeer_and_gibe_get_a_specific_comparison(self):
+        rows = [[
+            "Drwić, szydzić", "Jeer", "", "Gibe", "", "", "", "", "", "", "/dʒɪə/",
+        ]]
+        _, comparisons = collect_notes(rows, self.lookup)
+        self.assertEqual(len(comparisons), 1)
+        self.assertIn("pointed insulting remark", comparisons[0].distinction)
+
     def test_duplicate_synonym_groups_are_deduplicated(self):
         rows = [
             ["Szydzić", "Jeer", "", "Gibe", "", "", "", "", "", "", "/dʒɪə/"],
