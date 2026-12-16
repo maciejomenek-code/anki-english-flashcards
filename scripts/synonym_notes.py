@@ -344,7 +344,7 @@ def example_for_term(term: str, example: str) -> str:
     last = words[-1]
     variants = [last + suffix for suffix in ("s", "es", "ed", "d", "ing", "er", "ers", "ly")]
     if last.endswith("d"):
-        variants.append(last + "en")
+        variants.extend([last + "en", last + last[-1] + "en"])
     if last.endswith("y"):
         variants.append(last[:-1] + "ies")
         variants.append(last[:-1] + "ied")
