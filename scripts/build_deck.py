@@ -81,6 +81,73 @@ def read_export(path: Path):
     return [row for row in reader if row], tag_column
 
 
+def _read_varint(data: bytes, offset: int) -> tuple[int, int]:
+    value = 0
+    shift = 0
+    while offset < len(data):
+        byte = data[offset]
+        offset += 1
+        value |= (byte & 0x7F) << shift
+        if not byte & 0x80:
+            return value, offset
+        shift += 7
+        if shift >= 70:
+            raise ValueError("Invalid protobuf varint.")
+    raise ValueError("Truncated protobuf varint.")
+
+
+def _protobuf_fields(data: bytes):
+    offset = 0
+    while offset < len(data):
+        tag, offset = _read_varint(data, offset)
+        number, wire_type = tag >> 3, tag & 7
+        if number == 0:
+            raise ValueError("Invalid protobuf field number 0.")
+        if wire_type == 0:
+            value, offset = _read_varint(data, offset)
+        elif wire_type == 1:
+            value = data[offset:offset + 8]
+            offset += 8
+        elif wire_type == 2:
+            length, offset = _read_varint(data, offset)
+            value = data[offset:offset + length]
+            offset += length
+            if len(value) != length:
+                raise ValueError("Truncated protobuf field.")
+        elif wire_type == 5:
+            value = data[offset:offset + 4]
+            offset += 4
+        else:
+            raise ValueError(f"Unsupported protobuf wire type {wire_type}.")
+        yield number, wire_type, value
+
+
+def _decode_modern_media_manifest(blob: bytes) -> list[str]:
+    # Anki's current MediaEntries protobuf contains repeated MediaEntry
+    # messages in field 1. Each MediaEntry stores its filename in field 1.
+    filenames = []
+    for number, wire_type, entry in _protobuf_fields(blob):
+        if number != 1 or wire_type != 2:
+            continue
+        filename = None
+        for field_number, field_wire_type, value in _protobuf_fields(entry):
+            if field_number == 1 and field_wire_type == 2:
+                filename = value.decode("utf-8")
+                break
+        if filename is None:
+            raise ValueError("MediaEntry is missing its filename.")
+        filenames.append(filename)
+    return filenames
+
+
+def _decompress_zstd(blob: bytes) -> bytes:
+    if not blob.startswith(bytes.fromhex("28b52ffd")):
+        return blob
+    import zstandard
+    with zstandard.ZstdDecompressor().stream_reader(io.BytesIO(blob)) as reader:
+        return reader.read()
+
+
 def extract_media(source_apkg: Path, target_dir: Path) -> list[str]:
     if not source_apkg.exists():
         return []
@@ -91,25 +158,37 @@ def extract_media(source_apkg: Path, target_dir: Path) -> list[str]:
         except KeyError:
             print("No media index found in source APKG.")
             return []
+
         try:
-            # Recent Anki packages store the media manifest as a Zstandard stream.
-            if media_blob.startswith(bytes.fromhex("28b52ffd")):
-                import zstandard
-                # Some Anki manifests are streaming Zstandard frames without
-                # a declared decompressed content size; use stream_reader.
-                with zstandard.ZstdDecompressor().stream_reader(io.BytesIO(media_blob)) as reader:
-                    media_blob = reader.read()
-            mapping = json.loads(media_blob.decode("utf-8-sig"))
-        except (UnicodeDecodeError, json.JSONDecodeError, ImportError) as error:
+            modern = "meta" in package.namelist()
+            decoded_manifest = _decompress_zstd(media_blob)
+            if modern:
+                media_items = [(str(index), filename) for index, filename in enumerate(
+                    _decode_modern_media_manifest(decoded_manifest)
+                )]
+            else:
+                mapping = json.loads(decoded_manifest.decode("utf-8-sig"))
+                # Legacy maps may contain gaps in their numeric archive names.
+                media_items = list(mapping.items())
+        except (UnicodeDecodeError, json.JSONDecodeError, ImportError, ValueError) as error:
             raise RuntimeError(f"Could not decode the APKG media manifest: {error}") from error
-        for archive_name, filename in mapping.items():
-            if Path(filename).name != filename:
+
+        for archive_name, filename in media_items:
+            if not filename or Path(filename).name != filename:
                 continue
+            try:
+                payload = package.read(archive_name)
+            except KeyError:
+                raise RuntimeError(f"Media manifest references missing archive entry {archive_name!r}.")
+            if modern:
+                try:
+                    payload = _decompress_zstd(payload)
+                except ImportError as error:
+                    raise RuntimeError("The zstandard package is required to extract modern APKG media.") from error
             output = target_dir / filename
-            output.write_bytes(package.read(archive_name))
+            output.write_bytes(payload)
             media_paths.append(str(output))
     return media_paths
-
 
 def build(export_path: Path, source_apkg: Path, output_path: Path):
     rows, tag_column = read_export(export_path)
