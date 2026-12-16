@@ -391,7 +391,12 @@ def collect_notes(
         key = normalize_term(term)
         if not key:
             continue
-        examples = [plain_text(row[2])] if plain_text(row[2]) else []
+        raw_example = plain_text(row[2])
+        examples = [example_for_term(term, raw_example)] if example_for_term(term, raw_example) else []
+        if raw_example and not examples:
+            source_tags = set(row[9].split()) | {"source_example_mismatch"}
+        else:
+            source_tags = set(row[9].split())
         if key in CONFUSABLE_SECONDARIES:
             examples = [
                 example for example in examples
@@ -407,7 +412,7 @@ def collect_notes(
                 part_of_speech=pos,
                 ipa=plain_text(row[10]),
                 examples=examples,
-                tags=set(row[9].split()),
+                tags=source_tags,
                 source="primary",
             )
         else:
@@ -419,7 +424,7 @@ def collect_notes(
             existing.examples.extend(
                 example for example in examples if example not in existing.examples
             )
-            existing.tags.update(row[9].split())
+            existing.tags.update(source_tags)
 
     notes = dict(primary_by_term)
     comparisons: list[Comparison] = []
@@ -474,7 +479,9 @@ def collect_notes(
             if not key or key == normalize_term(base):
                 continue
             group_terms.append(synonym)
-            example = plain_text(row[example_col])
+            raw_example = plain_text(row[example_col])
+            example = example_for_term(synonym, raw_example)
+            example_mismatch = bool(raw_example and not example)
             if key not in notes:
                 lexical = lexical_lookup(synonym)
                 definition, pos = lexical if lexical else ("", "")
@@ -485,10 +492,12 @@ def collect_notes(
                     part_of_speech=pos,
                     ipa=british_ipa(synonym) or "REVIEW REQUIRED — IPA generation unavailable",
                     examples=[example] if example else [],
-                    tags=(set(row[9].split()) | {"synonym_note"} | (set() if key in PROMOTED_POLISH else {"polish_gloss_review"})),
+                    tags=(set(row[9].split()) | {"synonym_note"} | (set() if key in PROMOTED_POLISH else {"polish_gloss_review"}) | ({"source_example_mismatch"} if example_mismatch else set())),
                     source="synonym",
                 )
             else:
+                if example_mismatch:
+                    notes[key].tags.add("source_example_mismatch")
                 if example and example not in notes[key].examples:
                     notes[key].examples.append(example)
 
