@@ -330,23 +330,41 @@ def example_for_term(term: str, example: str) -> str:
     if not value or value.strip(" .-—–") == "":
         return ""
     target = normalize_term(term)
-    text = f" {normalize_term(value)} "
-    if f" {target} " in text:
+    text = normalize_term(value)
+
+    def contains(candidate: str) -> bool:
+        pattern = re.escape(candidate).replace(r"\\ ", r"\\s+")
+        return re.search(rf"(?<![a-z]){pattern}(?![a-z])", text) is not None
+
+    if contains(target):
         return value
     words = target.split()
     if not words:
         return ""
     last = words[-1]
-    variants = [" ".join(words[:-1] + [last + suffix]) for suffix in ("s", "es", "ed", "d", "ing")]
-    if any(f" {candidate} " in text for candidate in variants):
-        return value
+    variants = [last + suffix for suffix in ("s", "es", "ed", "d", "ing", "er", "ers", "ly")]
+    if last.endswith("y"):
+        variants.append(last[:-1] + "ies")
+        variants.append(last[:-1] + "ied")
+    if last.endswith("e"):
+        variants.append(last[:-1] + "ing")
+    if last.endswith("s"):
+        variants.append(last[:-1])
+    if len(last) > 2 and last[-1] not in "aeiou" and last[-1] == last[-2]:
+        variants.extend([last + "ed", last + "ing"])
+    elif len(last) > 2 and last[-1] not in "aeiouwxy":
+        variants.extend([last + last[-1] + "ed", last + last[-1] + "ing"])
+    for variant in variants:
+        candidate = " ".join(words[:-1] + [variant])
+        if contains(candidate):
+            return value
     if len(words) > 1:
         first = words[0]
-        variants = [" ".join([first + suffix] + words[1:]) for suffix in ("s", "es", "ed", "d", "ing")]
-        if any(f" {candidate} " in text for candidate in variants):
-            return value
+        for suffix in ("s", "es", "ed", "d", "ing"):
+            candidate = " ".join([first + suffix] + words[1:])
+            if contains(candidate):
+                return value
     return ""
-
 
 @dataclass
 class Vocabulary:
