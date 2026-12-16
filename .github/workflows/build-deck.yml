@@ -6,12 +6,14 @@ on:
       - feature/ipa-single-direction-deck
       - fix/modern-apkg-media-protobuf
       - feature/split-synonyms-comparison-notes
+      - feature/full-field-deck-audit
       - main
     paths:
       - "English.txt"
       - "English.apkg"
       - "scripts/build_deck.py"
       - "scripts/synonym_notes.py"
+      - "tests/**"
       - "requirements.txt"
       - ".github/workflows/build-deck.yml"
   pull_request:
