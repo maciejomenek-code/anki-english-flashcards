@@ -42,7 +42,7 @@ MODEL = genanki.Model(
     fields=[{"name": name} for name in FIELDS],
     templates=[{
         "name": "English → Polish",
-        "qfmt": '<div class="english">{{English}}</div>{{#PartOfSpeech}}<div class="prompt-pos">{{PartOfSpeech}}</div>{{/PartOfSpeech}}',
+        "qfmt": '<div class="english"><tts service="android" voice="en_GB">{{English}}</tts></div>{{#PartOfSpeech}}<div class="prompt-pos">{{PartOfSpeech}}</div>{{/PartOfSpeech}}',
         "afmt": """
 {{FrontSide}}
 <hr id="answer">
