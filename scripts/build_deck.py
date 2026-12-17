@@ -78,7 +78,7 @@ DIFFERENCE_MODEL = genanki.Model(
     fields=[{"name": name} for name in ("Terms", "Definitions", "Distinction", "Examples")],
     templates=[{
         "name": "Compare related words",
-        "qfmt": '<div class="prompt">What’s the difference between</div><div class="terms">{{Terms}}?</div>',
+        "qfmt": '<div class="prompt">What’s the difference between</div><div class="terms">{{tts en_GB:Terms}}?</div>',
         "afmt": """{{FrontSide}}<hr id="answer">
 {{#Definitions}}<div class="definitions">{{Definitions}}</div>{{/Definitions}}
 {{#Distinction}}<div class="distinction">{{Distinction}}</div>{{/Distinction}}
