@@ -2,7 +2,7 @@
 #html:true
 #tags column:10
 Rozbrzmiewać, odbijać się echem	Reverberate									/ɹɪvˈɜːbəɹˌeɪt/
-Nikczemne	Nictitating									/nˈɪktɪtˌeɪtɪŋ/
+Mrugający, związany z trzecią powieką	Nictitating									/nˈɪktɪtˌeɪtɪŋ/
 Kluczowy, decydujący, zasadniczy	Pivotal									/pˈɪvətəl/
 Wychudły, mizerny	Gaunt	On his right, the High Mage Kamist Reloe, <b>gaunt</b> to the point of skeletal, his grey hair cut ...	Haggard	My face was <b>haggard</b>, with a shadow of a beard, deep circles under bloodshot eyes, and hair that looked as though it had been riding a speeding motorcycle through a cloud of greasy smoke.	Lanky	He stood, a massive, inhumanly muscular man—so different from the <b>lanky</b>, quiet scholar she had known.	Scrawny	A lad, lean - no, damn near <b>scrawny</b>, crouched down with arms wrapped about his knees, head sunk low.	leech	/ɡˈɔːnt/
 Mnóstwo	Myriad									/mˈɪɹɪˌæd/
@@ -78,7 +78,7 @@ Zamaskowanie, utajnienie	Obfuscation									/ˌɒbfəskˈeɪʃən/
 Pełen napięcia	Fraught									/fɹˈɔːt/
 Brak pewności siebie	Diffidence	The man nodded sharply, his <b>diffidence</b> obvious as he avoided the assassin’s eye.							leech	/dˈɪfɪdəns/
 Przechwałki	Bluster								leech	/blˈʌstɐ/
-Pstrokaty, cętkowaty	Mottled		Speckled		Dapple					/mˈɒtəld/
+Pstrokaty, cętkowaty	Mottled		Speckled		Dappled					/mˈɒtəld/
 Grzywa	Mane									/mˈeɪn/
 Zagłębiać się	Delve									/dˈɛlv/
 Rozprzestrzeniać się, rozchodzić się	Fan out									/fˈæn/ /ˈaʊt/
@@ -117,7 +117,7 @@ Przebiegły, chytry	Vulpine		Sly							/vˈʌlpaɪn/
 Podrygiwać, podskakiwać	Prance	Hissing, Shadowthrone picked up the tattered ends of his cloak then <b>pranced </b>onto dry land. ‘Oh, wasn’t that amusing?’ he sang.								/pɹˈɑːns/
 Źrebak, źrebię	Foal									/fˈəʊl/
 Cedzić słowa	Drawl									/dɹˈɔːl/
-Nadepnąć	Trod									/tɹˈɒd/
+Stąpać, nadepnąć	Tread									/tɹˈɛd/
 Potomstwo, czyjeś dzieci	Progeny								leech	/pɹˈɒdʒənˌi/
 Kieł	Canine									/kˈeɪnaɪn/
 Hamować, utrudniać	Impede	Throughout the city, buildings erupted into clouds of dust. Stone, tile, bricks and wood sailed outward, and white fire poured forth, shafts of argent light arcing out through walls, as if nothing could exist that could <b>impede </b>them.	Stymie	Imperial ambitions had been <b>stymied</b>, and it was this fact that triggered the age of colonization to distant lands.	Hinder	“And your Survivor? Last I checked, he was somewhat dead as well. Didn’t seem to <b>hinder</b> his revolution much, now did it?”				/ɪmpˈiːd/
@@ -150,7 +150,7 @@ Upadek, przewrócenie się	Tumble									/tˈʌmbəl/
 Nieproszony	Unbidden									/ʌnbˈɪdən/
 Tryskający	Spouting									/spˈaʊtɪŋ/
 Wirnik	Impeller									/ɪmpˈɛlɐ/
-Zgrzytał zębami	Grated									/ɡɹˈeɪtɪd/
+Zgrzytać zębami	Grate									/ɡɹˈeɪt/
 Odeprzeć atak	Fend off									/fˈɛnd/ /ˈɒf/
 Przyozdobiony	Trimmed									/tɹˈɪmd/
 Pościg	Pursuit									/pəsˈuːt/
@@ -357,7 +357,7 @@ Umrzeć	perish									/pˈɛɹɪʃ/
 Dziedziczny (np. choroba, tytuł arystokratyczny)	Hereditary									/hɪɹˈɛdɪtəɹi/
 Głęboko zakorzeniony	Entrenched									/ɛntɹˈɛntʃt/
 Poczekalnia, hol	Lounge									/lˈaʊndʒ/
-Czuć się urażonym	Resented									/ɹɪsˈɛntɪd/
+Czuć urazę, mieć żal	Resent									/ɹɪzˈɛnt/
 Szpula(obracająca się część np przedłużacz na budowę)	Spool									/spˈuːl/
 Pamięciowy	Mnemonic									/nɛmˈɒnɪk/
 Postrzępiony, wytarty	Frayed									/fɹˈeɪd/
@@ -414,7 +414,7 @@ Opanowany, spokojny	Composed		Poised						leech	/kəmpˈəʊzd/
 Błyszczący	Glittering									/ɡlˈɪtəɹɪŋ/
 Drżenie	Trembling&nbsp;		Trepidation							/tɹˈɛmblɪŋ/
 Zabłąkany, zagubiony	Astray									/ɐstɹˈeɪ/
-Zajrzeć	Peered									/pˈiəd/
+Przyglądać się, zaglądać	Peer									/pˈɪə/
 Rzucać groźne spojrzenie, patrzeć wilkiem	Scowl									/skˈaʊl/
 Oblicze, wyraz twarzy	Countenance									/kˈaʊntənəns/
 Osobliwy, dziwny	Peculiar									/pɪkjˈuːliə/
@@ -648,7 +648,7 @@ Gwałtowność	Vehemence									/vˈiəməns/
 Istny, prawdziwy	Veritable									/vˈɛɹɪtəbəl/
 Pismo	Missive									/mˈɪsɪv/
 Wyżebrać	Scrounge									/skɹˈaʊndʒ/
-Zabawnie	Droll									/drəʊl/
+Zabawny, komiczny, osobliwy	Droll									/drəʊl/
 Potajemnie	Clandestine	The marines had been flung onto the Letherii shore, not a single landing en masse, in strength, but one scattered, <b>clandestine</b>, at night.	Furtive		Covert					/klændˈɛstɪn/
 Drobiazgowy, pedantyczny	Meticulous									/mɛtˈɪkjʊləs/
 Założyć, postawić jako postulat	Posit									/pˈɒsɪt/
@@ -1048,7 +1048,7 @@ Kolczasty, ciernisty	Prickly	If you wore it [dried scorpion] next to your skin, 
 Szcypce	Pincer	Its [dried sropion's] crablike <b>pincers </b>would catch in a man's chest hair, or scratch at the curves of a woman's breasts.							Storm_Front	/pˈɪnsɐ/
 Zepsuć się (w niekontrolowany sposób), oszaleć (o sprzęcie)	Go haywire	There isn't even a jukebox. Mac keeps a player piano instead. It's less likely to go <b>haywire </b>around us [wizards].								/ɡˈəʊ/ /hˈeɪwaɪə/
 Okrążać, krążyć, obwód	Circuit	I made a quick <b>circuit </b>of the house, tried the front and rear doors, and even the door up on the deck that led, presumably, to a kitchen.								/sˈɜːkɪt/
-Kark	Nape of somebodys neck	Her dark, straight hair was trimmed in a neat cut that ended at the <b>nape of her neck </b>and was parted off of the dark skin of her forehead, emphasizing the lazy appeal of her dark eyes.								/ˈneɪp əv ˈsʌmbədiz nɛk/
+Kark	Nape	Her dark, straight hair was trimmed in a neat cut that ended at the <b>nape of her neck </b>and was parted off of the dark skin of her forehead, emphasizing the lazy appeal of her dark eyes.								/nˈeɪp/
 Podpierać	Prop	She put an elbow on the counter and <b>propped </b>her chin in her hand, studying me through narrowed eyes and thick, long lashes.								/pɹˈɒp/
 Ponętna seksualnie	Sultry	She drew back and quirked her smirky little smile at me. It was a killer look, <b>sultry</b> and appealing.								/sˈʌltɹi/
 Scyzoryk	Penknife	I collected the things I would need from my kitchen—fresh-baked bread with no preservatives, honey, milk, a fresh apple, a sharp silver <b>penknife</b>, and a tiny dinner set of a plate, bowl, and cup that I had carved myself from a block of teakwood.	Pocket knife	---						/pˈɛnnaɪf/

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Build a clean, single-direction Anki deck from the repository export.
+"""Build fresh English-to-Polish vocabulary and synonym-comparison decks.
 
 The generated package intentionally contains no review history or scheduling.
-It preserves source note content, tags, and embedded media while creating
-exactly one English -> Polish card per vocabulary note.
+It promotes secondary English terms to independent vocabulary notes and adds
+one comparison card for each distinct synonym/confusable-word group.
 """
 from __future__ import annotations
 
@@ -19,10 +19,16 @@ import zipfile
 from pathlib import Path
 
 import genanki
+try:
+    from .synonym_notes import collect_notes
+except ImportError:
+    from synonym_notes import collect_notes
 
 
 MODEL_ID = 2051612161
 DECK_ID = 2051612162
+DIFFERENCE_MODEL_ID = 2051612163
+DIFFERENCE_DECK_ID = 2051612164
 
 FIELDS = [
     "Polish", "English", "Definition", "PartOfSpeech", "IPA",
@@ -36,7 +42,7 @@ MODEL = genanki.Model(
     fields=[{"name": name} for name in FIELDS],
     templates=[{
         "name": "English → Polish",
-        "qfmt": '<div class="english">{{English}}</div>',
+        "qfmt": '<div class="english">{{tts en_GB:English}}</div><span class="tts-source" style="display:none">{{English}}</span>{{#PartOfSpeech}}<div class="prompt-pos">{{PartOfSpeech}}</div>{{/PartOfSpeech}}',
         "afmt": """
 {{FrontSide}}
 <hr id="answer">
@@ -56,11 +62,34 @@ MODEL = genanki.Model(
     css="""
 .card { font-family: Arial, sans-serif; font-size: 20px; text-align: center; color: #222; background: #fff; }
 .english { font-size: 30px; font-weight: 600; }
+.prompt-pos { color: #666; font-size: 16px; font-style: italic; margin-top: 6px; }
 .polish { font-size: 24px; margin: 18px 0; }
 .definition { margin: 12px 0; text-align: left; }
 .pos { color: #666; font-style: italic; margin: 8px 0; }
 .ipa { font-size: 21px; margin: 14px 0; }
 .example, .synonym { font-size: 16px; text-align: left; margin: 10px 0; }
+""",
+)
+
+
+DIFFERENCE_MODEL = genanki.Model(
+    DIFFERENCE_MODEL_ID,
+    "What's the difference?",
+    fields=[{"name": name} for name in ("Terms", "Definitions", "Distinction", "Examples")],
+    templates=[{
+        "name": "Compare related words",
+        "qfmt": '<div class="prompt">What’s the difference between</div><div class="terms">{{tts en_GB:Terms}}?</div><span class="tts-source" style="display:none">{{Terms}}</span>',
+        "afmt": """{{FrontSide}}<hr id="answer">
+{{#Definitions}}<div class="definitions">{{Definitions}}</div>{{/Definitions}}
+{{#Distinction}}<div class="distinction">{{Distinction}}</div>{{/Distinction}}
+{{#Examples}}<div class="examples">{{Examples}}</div>{{/Examples}}""",
+    }],
+    css="""
+.card { font-family: Arial, sans-serif; font-size: 19px; text-align: center; color: #222; background: #fff; }
+.prompt { font-size: 20px; margin-bottom: 12px; }
+.terms { font-size: 27px; font-weight: 600; }
+.definitions, .examples, .distinction { text-align: left; margin: 14px 0; line-height: 1.45; }
+.distinction { font-weight: 600; }
 """,
 )
 
@@ -207,11 +236,16 @@ WORDNET_OVERRIDES = {
 }
 
 MANUAL_LEXICON = {
+    "nictitating": ("Relating to the nictitating membrane, a third eyelid that moves across the eye to protect and moisten it.", "adjective"),
+    "nape": ("The back of the neck.", "noun"),
+    "tread": ("to walk or step on or over something; to press or crush with the feet.", "verb"),
+    "grate": ("to make a harsh scraping or rasping sound; to irritate or annoy.", "verb"),
+    "peer": ("to look closely or with difficulty, especially because of poor visibility.", "verb"),
     "man o' war": ("a large jellyfish with long stinging tentacles; also, an armed warship.", "noun"),
     "ineffability": ("the quality of being too great or extreme to be expressed in words.", "noun"),
     "unbidden": ("not invited, requested, or expected.", "adjective"),
     "enwreathe": ("to surround or encircle something as if with a wreath.", "verb"),
-    "plink": ("to make a short, light, sharp ringing or metallic sound.", "verb, noun"),
+    "plink": ("to make a short, light, sharp ringing or metallic sound.", "verb"),
     "blushdip": ("a red dye or pigment made from the secretions of certain sea snails; a deep reddish colour.", "noun"),
     "travois": ("a framework dragged over the ground, traditionally by a person or animal, for carrying loads.", "noun"),
     "albeit": ("although; even though.", "conjunction"),
@@ -242,10 +276,55 @@ MANUAL_LEXICON = {
     "times of yore": ("times long ago; the distant past.", "noun phrase"),
     "plethora of (something)": ("an excessive or abundant amount of something.", "noun phrase"),
     "calcified bone": ("bone tissue that has hardened through the deposition of calcium salts.", "noun phrase"),
+
+    # Sense corrections where WordNet's most frequent sense conflicts with the
+    # Polish gloss or the usage preserved in the source deck.
+    "haggard": ("Looking exhausted and unwell, especially with a thin, drawn face.", "adjective"),
+    "droll": ("Amusing in an odd, dry, or whimsical way.", "adjective"),
+    "speckled": ("Covered or marked with small spots or specks of a different colour.", "adjective"),
+    "dapple": ("To mark with spots or patches of a different shade or colour.", "verb"),
+    "stymie": ("To prevent or hinder someone from making progress or achieving something.", "verb"),
+    "squat": ("To crouch or sit with the knees bent and the body close to the ground.", "verb, noun"),
+    "interspersed": ("Distributed at intervals among other things.", "adjective"),
+    "sickly": ("Lacking freshness or flavour; unpleasantly bland or insipid.", "adjective"),
+    "adder": ("A small venomous snake, especially the European viper.", "noun"),
+    "vagabond": ("A person who wanders from place to place without a settled home or regular work.", "noun"),
+    "poised": ("Calm, self-assured, and in control of one's manner.", "adjective"),
+    "moor": ("To secure a boat or ship by fastening it to a fixed object or anchor.", "verb"),
+    "covert": ("Hidden or concealed; not openly acknowledged or displayed.", "adjective"),
+    "ruffled": ("Disordered or untidy, especially with hair, feathers, or clothing disturbed.", "adjective"),
+    "frigid": ("Extremely cold; icy.", "adjective"),
+    "swathe": ("To wrap or bind something in a long strip of cloth or other material.", "verb"),
+    "maroon": ("Of a dark reddish-brown colour.", "adjective"),
+    "mildew": ("A thin growth of fungus on damp surfaces, fabrics, or plants.", "noun"),
+    "luscious": ("Richly appealing or sensually pleasing; especially attractive in taste, sound, or appearance.", "adjective"),
+    "murky": ("Dark, gloomy, or difficult to see through; unclear or obscure.", "adjective"),
+    "teeter": ("To move or stand unsteadily, as if about to fall.", "verb"),
+    "mendicant": ("A beggar, especially one who lives by asking for alms.", "noun"),
+    "portly": ("Somewhat fat or stout in build, especially describing a person.", "adjective"),
+    "drool": ("To let saliva run from the mouth; saliva that runs from the mouth.", "noun, verb"),
+    "slender": ("Gracefully thin or slight in build; not thick or bulky.", "adjective"),
+    "impudence": ("Rude boldness or disrespectful behaviour; cheek.", "noun"),
+    "disdain": ("To regard someone or something as unworthy of respect; to look down on with contempt.", "verb"),
+    "scorn": ("To treat someone or something with strong contempt or disdain.", "verb"),
+    "dapple": ("To mark with spots or patches of a different shade or colour.", "verb"),
+    "dappled": ("Marked with spots or patches of a different shade or colour.", "adjective"),
+    "itinerant": ("Travelling from place to place, especially for work or as part of a way of life.", "adjective"),
+    "hunker down": ("To crouch or settle into a low position, often to take shelter or prepare for difficulty.", "verb"),
+    "district attorney": ("A public prosecutor who represents a local government district in the United States.", "noun phrase"),
+    "pocket knife": ("A small folding knife designed to be carried in a pocket.", "noun"),
+    "bidding": ("An order, command, or request that someone is expected to obey.", "noun"),
+    "yelp": ("To give a short, sharp cry, especially from pain, fear, or surprise.", "verb"),
+    "chortle": ("A partly suppressed, chuckling laugh.", "noun"),
+    "wobble": ("To move unsteadily from side to side or up and down.", "verb"),
+    "swerve": ("To turn or change direction suddenly, especially to avoid something.", "verb"),
+    "brood": ("To think moodily or anxiously about something for a prolonged time.", "verb"),
+    "prattle": ("To talk at length about trivial matters in a foolish or childish way.", "verb"),
+    "swathe": ("To wrap or bind something in a long strip of cloth or other material.", "verb"),
 }
 
 def lookup_lexical_data(english: str, wordnet):
-    """Return a concise English gloss and all attested parts of speech."""
+    """Return a concise English gloss and the POS of its selected sense."""
     plain = html.unescape(re.sub(r"<[^>]*>", " ", english))
     term = " ".join(plain.replace("\u00a0", " ").strip().lower().replace("’", "'").split())
     if term in MANUAL_LEXICON:
@@ -273,11 +352,9 @@ def lookup_lexical_data(english: str, wordnet):
         return None
 
     pos_names = {"n": "noun", "v": "verb", "a": "adjective", "s": "adjective", "r": "adverb"}
-    parts = []
-    for synset in synsets:
-        label = pos_names.get(synset.pos())
-        if label and label not in parts:
-            parts.append(label)
+    # The POS must describe the selected definition, not every POS in which
+    # the spelling occurs. The prompt displays this POS to disambiguate senses.
+    selected_pos = pos_names.get(synsets[0].pos(), "")
     # WordNet orders senses by estimated frequency; use its primary gloss.
     definition = synsets[0].definition().strip()
     # NLTK appends usage examples in a "; ; - ..." suffix. Keep the actual
@@ -285,7 +362,7 @@ def lookup_lexical_data(english: str, wordnet):
     definition = re.split(r";\s*;\s*-\s*", definition, maxsplit=1)[0].strip(" ;")
     if not definition:
         return None
-    return definition[0].upper() + definition[1:], ", ".join(parts)
+    return definition[0].upper() + definition[1:], selected_pos
 
 
 def enrich_rows(rows):
@@ -320,7 +397,7 @@ def enrich_rows(rows):
     return enriched
 
 
-def validate_package(package_path: Path, expected_notes: int):
+def validate_package(package_path: Path, expected_vocabulary: int, expected_comparisons: int):
     """Fail the build unless the APKG is importable and structurally complete."""
     with zipfile.ZipFile(package_path) as package:
         names = set(package.namelist())
@@ -345,68 +422,102 @@ def validate_package(package_path: Path, expected_notes: int):
             finally:
                 connection.close()
 
-    if len(notes) != expected_notes or cards != expected_notes:
+    expected_total = expected_vocabulary + expected_comparisons
+    if len(notes) != expected_total or cards != expected_total:
         raise RuntimeError(
-            f"Expected {expected_notes} notes and cards; found {len(notes)} notes and {cards} cards."
+            f"Expected {expected_total} notes and cards; found {len(notes)} notes and {cards} cards."
         )
     if reviews:
         raise RuntimeError(f"Generated clean deck unexpectedly contains {reviews} review-history rows.")
 
-    empty_definition = empty_pos = empty_ipa = 0
+    vocabulary_count = comparison_count = 0
     for (field_string,) in notes:
         fields = field_string.split("\x1f")
-        if len(fields) != len(FIELDS):
-            raise RuntimeError(f"Expected {len(FIELDS)} fields per note; found {len(fields)}.")
-        empty_definition += not bool(fields[2].strip())
-        empty_pos += not bool(fields[3].strip())
-        empty_ipa += not bool(fields[4].strip())
-    if empty_definition or empty_pos or empty_ipa:
+        if len(fields) == len(FIELDS):
+            vocabulary_count += 1
+            if not fields[1].strip() or not fields[0].strip():
+                raise RuntimeError("Vocabulary note is missing English or Polish.")
+            if not fields[2].strip() or not fields[3].strip() or not fields[4].strip():
+                raise RuntimeError(f"Vocabulary note is incomplete: English={fields[1]!r}, definition={bool(fields[2].strip())}, POS={bool(fields[3].strip())}, IPA={bool(fields[4].strip())}.")
+            if fields[4].startswith("REVIEW REQUIRED"):
+                raise RuntimeError(f"IPA generation failed for vocabulary term {fields[1]!r}.")
+        elif len(fields) == 4:
+            comparison_count += 1
+            if not fields[0].strip() or not fields[1].strip():
+                raise RuntimeError("Comparison note is missing terms or definitions.")
+        else:
+            raise RuntimeError(f"Unexpected note field count: {len(fields)}.")
+    if vocabulary_count != expected_vocabulary or comparison_count != expected_comparisons:
         raise RuntimeError(
-            f"Incomplete notes: {empty_definition} missing definitions, "
-            f"{empty_pos} missing parts of speech, {empty_ipa} missing IPA."
+            f"Expected {expected_vocabulary} vocabulary and {expected_comparisons} comparison notes; "
+            f"found {vocabulary_count} and {comparison_count}."
         )
     return len(media_map)
 
 def build(export_path: Path, source_apkg: Path, output_path: Path):
     rows, tag_column = read_export(export_path)
-    enriched_rows = enrich_rows(rows)
+    try:
+        from nltk.corpus import wordnet
+        wordnet.ensure_loaded()
+    except LookupError as error:
+        raise RuntimeError(
+            "WordNet corpus is missing. Run: python -m nltk.downloader wordnet"
+        ) from error
+
+    vocabulary, comparisons = collect_notes(
+        rows, lambda term: lookup_lexical_data(term, wordnet)
+    )
     deck = genanki.Deck(DECK_ID, "English — IPA (English to Polish)")
+    difference_deck = genanki.Deck(
+        DIFFERENCE_DECK_ID, "What's the difference? — English synonyms"
+    )
     review_count = 0
 
-    # Export columns: Polish, English, four example/synonym pairs,
-    # tags (column 10), and IPA (column 11).
-    for index, (original, definition, part_of_speech) in enumerate(enriched_rows):
-        row = list(original)
-        row += [""] * (11 - len(row))
-        data = [row[i] for i in range(9)] + [row[10]]
-        polish, english = data[0], data[1]
-        examples_synonyms = data[2:9]
-        ipa = data[9]
+    for index, item in enumerate(vocabulary):
+        examples = item.examples[:4]
+        examples += [""] * (4 - len(examples))
         fields = [
-            polish, english, definition, part_of_speech, ipa,
-            *examples_synonyms,
+            item.polish, item.english, item.definition, item.part_of_speech,
+            item.ipa, examples[0], "", examples[1], "", examples[2], "", examples[3],
         ]
-        tags = row[tag_column].split() if row[tag_column].strip() else []
-        if ipa.startswith("REVIEW REQUIRED"):
+        tags = sorted(item.tags)
+        if item.ipa.startswith("REVIEW REQUIRED"):
             review_count += 1
+        if not item.definition or not item.part_of_speech:
+            tags.append("lexical_review_required")
         note = genanki.Note(
-            model=MODEL,
-            fields=fields,
-            tags=tags,
-            guid=genanki.guid_for(index, english, polish),
+            model=MODEL, fields=fields, tags=tags,
+            guid=genanki.guid_for("vocabulary", item.english, item.polish),
         )
         deck.add_note(note)
 
-    package = genanki.Package(deck)
+    for index, item in enumerate(comparisons):
+        fields = [
+            " · ".join(item.terms),
+            "<br>".join(item.definitions),
+            item.distinction,
+            "<br>".join(item.examples),
+        ]
+        note = genanki.Note(
+            model=DIFFERENCE_MODEL, fields=fields,
+            tags=["synonym_comparison"],
+            guid=genanki.guid_for("difference", *item.terms),
+        )
+        difference_deck.add_note(note)
+
+    package = genanki.Package([deck, difference_deck])
     with tempfile.TemporaryDirectory(prefix="anki-ipa-media-") as temp:
         package.media_files = extract_media(source_apkg, Path(temp))
         package.write_to_file(str(output_path))
-    media_count = validate_package(output_path, len(rows))
-    print(
-        f"Validated {len(rows)} notes/cards: definitions, parts of speech and IPA populated; "
-        f"0 review-history rows; {media_count} media files."
+    media_count = validate_package(
+        output_path, len(vocabulary), len(comparisons)
     )
-    return len(rows), review_count
+    print(
+        f"Validated {len(vocabulary)} vocabulary notes/cards and "
+        f"{len(comparisons)} comparison notes/cards; 0 review-history rows; "
+        f"{media_count} media files."
+    )
+    return len(vocabulary), review_count
 
 
 def main():
@@ -416,7 +527,7 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("English-IPA.apkg"))
     args = parser.parse_args()
     notes, review = build(args.input, args.source_apkg, args.output)
-    print(f"Built {args.output}: {notes} notes, one English-to-Polish card per note.")
+    print(f"Built {args.output}: {notes} vocabulary notes plus comparison notes; one card per note.")
     print(f"IPA entries requiring review: {review}.")
     print("Review history and scheduling are intentionally not carried over.")
 
