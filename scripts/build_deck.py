@@ -42,7 +42,7 @@ MODEL = genanki.Model(
     fields=[{"name": name} for name in FIELDS],
     templates=[{
         "name": "English → Polish",
-        "qfmt": '<div class="english">{{tts en_GB:English}}</div>{{#PartOfSpeech}}<div class="prompt-pos">{{PartOfSpeech}}</div>{{/PartOfSpeech}}',
+        "qfmt": '<div class="english">{{tts en_GB:English}}</div><span class="tts-source" style="display:none">{{English}}</span>{{#PartOfSpeech}}<div class="prompt-pos">{{PartOfSpeech}}</div>{{/PartOfSpeech}}',
         "afmt": """
 {{FrontSide}}
 <hr id="answer">
@@ -78,7 +78,7 @@ DIFFERENCE_MODEL = genanki.Model(
     fields=[{"name": name} for name in ("Terms", "Definitions", "Distinction", "Examples")],
     templates=[{
         "name": "Compare related words",
-        "qfmt": '<div class="prompt">What’s the difference between</div><div class="terms">{{tts en_GB:Terms}}?</div>',
+        "qfmt": '<div class="prompt">What’s the difference between</div><div class="terms">{{tts en_GB:Terms}}?</div><span class="tts-source" style="display:none">{{Terms}}</span>',
         "afmt": """{{FrontSide}}<hr id="answer">
 {{#Definitions}}<div class="definitions">{{Definitions}}</div>{{/Definitions}}
 {{#Distinction}}<div class="distinction">{{Distinction}}</div>{{/Distinction}}
